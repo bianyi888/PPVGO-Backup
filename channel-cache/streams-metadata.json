@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1795978620,
+  "timestamp": 1796000530,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.05833315849304199,
+  "performance": 0.030704975128173828,
   "streams": [
     {
       "category": "American Football",
@@ -36,210 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "258"
-        },
-        {
-          "id": 32691,
-          "name": "New Orleans Saints at Cincinnati Bengals",
-          "tag": "NFL",
-          "source_tag": "HD | CBS",
-          "poster": "https://static.ppvservices.st/assets/thumb/04515848d29837bb5bed84d1257c6c77-thumbnail.jpg",
-          "blurhash": "LFI{vf4QWUw|j[oLfkaz01#AozV@",
-          "colors": [
-            "#d3bc8d",
-            "#fb4f14"
-          ],
-          "uri_name": "nfl/2026-11-29/no-cin",
-          "starts_at": 1795975200,
-          "ends_at": 1795989600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1032691,
-              "name": "New Orleans Saints at Cincinnati Bengals",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-11-29/no-cin_540p",
-              "source_tag": "SD | CBS",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2149"
-        },
-        {
-          "id": 32692,
-          "name": "New York Giants at Indianapolis Colts",
-          "tag": "NFL",
-          "source_tag": "HD | Fox",
-          "poster": "https://static.ppvservices.st/assets/thumb/5911dded8e6ccdfca954b885b0afe8e2-thumbnail.jpg",
-          "blurhash": "L98z.b~CIU4:j[j[oLj[004:%M^*",
-          "colors": [
-            "#0b2265",
-            "#002c5f"
-          ],
-          "uri_name": "nfl/2026-11-29/nyg-ind",
-          "starts_at": 1795975200,
-          "ends_at": 1795989600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1032692,
-              "name": "New York Giants at Indianapolis Colts",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-11-29/nyg-ind_540p",
-              "source_tag": "SD | Fox",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2532"
-        },
-        {
-          "id": 32694,
-          "name": "New York Jets at Miami Dolphins",
-          "tag": "NFL",
-          "source_tag": "HD | CBS",
-          "poster": "https://static.ppvservices.st/assets/thumb/5dc3b2bb64b0b3359d07f084bc8bd2fd-thumbnail.jpg",
-          "blurhash": "L17VlXUb4pxINGM{WVt700pf_3cZ",
-          "colors": [
-            "#125740",
-            "#008e97"
-          ],
-          "uri_name": "nfl/2026-11-29/nyj-mia",
-          "starts_at": 1795975200,
-          "ends_at": 1795989600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1032694,
-              "name": "New York Jets at Miami Dolphins",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-11-29/nyj-mia_540p",
-              "source_tag": "SD | CBS",
-              "locale": "en"
-            }
-          ],
-          "viewers": "839"
-        },
-        {
-          "id": 32696,
-          "name": "Atlanta Falcons at Minnesota Vikings",
-          "tag": "NFL",
-          "source_tag": "HD | Fox",
-          "poster": "https://static.ppvservices.st/assets/thumb/fab8e930e9ef6ad257643d965aeea32c-thumbnail.jpg",
-          "blurhash": "L9B_oc{]VtxZozfkjtju00S$tRI[",
-          "colors": [
-            "#a71930",
-            "#4f2683"
-          ],
-          "uri_name": "nfl/2026-11-29/atl-min",
-          "starts_at": 1795975200,
-          "ends_at": 1795989600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1032696,
-              "name": "Atlanta Falcons at Minnesota Vikings",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-11-29/atl-min_540p",
-              "source_tag": "SD | Fox",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2839"
-        },
-        {
-          "id": 32698,
-          "name": "Tennessee Titans at Jacksonville Jaguars",
-          "tag": "NFL",
-          "source_tag": "HD | Fox",
-          "poster": "https://static.ppvservices.st/assets/thumb/67a77fa58b7c1067df3eeb4dac46f6a5-thumbnail.jpg",
-          "blurhash": "LQ98fF%jWCRPoLbHfQjs8^RNofoz",
-          "colors": [
-            "#4b92db",
-            "#006778"
-          ],
-          "uri_name": "nfl/2026-11-29/ten-jax",
-          "starts_at": 1795975200,
-          "ends_at": 1795989600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1032698,
-              "name": "Tennessee Titans at Jacksonville Jaguars",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-11-29/ten-jax_540p",
-              "source_tag": "SD | Fox",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1373"
-        },
-        {
-          "id": 32699,
-          "name": "Baltimore Ravens at Houston Texans",
-          "tag": "NFL",
-          "source_tag": "HD | CBS",
-          "poster": "https://static.ppvservices.st/assets/thumb/e1ddb27c82e98dae7d3c8659d35b0075-thumbnail.jpg",
-          "blurhash": "L46@yyEFH@%2bHoLj@WV00=r%zNF",
-          "colors": [
-            "#241773",
-            "#03202f"
-          ],
-          "uri_name": "nfl/2026-11-29/bal-hou",
-          "starts_at": 1795975200,
-          "ends_at": 1795989600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1032699,
-              "name": "Baltimore Ravens at Houston Texans",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-11-29/bal-hou_540p",
-              "source_tag": "SD | CBS",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2618"
-        },
-        {
-          "id": 33106,
-          "name": "NFL RedZone",
-          "tag": "NFL",
-          "source_tag": "HD | NFL RedZone",
-          "poster": "https://static.ppvservices.st/assets/thumb/a66bbcaa04317bdc032f473fdc8c9add-thumbnail.jpg",
-          "blurhash": "LNPnht|_0e,@i_f6oKaeQmj[pcfk",
-          "colors": [
-            "#e12424",
-            "#921717"
-          ],
-          "uri_name": "nfl-redzone-33106",
-          "starts_at": 1795975200,
-          "ends_at": 1796000400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033106,
-              "name": "NFL RedZone",
-              "tag": "NFL",
-              "uri_name": "nfl-redzone-33106_540p",
-              "source_tag": "SD | NFL RedZone",
-              "locale": "en"
-            }
-          ],
-          "viewers": "4966"
+          "viewers": "56"
         },
         {
           "id": 32701,
@@ -268,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "228"
         },
         {
           "id": 32703,
@@ -297,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "325"
         },
         {
           "id": 32705,
@@ -326,7 +123,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "2777"
         },
         {
           "id": 32707,
@@ -355,7 +152,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "857"
         },
         {
           "id": 32708,
@@ -384,7 +181,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "5"
         }
       ]
     },
@@ -420,7 +217,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "3"
         }
       ]
     },
@@ -429,244 +226,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 33100,
-          "name": "Memphis Tigers at Dayton Flyers",
-          "tag": "College Basketball",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/bc04e85bdae45cb77f6d4d40f66e06e7-thumbnail.jpg",
-          "blurhash": "L671y%G^rsvLsAWWWqsA00*_XSPB",
-          "colors": [
-            "#004991",
-            "#004b8d"
-          ],
-          "uri_name": "cbb/2026-11-29/mem-day",
-          "starts_at": 1795975200,
-          "ends_at": 1795986000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033100,
-              "name": "Memphis Tigers at Dayton Flyers",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-11-29/mem-day_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "22"
-        },
-        {
-          "id": 33063,
-          "name": "Miami Heat vs. Cleveland Cavaliers",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/4a56361ce0e0de05042b64a58a980b89-thumbnail.jpg",
-          "blurhash": "L1C:|8}H8_;0%Mo}t6IV00RN?uBq",
-          "colors": [
-            "#98002e",
-            "#860038"
-          ],
-          "uri_name": "nba/2026-11-29/mia-cle",
-          "starts_at": 1795984200,
-          "ends_at": 1795995000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033063,
-              "name": "Miami Heat vs. Cleveland Cavaliers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/mia-cle_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            }
-          ],
-          "viewers": "3"
-        },
-        {
-          "id": 33064,
-          "name": "Los Angeles Lakers vs. Memphis Grizzlies",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/83aaa97845449755481889c3826c1413-thumbnail.jpg",
-          "blurhash": "L59G,*_~In0%a~ayf6j[000*%M^$",
-          "colors": [
-            "#552583",
-            "#5d76a9"
-          ],
-          "uri_name": "nba/2026-11-29/lal-mem",
-          "starts_at": 1795986000,
-          "ends_at": 1795996800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033064,
-              "name": "Los Angeles Lakers vs. Memphis Grizzlies",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/lal-mem_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 33065,
-              "name": "Los Angeles Lakers vs. Memphis Grizzlies",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/lal-mem/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1033065,
-              "name": "Los Angeles Lakers vs. Memphis Grizzlies",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/lal-mem/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33066,
-          "name": "Boston Celtics vs. San Antonio Spurs",
-          "tag": "NBA",
-          "source_tag": "HD | NBA TV",
-          "poster": "https://static.ppvservices.st/assets/thumb/d6d8d669397891478cf14725c21de54d-thumbnail.jpg",
-          "blurhash": "LE69O5*GSwMxbFayj[j[8xIBs;xu",
-          "colors": [
-            "#008348",
-            "#000000"
-          ],
-          "uri_name": "nba/2026-11-29/bos-sa",
-          "starts_at": 1795986000,
-          "ends_at": 1795996800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033066,
-              "name": "Boston Celtics vs. San Antonio Spurs",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/bos-sa_540p",
-              "source_tag": "SD | NBA TV",
-              "locale": "en"
-            },
-            {
-              "id": 33067,
-              "name": "Boston Celtics vs. San Antonio Spurs",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/bos-sa/home",
-              "source_tag": "HD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 1033067,
-              "name": "Boston Celtics vs. San Antonio Spurs",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/bos-sa/home_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 33068,
-              "name": "Boston Celtics vs. San Antonio Spurs",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/bos-sa/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1033068,
-              "name": "Boston Celtics vs. San Antonio Spurs",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/bos-sa/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2"
-        },
-        {
-          "id": 33101,
-          "name": "Queens University Royals at Houston Cougars",
-          "tag": "College Basketball",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/cb2e07645094b5c1c3bfb3c38b76cfa4-thumbnail.jpg",
-          "blurhash": "L6DHUE3s;Q:koLbHayoL00{1OWXm",
-          "colors": [
-            "#192c66",
-            "#c8102e"
-          ],
-          "uri_name": "cbb/2026-11-29/quc-hou",
-          "starts_at": 1795986000,
-          "ends_at": 1795996800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033101,
-              "name": "Queens University Royals at Houston Cougars",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-11-29/quc-hou_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33069,
-          "name": "Phoenix Suns vs. Utah Jazz",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/e2030521e5976b30f09613cf0150a2ef-thumbnail.jpg",
-          "blurhash": "L59PmnVBE2GwxaRjozR+00PX-o+E",
-          "colors": [
-            "#29127a",
-            "#4e008e"
-          ],
-          "uri_name": "nba/2026-11-29/phx-utah",
-          "starts_at": 1795989600,
-          "ends_at": 1796000400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033069,
-              "name": "Phoenix Suns vs. Utah Jazz",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/phx-utah_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 33070,
-              "name": "Phoenix Suns vs. Utah Jazz",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/phx-utah/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1033070,
-              "name": "Phoenix Suns vs. Utah Jazz",
-              "tag": "NBA",
-              "uri_name": "nba/2026-11-29/phx-utah/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
         {
           "id": 33071,
           "name": "Orlando Magic vs. Detroit Pistons",
@@ -694,7 +253,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "853"
         },
         {
           "id": 33072,
@@ -723,7 +282,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1628"
         },
         {
           "id": 33073,
@@ -752,7 +311,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2541"
         },
         {
           "id": 33074,
@@ -797,7 +356,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "1104"
         },
         {
           "id": 33076,
@@ -842,7 +401,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "13"
         },
         {
           "id": 33078,
@@ -887,7 +446,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "7"
         },
         {
           "id": 33102,
@@ -1035,7 +594,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33094,
@@ -1064,7 +623,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33095,
@@ -1251,7 +810,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "26"
+          "viewers": "202"
         },
         {
           "id": 27496,
@@ -1280,59 +839,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "9"
-        }
-      ]
-    },
-    {
-      "category": "Darts",
-      "id": 32,
-      "always_live": false,
-      "streams": [
-        {
-          "id": 33047,
-          "name": "Players Championship Finals | Day 3 Session 2",
-          "tag": "Darts",
-          "source_tag": "HD | Main Stage",
-          "poster": "https://static.ppvservices.st/assets/thumb/aaceb79bab84f3b63d778d5ec12c796b-thumbnail.jpg",
-          "blurhash": "LeN*wL}]$KE2K5#mNtWB4U$dxIS^",
-          "colors": [
-            "#de0510",
-            "#feed00"
-          ],
-          "uri_name": "players-championship-finals--day-3-session-2-33047",
-          "starts_at": 1795978800,
-          "ends_at": 1795993200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Darts",
-          "substreams": [
-            {
-              "id": 1033047,
-              "name": "Players Championship Finals | Day 3 Session 2",
-              "tag": "Darts",
-              "uri_name": "players-championship-finals--day-3-session-2-33047_540p",
-              "source_tag": "SD | Main Stage",
-              "locale": "en"
-            },
-            {
-              "id": 33048,
-              "name": "Players Championship Finals | Day 3 Session 2",
-              "tag": "Darts",
-              "uri_name": "players-championship-finals--day-3-session-2-33048",
-              "source_tag": "HD | Board 2",
-              "locale": "en"
-            },
-            {
-              "id": 1033048,
-              "name": "Players Championship Finals | Day 3 Session 2",
-              "tag": "Darts",
-              "uri_name": "players-championship-finals--day-3-session-2-33048_540p",
-              "source_tag": "SD | Board 2",
-              "locale": "en"
-            }
-          ],
-          "viewers": "35"
+          "viewers": "23"
         }
       ]
     },
@@ -1341,246 +848,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 32772,
-          "name": "TSG Hoffenheim vs. FC Augsburg",
-          "tag": "Bundesliga",
-          "source_tag": "HD | Fandango",
-          "poster": "https://static.ppvservices.st/assets/thumb/9a2353c7078d2d5b1b9273a71c0c9ae3-thumbnail.jpg",
-          "blurhash": "LIEUQO3GrcngfkWBf6of00,AtQs;",
-          "colors": [
-            "#1961b5",
-            "#e30613"
-          ],
-          "uri_name": "bundesliga/2026-11-29/tsg-fca",
-          "starts_at": 1795969800,
-          "ends_at": 1795978800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1032772,
-              "name": "TSG Hoffenheim vs. FC Augsburg",
-              "tag": "Bundesliga",
-              "uri_name": "bundesliga/2026-11-29/tsg-fca_540p",
-              "source_tag": "SD | Fandango",
-              "locale": "en"
-            }
-          ],
-          "viewers": "25"
-        },
-        {
-          "id": 32783,
-          "name": "Arsenal vs. Manchester City",
-          "tag": "Premier League",
-          "source_tag": "HD | Sky Sport 8",
-          "poster": "https://static.ppvservices.st/assets/thumb/d1a0da2b6128776baa051c29376b46e9-thumbnail.jpg",
-          "blurhash": "LNGH76_hs=tRofj[fQay0JPBW-NH",
-          "colors": [
-            "#ef0107",
-            "#6cabdd"
-          ],
-          "uri_name": "pl/2026-11-29/ars-mci",
-          "starts_at": 1795969800,
-          "ends_at": 1795978800,
-          "always_live": 0,
-          "locale": "en-nz",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1032783,
-              "name": "Arsenal vs. Manchester City",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-11-29/ars-mci_540p",
-              "source_tag": "SD | Sky Sport 8",
-              "locale": "en-nz"
-            },
-            {
-              "id": 33105,
-              "name": "Arsenal vs. Manchester City",
-              "tag": "Premier League",
-              "uri_name": "arsenal-vs-manchester-city-33105",
-              "source_tag": "4K | Fubo Sports 4K",
-              "locale": "en-ca"
-            }
-          ],
-          "viewers": "5511"
-        },
-        {
-          "id": 32790,
-          "name": "AS Roma vs. Monza",
-          "tag": "Serie A",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/cdb15cb20a0bdaec01226b941f076230-thumbnail.jpg",
-          "blurhash": "L6G$3%2SQ8=4xabEf5a$00|NuPSb",
-          "colors": [
-            "#970a2c",
-            "#e4002b"
-          ],
-          "uri_name": "seriea/2026-11-29/roma-mon",
-          "starts_at": 1795971600,
-          "ends_at": 1795980600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1032790,
-              "name": "AS Roma vs. Monza",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-11-29/roma-mon_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "238"
-        },
-        {
-          "id": 32762,
-          "name": "Celta Vigo vs. Villarreal",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/c894ec81b5542d753ddd9b43ad7cfc26-thumbnail.jpg",
-          "blurhash": "LZD,WA1Uwin#oLf8fQa|9F$JW-oe",
-          "colors": [
-            "#00a1e6",
-            "#f4c300"
-          ],
-          "uri_name": "laliga/2026-11-29/cel-vil",
-          "starts_at": 1795973400,
-          "ends_at": 1795982400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1032762,
-              "name": "Celta Vigo vs. Villarreal",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-11-29/cel-vil_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "136"
-        },
-        {
-          "id": 32773,
-          "name": "Borussia Dortmund vs. Bayer Leverkusen",
-          "tag": "Bundesliga",
-          "source_tag": "HD | Fandango",
-          "poster": "https://static.ppvservices.st/assets/thumb/5caed2d07f286a819ad165d21b241451-thumbnail.jpg",
-          "blurhash": "LQJ$$Y*6kPogoLfifQf703Vzf-Vt",
-          "colors": [
-            "#fde100",
-            "#e32221"
-          ],
-          "uri_name": "bundesliga/2026-11-29/dor-b04",
-          "starts_at": 1795977000,
-          "ends_at": 1795986000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1032773,
-              "name": "Borussia Dortmund vs. Bayer Leverkusen",
-              "tag": "Bundesliga",
-              "uri_name": "bundesliga/2026-11-29/dor-b04_540p",
-              "source_tag": "SD | Fandango",
-              "locale": "en"
-            }
-          ],
-          "viewers": "3654"
-        },
-        {
-          "id": 32875,
-          "name": "NEC Nijmegen vs. FC Twente",
-          "tag": "Eredivisie",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/35085efea6f0b4e308787f6bc4c2c3e6-thumbnail.jpg",
-          "blurhash": "L6IBcg3Aq]{+niRjjZt700[XTxBQ",
-          "colors": [
-            "#c8102e",
-            "#e1001a"
-          ],
-          "uri_name": "eredivisie/2026-11-29/nec-twe",
-          "starts_at": 1795978800,
-          "ends_at": 1795987800,
-          "always_live": 0,
-          "locale": "nl",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1032875,
-              "name": "NEC Nijmegen vs. FC Twente",
-              "tag": "Eredivisie",
-              "uri_name": "eredivisie/2026-11-29/nec-twe_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "nl"
-            }
-          ],
-          "viewers": "25"
-        },
-        {
-          "id": 32791,
-          "name": "Como vs. Juventus",
-          "tag": "Serie A",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/cd1f89ba736e180d1377203cba11f055-thumbnail.jpg",
-          "blurhash": "LE8g]op3ICV@t7j[f6az00V=%Mt6",
-          "colors": [
-            "#0033a0",
-            "#000000"
-          ],
-          "uri_name": "seriea/2026-11-29/como-juv",
-          "starts_at": 1795981500,
-          "ends_at": 1795990500,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1032791,
-              "name": "Como vs. Juventus",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-11-29/como-juv_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "6"
-        },
-        {
-          "id": 32763,
-          "name": "Real Sociedad vs. Sevilla",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/c94709c546e082312d4a6a39b6908ab3-thumbnail.jpg",
-          "blurhash": "LBD@a.2g+$$%kBWBjtkC00]#S}nN",
-          "colors": [
-            "#0033a0",
-            "#e30613"
-          ],
-          "uri_name": "laliga/2026-11-29/rso-sev",
-          "starts_at": 1795982400,
-          "ends_at": 1795991400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1032763,
-              "name": "Real Sociedad vs. Sevilla",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-11-29/rso-sev_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
         {
           "id": 32792,
           "name": "Lecce vs. Atalanta",
@@ -1666,7 +933,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -1702,65 +969,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
-        },
-        {
-          "id": 33087,
-          "name": "Minnesota Wild vs. Chicago Blackhawks",
-          "tag": "NHL",
-          "source_tag": "HD | CHSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/912e6703cc418686a3183b303a823f43-thumbnail.jpg",
-          "blurhash": "L8C|{z38:+xCoLj@f6WW0M|@TJw4",
-          "colors": [
-            "#124734",
-            "#e31937"
-          ],
-          "uri_name": "nhl/2026-11-29/min-chi",
-          "starts_at": 1795978800,
-          "ends_at": 1795989600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033087,
-              "name": "Minnesota Wild vs. Chicago Blackhawks",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-11-29/min-chi_540p",
-              "source_tag": "SD | CHSN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "35"
-        },
-        {
-          "id": 33088,
-          "name": "Vancouver Canucks vs. Boston Bruins",
-          "tag": "NHL",
-          "source_tag": "HD | NESN",
-          "poster": "https://static.ppvservices.st/assets/thumb/8e25bfa56111f15a4dd42cc2044a1a8f-thumbnail.jpg",
-          "blurhash": "L78;P+1BM}}=RjRjayt600^Hxt58",
-          "colors": [
-            "#003e7e",
-            "#231f20"
-          ],
-          "uri_name": "nhl/2026-11-29/van-bos",
-          "starts_at": 1795989600,
-          "ends_at": 1796000400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033088,
-              "name": "Vancouver Canucks vs. Boston Bruins",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-11-29/van-bos_540p",
-              "source_tag": "SD | NESN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
+          "viewers": "2"
         }
       ]
     },
@@ -1801,154 +1010,6 @@
       ]
     },
     {
-      "category": "Motorsports",
-      "id": 35,
-      "always_live": false,
-      "streams": [
-        {
-          "id": 32998,
-          "name": "Qatar Grand Prix - Race",
-          "tag": "Formula 1",
-          "source_tag": "HD | Sky Sports F1",
-          "poster": "https://static.ppvservices.st/assets/thumb/1c101a2bf68991031fd1361be6bb57cb-thumbnail.jpg",
-          "blurhash": "L99Z+ZDi^7NF~W4.$kXRw{nOw|t6",
-          "colors": [
-            "#050608",
-            "#d9d9d1"
-          ],
-          "uri_name": "f1/2026/qatar/race",
-          "starts_at": 1795968000,
-          "ends_at": 1795978800,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Motorsports",
-          "substreams": [
-            {
-              "id": 1032998,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "f1/2026/qatar/race_540p",
-              "source_tag": "SD | Sky Sports F1",
-              "locale": "en-gb"
-            },
-            {
-              "id": 33000,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33000",
-              "source_tag": "HD | Apple TV (F1TV)",
-              "locale": "en-us"
-            },
-            {
-              "id": 1033000,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33000_540p",
-              "source_tag": "SD | Apple TV (F1TV)",
-              "locale": "en-us"
-            },
-            {
-              "id": 33002,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33002",
-              "source_tag": "HD | DAZN F1",
-              "locale": "es"
-            },
-            {
-              "id": 1033002,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33002_540p",
-              "source_tag": "SD | DAZN F1",
-              "locale": "es"
-            },
-            {
-              "id": 33003,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33003",
-              "source_tag": "HD | Sky Sport F1",
-              "locale": "de"
-            },
-            {
-              "id": 1033003,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33003_540p",
-              "source_tag": "SD | Sky Sport F1",
-              "locale": "de"
-            },
-            {
-              "id": 33005,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33005",
-              "source_tag": "HD | V Sport Motor",
-              "locale": "sv"
-            },
-            {
-              "id": 1033005,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33005_540p",
-              "source_tag": "SD | V Sport Motor",
-              "locale": "sv"
-            },
-            {
-              "id": 33006,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33006",
-              "source_tag": "HD | Viaplay",
-              "locale": "nl"
-            },
-            {
-              "id": 1033006,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33006_540p",
-              "source_tag": "SD | Viaplay",
-              "locale": "nl"
-            },
-            {
-              "id": 33007,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33007",
-              "source_tag": "HD | Nova Sport 5",
-              "locale": "cs"
-            },
-            {
-              "id": 1033007,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33007_540p",
-              "source_tag": "SD | Nova Sport 5",
-              "locale": "cs"
-            },
-            {
-              "id": 33008,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33008",
-              "source_tag": "HD | Eleven Sports 1",
-              "locale": "pl"
-            },
-            {
-              "id": 1033008,
-              "name": "Qatar Grand Prix - Race",
-              "tag": "Formula 1",
-              "uri_name": "qatar-grand-prix---race-33008_540p",
-              "source_tag": "SD | Eleven Sports 1",
-              "locale": "pl"
-            }
-          ],
-          "viewers": "1333"
-        }
-      ]
-    },
-    {
       "category": "Rugby",
       "id": 42,
       "always_live": false,
@@ -1980,7 +1041,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "10"
+          "viewers": "4"
         }
       ]
     },
@@ -2016,7 +1077,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "282"
+          "viewers": "27"
         }
       ]
     },
@@ -2052,7 +1113,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "11"
+          "viewers": "17"
         },
         {
           "id": 3663,
@@ -2081,7 +1142,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "0"
         },
         {
           "id": 8008,
@@ -2110,7 +1171,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "19"
+          "viewers": "27"
         },
         {
           "id": 5191,
@@ -2139,7 +1200,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "7"
         },
         {
           "id": 16623,
@@ -2168,7 +1229,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 17270,
@@ -2188,7 +1249,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "3"
+          "viewers": "0"
         },
         {
           "id": 31729,
@@ -2217,7 +1278,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "4"
         },
         {
           "id": 31730,
@@ -2253,7 +1314,7 @@
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-11-29T18:56:51.662198+00:00",
+    "captured_utc": "2026-11-30T01:02:06.218099+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
