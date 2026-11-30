@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1796033060,
+  "timestamp": 1796081390,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.059284210205078125,
+  "performance": 0.04033207893371582,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "11"
+          "viewers": "35"
         },
         {
           "id": 32708,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "38"
         },
         {
           "id": 33108,
@@ -94,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33137,
@@ -671,7 +671,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         }
       ]
     },
@@ -707,7 +707,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "12"
         },
         {
           "id": 33089,
@@ -752,7 +752,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "9"
         },
         {
           "id": 33091,
@@ -781,7 +781,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "13"
         },
         {
           "id": 33092,
@@ -855,7 +855,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "7"
         },
         {
           "id": 33095,
@@ -884,7 +884,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 33096,
@@ -929,7 +929,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "4"
         },
         {
           "id": 33098,
@@ -974,7 +974,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33147,
@@ -1093,7 +1093,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33148,
@@ -1615,7 +1615,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "43"
+          "viewers": "149"
         },
         {
           "id": 27496,
@@ -1644,7 +1644,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "8"
+          "viewers": "23"
         }
       ]
     },
@@ -1653,93 +1653,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 32792,
-          "name": "Lecce vs. Atalanta",
-          "tag": "Serie A",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/d82e4fbb8144264f2e594561c160ab5a-thumbnail.jpg",
-          "blurhash": "LZE-Xo{]rYozbIayf6j[9YOZg3Na",
-          "colors": [
-            "#ff6600",
-            "#2d5cae"
-          ],
-          "uri_name": "seriea/2026-11-30/lec-ata",
-          "starts_at": 1796059800,
-          "ends_at": 1796068800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1032792,
-              "name": "Lecce vs. Atalanta",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-11-30/lec-ata_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 32793,
-          "name": "Cagliari vs. AC Milan",
-          "tag": "Serie A",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/735b4ac3c0ad525e27ad794bdbf4a090-thumbnail.jpg",
-          "blurhash": "L6E1By3q*KR5t7ofjYWB00@@p{=|",
-          "colors": [
-            "#002350",
-            "#e21c2a"
-          ],
-          "uri_name": "seriea/2026-11-30/cag-mil",
-          "starts_at": 1796067900,
-          "ends_at": 1796076900,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1032793,
-              "name": "Cagliari vs. AC Milan",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-11-30/cag-mil_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 32764,
-          "name": "Espanyol vs. Getafe",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/a22f135898bdb59ff43fd1966f745ba1-thumbnail.jpg",
-          "blurhash": "L27nSCx54;UES5WmWCoN00Tz_0ZW",
-          "colors": [
-            "#0044a6",
-            "#0000cc"
-          ],
-          "uri_name": "laliga/2026-11-30/esp-get",
-          "starts_at": 1796068800,
-          "ends_at": 1796077800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1032764,
-              "name": "Espanyol vs. Getafe",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-11-30/esp-get_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
         {
           "id": 33177,
           "name": "Coventry City vs. Ipswich Town",
@@ -3891,36 +3804,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
-        },
-        {
-          "id": 33107,
-          "name": "Ottawa Senators vs. Nashville Predators",
-          "tag": "NHL",
-          "source_tag": "HD | Scripps Sports",
-          "poster": "https://static.ppvservices.st/assets/thumb/0c5ee16141d4191481c0be4d09f9f011-thumbnail.jpg",
-          "blurhash": "L6JO;805$]%Ks.jZj?W;00.hOaSc",
-          "colors": [
-            "#dd1a32",
-            "#fdba31"
-          ],
-          "uri_name": "nhl/2026-11-30/ott-nsh",
-          "starts_at": 1796061600,
-          "ends_at": 1796072400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033107,
-              "name": "Ottawa Senators vs. Nashville Predators",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-11-30/ott-nsh_540p",
-              "source_tag": "SD | Scripps Sports",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
+          "viewers": "9"
         },
         {
           "id": 33109,
@@ -3949,7 +3833,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33111,
@@ -3978,7 +3862,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33114,
@@ -4007,7 +3891,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "6"
         },
         {
           "id": 33116,
@@ -4036,7 +3920,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33119,
@@ -4065,7 +3949,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -4137,7 +4021,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "1"
         }
       ]
     },
@@ -4173,7 +4057,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "14"
+          "viewers": "4"
         }
       ]
     },
@@ -4419,7 +4303,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "15"
+          "viewers": "23"
         },
         {
           "id": 5191,
@@ -4477,7 +4361,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 17270,
@@ -4497,7 +4381,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 31729,
@@ -4526,7 +4410,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "5"
         },
         {
           "id": 31730,
@@ -4555,14 +4439,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "2"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-11-30T10:04:20.221136+00:00",
+    "captured_utc": "2026-11-30T23:29:44.647255+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
