@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1796452290,
+  "timestamp": 1796486380,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.0583338737487793,
+  "performance": 0.058557987213134766,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "6"
         },
         {
           "id": 33141,
@@ -81,7 +81,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "13"
         },
         {
           "id": 33144,
@@ -108,25 +108,9 @@
               "uri_name": "cfb/2026-12-05/tex-uga_540p",
               "source_tag": "SD | ABC",
               "locale": "en"
-            },
-            {
-              "id": 33145,
-              "name": "Texas Longhorns at Georgia Bulldogs",
-              "tag": "College Football",
-              "uri_name": "cfb/2026-12-05/tex-uga/skycast",
-              "source_tag": "HD | SkyCast",
-              "locale": "en"
-            },
-            {
-              "id": 1033145,
-              "name": "Texas Longhorns at Georgia Bulldogs",
-              "tag": "College Football",
-              "uri_name": "cfb/2026-12-05/tex-uga/skycast_540p",
-              "source_tag": "SD | SkyCast",
-              "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         },
         {
           "id": 33146,
@@ -155,7 +139,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33110,
@@ -213,7 +197,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33113,
@@ -532,7 +516,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -578,64 +562,6 @@
       "always_live": false,
       "streams": [
         {
-          "id": 33318,
-          "name": "Cairns Taipans vs. South East Melbourne Phoenix",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/66810d9a275fc3627ea6c42a5338a011-thumbnail.jpg",
-          "blurhash": "LTFYYa{SslbEofaxfQj[4pK0WYX8",
-          "colors": [
-            "#f69138",
-            "#69bf29"
-          ],
-          "uri_name": "nbl/2026-12-05/cns-pnx",
-          "starts_at": 1796452200,
-          "ends_at": 1796463000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033318,
-              "name": "Cairns Taipans vs. South East Melbourne Phoenix",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-05/cns-pnx_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "4"
-        },
-        {
-          "id": 33319,
-          "name": "Adelaide 36ers vs. Tasmania JackJumpers",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/e54113568595308d4d53de736f3fc012-thumbnail.jpg",
-          "blurhash": "LVC#^{{OwcoJbIWofQn+E2OUW=Sg",
-          "colors": [
-            "#ed302e",
-            "#008b45"
-          ],
-          "uri_name": "nbl/2026-12-05/adl-tas",
-          "starts_at": 1796459400,
-          "ends_at": 1796470200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033319,
-              "name": "Adelaide 36ers vs. Tasmania JackJumpers",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-05/adl-tas_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
           "id": 33321,
           "name": "Arizona Wildcats at St. John's Red Storm",
           "tag": "College Basketball",
@@ -662,7 +588,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33322,
@@ -691,7 +617,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33323,
@@ -749,7 +675,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33325,
@@ -1216,7 +1142,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33393,
@@ -1472,6 +1398,103 @@
       ]
     },
     {
+      "category": "Combat Sports",
+      "id": 33,
+      "always_live": false,
+      "streams": [
+        {
+          "id": 33406,
+          "name": "UFC Fight Night: Adesanya vs. Kopylov",
+          "tag": "MMA",
+          "source_tag": "HD | Paramount+",
+          "poster": "https://static.ppvservices.st/assets/thumb/bc896ad9b87b3654a3afd6a342ac29cb-thumbnail.jpg",
+          "blurhash": "LMO.:r4:*II9nLtQx]MwLgD%ICD*",
+          "colors": [
+            "#ffffff",
+            "#fdfdff"
+          ],
+          "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33406",
+          "starts_at": 1796482800,
+          "ends_at": 1796515200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Combat Sports",
+          "substreams": [
+            {
+              "id": 1033406,
+              "name": "UFC Fight Night: Adesanya vs. Kopylov",
+              "tag": "MMA",
+              "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33406_540p",
+              "source_tag": "SD | Paramount+",
+              "locale": "en"
+            },
+            {
+              "id": 33407,
+              "name": "UFC Fight Night: Adesanya vs. Kopylov",
+              "tag": "MMA",
+              "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33407",
+              "source_tag": "HD | Paramount+",
+              "locale": "es"
+            },
+            {
+              "id": 1033407,
+              "name": "UFC Fight Night: Adesanya vs. Kopylov",
+              "tag": "MMA",
+              "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33407_540p",
+              "source_tag": "SD | Paramount+",
+              "locale": "es"
+            },
+            {
+              "id": 33408,
+              "name": "UFC Fight Night: Adesanya vs. Kopylov",
+              "tag": "MMA",
+              "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33408",
+              "source_tag": "HD | Paramount+",
+              "locale": "pt"
+            },
+            {
+              "id": 1033408,
+              "name": "UFC Fight Night: Adesanya vs. Kopylov",
+              "tag": "MMA",
+              "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33408_540p",
+              "source_tag": "SD | Paramount+",
+              "locale": "pt"
+            }
+          ],
+          "viewers": "5491"
+        },
+        {
+          "id": 33409,
+          "name": "Benavidez vs. Cieslak",
+          "tag": "Boxing",
+          "source_tag": "HD | DAZN PPV",
+          "poster": "https://static.ppvservices.st/assets/thumb/d4e763c2e73952376ad63b05f6c8a977-thumbnail.jpg",
+          "blurhash": "LGECnCV[00t7_NR*9Ej]00R*?aof",
+          "colors": [
+            "#14191c",
+            "#000103"
+          ],
+          "uri_name": "benavidez-vs-cieslak-33409",
+          "starts_at": 1796511600,
+          "ends_at": 1796533200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Combat Sports",
+          "substreams": [
+            {
+              "id": 1033409,
+              "name": "Benavidez vs. Cieslak",
+              "tag": "Boxing",
+              "uri_name": "benavidez-vs-cieslak-33409_540p",
+              "source_tag": "SD | DAZN PPV",
+              "locale": "en"
+            }
+          ],
+          "viewers": "4"
+        }
+      ]
+    },
+    {
       "category": "Cricket",
       "id": 47,
       "always_live": false,
@@ -1535,7 +1558,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "20"
         },
         {
           "id": 27496,
@@ -1564,7 +1587,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "10"
         }
       ]
     },
@@ -1573,64 +1596,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 33187,
-          "name": "Chelsea vs. Liverpool",
-          "tag": "Premier League",
-          "source_tag": "HD | Premier League",
-          "poster": "https://static.ppvservices.st/assets/thumb/84c9da9953e0f36486ca09573b558b21-thumbnail.jpg",
-          "blurhash": "LEDH:d3s#URPofa|fQay00vfXRxt",
-          "colors": [
-            "#034694",
-            "#c8102e"
-          ],
-          "uri_name": "pl/2026-12-05/che-liv",
-          "starts_at": 1796473800,
-          "ends_at": 1796482800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033187,
-              "name": "Chelsea vs. Liverpool",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-05/che-liv_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
-          "id": 33159,
-          "name": "Racing Santander vs. Deportivo",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/f8e5690ee34e02ee9edfb59b95eb4efe-thumbnail.jpg",
-          "blurhash": "L47VMxCB9c^lRjbYayaf00,}?G9b",
-          "colors": [
-            "#007a33",
-            "#0055a5"
-          ],
-          "uri_name": "laliga/2026-12-05/rac-dep",
-          "starts_at": 1796475600,
-          "ends_at": 1796484600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033159,
-              "name": "Racing Santander vs. Deportivo",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-12-05/rac-dep_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
         {
           "id": 33198,
           "name": "Monza vs. Como",
@@ -1658,13 +1623,13 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "170"
         },
         {
           "id": 33169,
           "name": "1. FC Union Berlin vs. Hamburg SV",
           "tag": "Bundesliga",
-          "source_tag": "HD | Bundesliga",
+          "source_tag": "HD | Fandango",
           "poster": "https://static.ppvservices.st/assets/thumb/d0b33ec7042cb518e5fa49b575776c36-thumbnail.jpg",
           "blurhash": "LZEdJM{wrrS$j[jsfQfQ56K6kWad",
           "colors": [
@@ -1683,17 +1648,17 @@
               "name": "1. FC Union Berlin vs. Hamburg SV",
               "tag": "Bundesliga",
               "uri_name": "bundesliga/2026-12-05/fcu-hsv_540p",
-              "source_tag": "SD | Bundesliga",
+              "source_tag": "SD | Fandango",
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "409"
         },
         {
           "id": 33170,
           "name": "Bayer Leverkusen vs. Borussia Mönchengladbach",
           "tag": "Bundesliga",
-          "source_tag": "HD | Bundesliga",
+          "source_tag": "HD | Fandango",
           "poster": "https://static.ppvservices.st/assets/thumb/da11f767c1c01acbfcd623000077349a-thumbnail.jpg",
           "blurhash": "LYDb1p|2rrR*jujafQfQ9ZJ7ozkV",
           "colors": [
@@ -1712,17 +1677,17 @@
               "name": "Bayer Leverkusen vs. Borussia Mönchengladbach",
               "tag": "Bundesliga",
               "uri_name": "bundesliga/2026-12-05/b04-bmg_540p",
-              "source_tag": "SD | Bundesliga",
+              "source_tag": "SD | Fandango",
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "564"
         },
         {
           "id": 33171,
           "name": "FC Augsburg vs. FC Cologne",
           "tag": "Bundesliga",
-          "source_tag": "HD | Bundesliga",
+          "source_tag": "HD | Fandango",
           "poster": "https://static.ppvservices.st/assets/thumb/7738f914e3fdb273fe5868adb2491323-thumbnail.jpg",
           "blurhash": "L5J|^k3TQ8MKxaozj[V@00v$ui%f",
           "colors": [
@@ -1741,17 +1706,17 @@
               "name": "FC Augsburg vs. FC Cologne",
               "tag": "Bundesliga",
               "uri_name": "bundesliga/2026-12-05/fca-koe_540p",
-              "source_tag": "SD | Bundesliga",
+              "source_tag": "SD | Fandango",
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "218"
         },
         {
           "id": 33172,
           "name": "RB Leipzig vs. Mainz",
           "tag": "Bundesliga",
-          "source_tag": "HD | Bundesliga",
+          "source_tag": "HD | Fandango",
           "poster": "https://static.ppvservices.st/assets/thumb/eaf70ec74cb0b487f6989539269de9ff-thumbnail.jpg",
           "blurhash": "L9H[8a}uQ-VXsofkfQjZ00ITt,X-",
           "colors": [
@@ -1770,17 +1735,17 @@
               "name": "RB Leipzig vs. Mainz",
               "tag": "Bundesliga",
               "uri_name": "bundesliga/2026-12-05/rbl-m05_540p",
-              "source_tag": "SD | Bundesliga",
+              "source_tag": "SD | Fandango",
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "275"
         },
         {
           "id": 33173,
           "name": "SC Freiburg vs. TSG Hoffenheim",
           "tag": "Bundesliga",
-          "source_tag": "HD | Bundesliga",
+          "source_tag": "HD | Fandango",
           "poster": "https://static.ppvservices.st/assets/thumb/4f4b5d2ba7a5305d3a0fbc2051b30cd0-thumbnail.jpg",
           "blurhash": "LZE^v+{cwMogazoLfQay55OsXRS1",
           "colors": [
@@ -1799,17 +1764,17 @@
               "name": "SC Freiburg vs. TSG Hoffenheim",
               "tag": "Bundesliga",
               "uri_name": "bundesliga/2026-12-05/scf-tsg_540p",
-              "source_tag": "SD | Bundesliga",
+              "source_tag": "SD | Fandango",
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "194"
         },
         {
           "id": 33188,
           "name": "AFC Bournemouth vs. Hull City",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Stan Sport",
           "poster": "https://static.ppvservices.st/assets/thumb/bfb4200b89e061a9b981e3d735400c05-thumbnail.jpg",
           "blurhash": "L2Iog{0I-K*^WqV@WBoM00-bKkp_",
           "colors": [
@@ -1820,7 +1785,7 @@
           "starts_at": 1796482800,
           "ends_at": 1796491800,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-au",
           "category_name": "Football",
           "substreams": [
             {
@@ -1828,17 +1793,17 @@
               "name": "AFC Bournemouth vs. Hull City",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-05/bou-hul_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Stan Sport",
+              "locale": "en-au"
             }
           ],
-          "viewers": "0"
+          "viewers": "831"
         },
         {
           "id": 33189,
           "name": "Aston Villa vs. Crystal Palace",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Stan Sport",
           "poster": "https://static.ppvservices.st/assets/thumb/979215d240c8a3bf8ab18e9e3a162c9c-thumbnail.jpg",
           "blurhash": "L79G,r}fRRIDoexZayRk00D?xtyB",
           "colors": [
@@ -1849,7 +1814,7 @@
           "starts_at": 1796482800,
           "ends_at": 1796491800,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-au",
           "category_name": "Football",
           "substreams": [
             {
@@ -1857,17 +1822,17 @@
               "name": "Aston Villa vs. Crystal Palace",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-05/avl-cry_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Stan Sport",
+              "locale": "en-au"
             }
           ],
-          "viewers": "0"
+          "viewers": "2119"
         },
         {
           "id": 33190,
           "name": "Leeds United vs. Ipswich Town",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Stan Sport",
           "poster": "https://static.ppvservices.st/assets/thumb/e4495cefe2cf53084972cee05e682376-thumbnail.jpg",
           "blurhash": "L38EfIR1D+vs$kNHWVxZ00nt-.Xc",
           "colors": [
@@ -1878,7 +1843,7 @@
           "starts_at": 1796482800,
           "ends_at": 1796491800,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-au",
           "category_name": "Football",
           "substreams": [
             {
@@ -1886,17 +1851,17 @@
               "name": "Leeds United vs. Ipswich Town",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-05/lee-ips_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Stan Sport",
+              "locale": "en-au"
             }
           ],
-          "viewers": "0"
+          "viewers": "669"
         },
         {
           "id": 33191,
           "name": "Manchester United vs. Coventry City",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Stan Sport",
           "poster": "https://static.ppvservices.st/assets/thumb/07ce678de48b34ab5dacee04e37d9e2e-thumbnail.jpg",
           "blurhash": "LMFXVn_ho#XAj[j?a|f60LKka_f*",
           "colors": [
@@ -1907,7 +1872,7 @@
           "starts_at": 1796482800,
           "ends_at": 1796491800,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-au",
           "category_name": "Football",
           "substreams": [
             {
@@ -1915,11 +1880,11 @@
               "name": "Manchester United vs. Coventry City",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-05/mun-cov_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Stan Sport",
+              "locale": "en-au"
             }
           ],
-          "viewers": "0"
+          "viewers": "3484"
         },
         {
           "id": 33160,
@@ -1948,7 +1913,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "35"
         },
         {
           "id": 33221,
@@ -1977,7 +1942,7 @@
               "locale": "nl"
             }
           ],
-          "viewers": "0"
+          "viewers": "125"
         },
         {
           "id": 33208,
@@ -2006,7 +1971,7 @@
               "locale": "fr"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33199,
@@ -2035,7 +2000,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 33161,
@@ -2070,7 +2035,7 @@
           "id": 33174,
           "name": "Eintracht Frankfurt vs. Werder Bremen",
           "tag": "Bundesliga",
-          "source_tag": "HD | Bundesliga",
+          "source_tag": "HD | Fandango",
           "poster": "https://static.ppvservices.st/assets/thumb/67152e23b56f43b1f416ab4ef492d3ca-thumbnail.jpg",
           "blurhash": "LaE28={Pr=Ntj[jtfQfQ4:K0ozof",
           "colors": [
@@ -2089,7 +2054,7 @@
               "name": "Eintracht Frankfurt vs. Werder Bremen",
               "tag": "Bundesliga",
               "uri_name": "bundesliga/2026-12-05/sge-svw_540p",
-              "source_tag": "SD | Bundesliga",
+              "source_tag": "SD | Fandango",
               "locale": "en"
             }
           ],
@@ -2099,7 +2064,7 @@
           "id": 33192,
           "name": "Nottingham Forest vs. Brighton & Hove Albion",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Stan Sport",
           "poster": "https://static.ppvservices.st/assets/thumb/faf2cc2691170ec6587d74cb57c3e75c-thumbnail.jpg",
           "blurhash": "LREdxq{HwNo}jZjZfQbH0dO@X7Rj",
           "colors": [
@@ -2110,7 +2075,7 @@
           "starts_at": 1796491800,
           "ends_at": 1796500800,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-au",
           "category_name": "Football",
           "substreams": [
             {
@@ -2118,17 +2083,17 @@
               "name": "Nottingham Forest vs. Brighton & Hove Albion",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-05/nfo-bha_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Stan Sport",
+              "locale": "en-au"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33222,
           "name": "Sparta Rotterdam vs. NEC Nijmegen",
           "tag": "Eredivisie",
-          "source_tag": "HD | ESPN",
+          "source_tag": "HD | ESPN3",
           "poster": "https://static.ppvservices.st/assets/thumb/8a3c8b1b8d50d644530be64e92db8ed8-thumbnail.jpg",
           "blurhash": "L9G%J+*JMxDOnit7ayV@00DOx].8",
           "colors": [
@@ -2147,7 +2112,7 @@
               "name": "Sparta Rotterdam vs. NEC Nijmegen",
               "tag": "Eredivisie",
               "uri_name": "eredivisie/2026-12-05/spa-nec_540p",
-              "source_tag": "SD | ESPN",
+              "source_tag": "SD | ESPN3",
               "locale": "nl"
             }
           ],
@@ -2157,7 +2122,7 @@
           "id": 33223,
           "name": "AZ Alkmaar vs. PSV Eindhoven",
           "tag": "Eredivisie",
-          "source_tag": "HD | ESPN",
+          "source_tag": "HD | ESPN2",
           "poster": "https://static.ppvservices.st/assets/thumb/565c1d73da57f74744fdb3ccc5964567-thumbnail.jpg",
           "blurhash": "L4J4*$01m7_2rXkBf6WC00~pYj9G",
           "colors": [
@@ -2176,7 +2141,7 @@
               "name": "AZ Alkmaar vs. PSV Eindhoven",
               "tag": "Eredivisie",
               "uri_name": "eredivisie/2026-12-05/az-psv_540p",
-              "source_tag": "SD | ESPN",
+              "source_tag": "SD | ESPN2",
               "locale": "nl"
             }
           ],
@@ -2241,35 +2206,6 @@
           "viewers": "0"
         },
         {
-          "id": 33210,
-          "name": "Lens vs. Le Havre AC",
-          "tag": "Ligue 1",
-          "source_tag": "HD | Ligue 1+",
-          "poster": "https://static.ppvservices.st/assets/thumb/1d526b873a45c7f940ddc0fc9bf687c4-thumbnail.jpg",
-          "blurhash": "LZDtbd|sw0R.j[j[j[f69tJBXRk8",
-          "colors": [
-            "#e30613",
-            "#003259"
-          ],
-          "uri_name": "ligue1/2026-12-05/rcl-hac",
-          "starts_at": 1796499900,
-          "ends_at": 1796508900,
-          "always_live": 0,
-          "locale": "fr",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033210,
-              "name": "Lens vs. Le Havre AC",
-              "tag": "Ligue 1",
-              "uri_name": "ligue1/2026-12-05/rcl-hac_540p",
-              "source_tag": "SD | Ligue 1+",
-              "locale": "fr"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
           "id": 33211,
           "name": "Paris FC vs. Le Mans",
           "tag": "Ligue 1",
@@ -2296,7 +2232,7 @@
               "locale": "fr"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33212,
@@ -2354,13 +2290,13 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 33193,
           "name": "Brentford vs. Manchester City",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Stan Sport",
           "poster": "https://static.ppvservices.st/assets/thumb/23489b01a62172fa035abc096808c8ed-thumbnail.jpg",
           "blurhash": "LPGaLq_hs=ozj[jtfQjs00O@bES5",
           "colors": [
@@ -2371,7 +2307,7 @@
           "starts_at": 1796500800,
           "ends_at": 1796509800,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-au",
           "category_name": "Football",
           "substreams": [
             {
@@ -2379,11 +2315,11 @@
               "name": "Brentford vs. Manchester City",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-05/bre-mci_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Stan Sport",
+              "locale": "en-au"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33224,
@@ -2702,7 +2638,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33164,
@@ -3115,7 +3051,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 33377,
@@ -3509,147 +3445,6 @@
       "always_live": false,
       "streams": [
         {
-          "id": 33350,
-          "name": "Abu Dhabi Grand Prix - Practice 3",
-          "tag": "Formula 1",
-          "source_tag": "HD | Sky Sports F1",
-          "poster": "https://static.ppvservices.st/assets/thumb/2a02d4884eb36e35a467275cf5a542b0-thumbnail.jpg",
-          "blurhash": "L7A,d@4TrsxZ~q00%2?HwKn4%1oz",
-          "colors": [
-            "#101113",
-            "#414954"
-          ],
-          "uri_name": "f1/2026/united-arab-emirates/fp3",
-          "starts_at": 1796466600,
-          "ends_at": 1796473800,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Motorsports",
-          "substreams": [
-            {
-              "id": 1033350,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "f1/2026/united-arab-emirates/fp3_540p",
-              "source_tag": "SD | Sky Sports F1",
-              "locale": "en-gb"
-            },
-            {
-              "id": 33351,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33351",
-              "source_tag": "HD | Apple TV (F1TV)",
-              "locale": "en-us"
-            },
-            {
-              "id": 1033351,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33351_540p",
-              "source_tag": "SD | Apple TV (F1TV)",
-              "locale": "en-us"
-            },
-            {
-              "id": 33353,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33353",
-              "source_tag": "HD | DAZN F1",
-              "locale": "es"
-            },
-            {
-              "id": 1033353,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33353_540p",
-              "source_tag": "SD | DAZN F1",
-              "locale": "es"
-            },
-            {
-              "id": 33354,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33354",
-              "source_tag": "HD | Sky Sport F1",
-              "locale": "de"
-            },
-            {
-              "id": 1033354,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33354_540p",
-              "source_tag": "SD | Sky Sport F1",
-              "locale": "de"
-            },
-            {
-              "id": 33355,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33355",
-              "source_tag": "HD | V Sport Motor",
-              "locale": "sv"
-            },
-            {
-              "id": 1033355,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33355_540p",
-              "source_tag": "SD | V Sport Motor",
-              "locale": "sv"
-            },
-            {
-              "id": 33356,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33356",
-              "source_tag": "HD | Viaplay",
-              "locale": "nl"
-            },
-            {
-              "id": 1033356,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33356_540p",
-              "source_tag": "SD | Viaplay",
-              "locale": "nl"
-            },
-            {
-              "id": 33357,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33357",
-              "source_tag": "HD | Nova Sport 5",
-              "locale": "cs"
-            },
-            {
-              "id": 1033357,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33357_540p",
-              "source_tag": "SD | Nova Sport 5",
-              "locale": "cs"
-            },
-            {
-              "id": 33358,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33358",
-              "source_tag": "HD | Eleven Sports 1",
-              "locale": "pl"
-            },
-            {
-              "id": 1033358,
-              "name": "Abu Dhabi Grand Prix - Practice 3",
-              "tag": "Formula 1",
-              "uri_name": "abu-dhabi-grand-prix---practice-3-33358_540p",
-              "source_tag": "SD | Eleven Sports 1",
-              "locale": "pl"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
           "id": 33359,
           "name": "Abu Dhabi Grand Prix - Qualifying",
           "tag": "Formula 1",
@@ -3788,7 +3583,7 @@
               "locale": "pl"
             }
           ],
-          "viewers": "1"
+          "viewers": "871"
         },
         {
           "id": 33368,
@@ -3929,7 +3724,7 @@
               "locale": "pl"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -3965,7 +3760,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         }
       ]
     },
@@ -4073,7 +3868,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "11"
+          "viewers": "7"
         },
         {
           "id": 3663,
@@ -4102,7 +3897,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         },
         {
           "id": 8008,
@@ -4131,7 +3926,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "30"
+          "viewers": "13"
         },
         {
           "id": 5191,
@@ -4189,7 +3984,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "2"
         },
         {
           "id": 17270,
@@ -4209,7 +4004,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "3"
+          "viewers": "0"
         },
         {
           "id": 31729,
@@ -4238,7 +4033,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 31730,
@@ -4274,7 +4069,7 @@
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-05T06:31:27.851972+00:00",
+    "captured_utc": "2026-12-05T15:59:35.379087+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
