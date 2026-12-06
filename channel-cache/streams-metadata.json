@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1796510290,
+  "timestamp": 1796528220,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.08250093460083008,
+  "performance": 0.07831692695617676,
   "streams": [
     {
       "category": "American Football",
@@ -36,36 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
-        },
-        {
-          "id": 33144,
-          "name": "Texas Longhorns at Georgia Bulldogs",
-          "tag": "College Football",
-          "source_tag": "HD | ABC",
-          "poster": "https://static.ppvservices.st/assets/thumb/fc82038823b04771c7bdd73ea1b159f9-thumbnail.jpg",
-          "blurhash": "L3FDMZYrbCJ.xabHj[ay00I]kX+v",
-          "colors": [
-            "#af5c37",
-            "#ba0c2f"
-          ],
-          "uri_name": "cfb/2026-12-05/tex-uga",
-          "starts_at": 1796504400,
-          "ends_at": 1796518800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033144,
-              "name": "Texas Longhorns at Georgia Bulldogs",
-              "tag": "College Football",
-              "uri_name": "cfb/2026-12-05/tex-uga_540p",
-              "source_tag": "SD | ABC",
-              "locale": "en"
-            }
-          ],
-          "viewers": "4280"
+          "viewers": "7"
         },
         {
           "id": 33146,
@@ -94,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "3453"
         },
         {
           "id": 33110,
@@ -181,7 +152,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33115,
@@ -507,7 +478,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         }
       ]
     },
@@ -516,180 +487,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 33326,
-          "name": "Tarleton State Texans at Pittsburgh Panthers",
-          "tag": "College Basketball",
-          "source_tag": "HD | ACCNX",
-          "poster": "https://static.ppvservices.st/assets/thumb/95c055d8ab5e88704fba8427368127c8-thumbnail.jpg",
-          "blurhash": "L68;DiNnIvVUogt6a#ax00v{%1X=",
-          "colors": [
-            "#000000",
-            "#003594"
-          ],
-          "uri_name": "cbb/2026-12-05/tar-pitt",
-          "starts_at": 1796500800,
-          "ends_at": 1796511600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033326,
-              "name": "Tarleton State Texans at Pittsburgh Panthers",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-05/tar-pitt_540p",
-              "source_tag": "SD | ACCNX",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
-          "id": 33327,
-          "name": "Northwestern Wildcats at BYU Cougars",
-          "tag": "College Basketball",
-          "source_tag": "HD | NBCSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/16bdddd140336f412ccd9061a92541f7-thumbnail.jpg",
-          "blurhash": "L58g?:D4V]_2fmjsj@ay00_Nt64p",
-          "colors": [
-            "#492f92",
-            "#0047ba"
-          ],
-          "uri_name": "cbb/2026-12-05/nu-byu",
-          "starts_at": 1796504400,
-          "ends_at": 1796515200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033327,
-              "name": "Northwestern Wildcats at BYU Cougars",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-05/nu-byu_540p",
-              "source_tag": "SD | NBCSN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "18"
-        },
-        {
-          "id": 33328,
-          "name": "USC Trojans at Oregon Ducks",
-          "tag": "College Basketball",
-          "source_tag": "HD | BTN",
-          "poster": "https://static.ppvservices.st/assets/thumb/e2807373b301f9dfaf46fdbb675e10e7-thumbnail.jpg",
-          "blurhash": "L8BWI*_U$x%?oejaj[j@04q7X9D;",
-          "colors": [
-            "#9d2235",
-            "#00934b"
-          ],
-          "uri_name": "cbb/2026-12-05/usc-ore",
-          "starts_at": 1796504400,
-          "ends_at": 1796515200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033328,
-              "name": "USC Trojans at Oregon Ducks",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-05/usc-ore_540p",
-              "source_tag": "SD | BTN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "34"
-        },
-        {
-          "id": 33329,
-          "name": "Stetson Hatters at Miami Hurricanes",
-          "tag": "College Basketball",
-          "source_tag": "HD | ACC Network",
-          "poster": "https://static.ppvservices.st/assets/thumb/874dc119d03bc92260ff2818f449b0d3-thumbnail.jpg",
-          "blurhash": "L8Ed^l22+v:js:bbayWB00{eozXn",
-          "colors": [
-            "#0a5640",
-            "#f47423"
-          ],
-          "uri_name": "cbb/2026-12-05/stet-mia",
-          "starts_at": 1796508000,
-          "ends_at": 1796518800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033329,
-              "name": "Stetson Hatters at Miami Hurricanes",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-05/stet-mia_540p",
-              "source_tag": "SD | ACC Network",
-              "locale": "en"
-            }
-          ],
-          "viewers": "7"
-        },
-        {
-          "id": 33330,
-          "name": "Texas State Bobcats at Houston Cougars",
-          "tag": "College Basketball",
-          "source_tag": "HD | ESPN2",
-          "poster": "https://static.ppvservices.st/assets/thumb/643c229e8479a89a689ba7a0e263ca4f-thumbnail.jpg",
-          "blurhash": "LADQ7n0{r?=zn*bHayoL0y}abbIo",
-          "colors": [
-            "#501214",
-            "#c8102e"
-          ],
-          "uri_name": "cbb/2026-12-05/txst-hou",
-          "starts_at": 1796509800,
-          "ends_at": 1796520600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033330,
-              "name": "Texas State Bobcats at Houston Cougars",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-05/txst-hou_540p",
-              "source_tag": "SD | ESPN2",
-              "locale": "en"
-            }
-          ],
-          "viewers": "7"
-        },
-        {
-          "id": 33316,
-          "name": "Boston Celtics vs. Detroit Pistons",
-          "tag": "NBA",
-          "source_tag": "HD | Prime Video",
-          "poster": "https://static.ppvservices.st/assets/thumb/cb49517d34d8b1028bbb732c025ef540-thumbnail.jpg",
-          "blurhash": "L99kBE8fNa:ma{WUj[oL00:Wt7GF",
-          "colors": [
-            "#008348",
-            "#1d428a"
-          ],
-          "uri_name": "nba/2026-12-05/bos-det",
-          "starts_at": 1796517000,
-          "ends_at": 1796527800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033316,
-              "name": "Boston Celtics vs. Detroit Pistons",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-05/bos-det_540p",
-              "source_tag": "SD | Prime Video",
-              "locale": "en"
-            }
-          ],
-          "viewers": "6"
-        },
         {
           "id": 33317,
           "name": "Memphis Grizzlies vs. Portland Trail Blazers",
@@ -717,7 +514,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3122"
         },
         {
           "id": 33320,
@@ -775,7 +572,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         },
         {
           "id": 33401,
@@ -1213,67 +1010,6 @@
       "always_live": false,
       "streams": [
         {
-          "id": 33406,
-          "name": "UFC Fight Night: Adesanya vs. Kopylov",
-          "tag": "MMA",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/bc896ad9b87b3654a3afd6a342ac29cb-thumbnail.jpg",
-          "blurhash": "LMO.:r4:*II9nLtQx]MwLgD%ICD*",
-          "colors": [
-            "#ffffff",
-            "#fdfdff"
-          ],
-          "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33406",
-          "starts_at": 1796482800,
-          "ends_at": 1796515200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Combat Sports",
-          "substreams": [
-            {
-              "id": 1033406,
-              "name": "UFC Fight Night: Adesanya vs. Kopylov",
-              "tag": "MMA",
-              "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33406_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            },
-            {
-              "id": 33407,
-              "name": "UFC Fight Night: Adesanya vs. Kopylov",
-              "tag": "MMA",
-              "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33407",
-              "source_tag": "HD | Paramount+",
-              "locale": "es"
-            },
-            {
-              "id": 1033407,
-              "name": "UFC Fight Night: Adesanya vs. Kopylov",
-              "tag": "MMA",
-              "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33407_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "es"
-            },
-            {
-              "id": 33408,
-              "name": "UFC Fight Night: Adesanya vs. Kopylov",
-              "tag": "MMA",
-              "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33408",
-              "source_tag": "HD | Paramount+",
-              "locale": "pt"
-            },
-            {
-              "id": 1033408,
-              "name": "UFC Fight Night: Adesanya vs. Kopylov",
-              "tag": "MMA",
-              "uri_name": "ufc-fight-night-adesanya-vs-kopylov-33408_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "pt"
-            }
-          ],
-          "viewers": "1650"
-        },
-        {
           "id": 33409,
           "name": "Benavidez vs. Cieslak",
           "tag": "Boxing",
@@ -1300,7 +1036,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "103"
+          "viewers": "6001"
         }
       ]
     },
@@ -1368,7 +1104,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "6"
         },
         {
           "id": 27496,
@@ -1397,7 +1133,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "4"
         }
       ]
     },
@@ -1578,7 +1314,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33195,
@@ -1723,7 +1459,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33228,
@@ -1839,7 +1575,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33203,
@@ -2107,181 +1843,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
-        },
-        {
-          "id": 33380,
-          "name": "New Jersey Devils vs. Pittsburgh Penguins",
-          "tag": "NHL",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/09385e0c3998f3a1f16ecc1b4efd577e-thumbnail.jpg",
-          "blurhash": "LVD%wS|ew0W.oLjZfQfk5QJ*bbWX",
-          "colors": [
-            "#e30b2b",
-            "#000000"
-          ],
-          "uri_name": "nhl/2026-12-05/nj-pit",
-          "starts_at": 1796500800,
-          "ends_at": 1796511600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033380,
-              "name": "New Jersey Devils vs. Pittsburgh Penguins",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-05/nj-pit_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "267"
-        },
-        {
-          "id": 33381,
-          "name": "Washington Capitals vs. Calgary Flames",
-          "tag": "NHL",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/411b6420c964e819a2ee3a09e5188a3b-thumbnail.jpg",
-          "blurhash": "L2ITtn2^u*{w$PayjZbH00[TP.7N",
-          "colors": [
-            "#d71830",
-            "#dd1a32"
-          ],
-          "uri_name": "nhl/2026-12-05/wsh-cgy",
-          "starts_at": 1796502600,
-          "ends_at": 1796513400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033381,
-              "name": "Washington Capitals vs. Calgary Flames",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-05/wsh-cgy_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "98"
-        },
-        {
-          "id": 33382,
-          "name": "Tampa Bay Lightning vs. Ottawa Senators",
-          "tag": "NHL",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/71c01489d7e37bf0469e6b4ac4c68e21-thumbnail.jpg",
-          "blurhash": "LBDHXO3s+cVEoLWqayay00+GXl%M",
-          "colors": [
-            "#003e7e",
-            "#dd1a32"
-          ],
-          "uri_name": "nhl/2026-12-05/tb-ott",
-          "starts_at": 1796515200,
-          "ends_at": 1796526000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033382,
-              "name": "Tampa Bay Lightning vs. Ottawa Senators",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-05/tb-ott_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33383,
-          "name": "Colorado Avalanche vs. New York Rangers",
-          "tag": "NHL",
-          "source_tag": "HD | MSG",
-          "poster": "https://static.ppvservices.st/assets/thumb/a98ed7ee5258653a4f1646b4d4baab82-thumbnail.jpg",
-          "blurhash": "L7A0X@_hVax]aejYjtWW00TMx[I=",
-          "colors": [
-            "#860038",
-            "#0056ae"
-          ],
-          "uri_name": "nhl/2026-12-05/col-nyr",
-          "starts_at": 1796515200,
-          "ends_at": 1796526000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033383,
-              "name": "Colorado Avalanche vs. New York Rangers",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-05/col-nyr_540p",
-              "source_tag": "SD | MSG",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
-          "id": 33384,
-          "name": "Toronto Maple Leafs vs. Carolina Hurricanes",
-          "tag": "NHL",
-          "source_tag": "HD | CARNHL",
-          "poster": "https://static.ppvservices.st/assets/thumb/66a64ddae0c2c1a11086f010592a1a4e-thumbnail.jpg",
-          "blurhash": "LBE1I03?:-R5f6WVfkj[00+GO=-o",
-          "colors": [
-            "#003e7e",
-            "#e30426"
-          ],
-          "uri_name": "nhl/2026-12-05/tor-car",
-          "starts_at": 1796515200,
-          "ends_at": 1796526000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033384,
-              "name": "Toronto Maple Leafs vs. Carolina Hurricanes",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-05/tor-car_540p",
-              "source_tag": "SD | CARNHL",
-              "locale": "en"
-            }
-          ],
           "viewers": "2"
-        },
-        {
-          "id": 33385,
-          "name": "Winnipeg Jets vs. Vegas Golden Knights",
-          "tag": "NHL",
-          "source_tag": "HD | Scripps Sports",
-          "poster": "https://static.ppvservices.st/assets/thumb/577c5e8ad0e129941c53ad9f914d58bb-thumbnail.jpg",
-          "blurhash": "L67d@3tpIUI9ofa#ayj@00I9%L%N",
-          "colors": [
-            "#002d62",
-            "#344043"
-          ],
-          "uri_name": "nhl/2026-12-05/wpg-vgk",
-          "starts_at": 1796515200,
-          "ends_at": 1796526000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033385,
-              "name": "Winnipeg Jets vs. Vegas Golden Knights",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-05/wpg-vgk_540p",
-              "source_tag": "SD | Scripps Sports",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
         },
         {
           "id": 33386,
@@ -2310,7 +1872,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "87"
         },
         {
           "id": 33387,
@@ -2339,7 +1901,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "104"
         },
         {
           "id": 33388,
@@ -2368,7 +1930,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "189"
         }
       ]
     },
@@ -2552,7 +2114,7 @@
               "locale": "pl"
             }
           ],
-          "viewers": "4"
+          "viewers": "3"
         }
       ]
     },
@@ -2588,7 +2150,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         }
       ]
     },
@@ -2660,7 +2222,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "22"
         }
       ]
     },
@@ -2696,7 +2258,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "12"
+          "viewers": "17"
         },
         {
           "id": 3663,
@@ -2725,7 +2287,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "0"
         },
         {
           "id": 8008,
@@ -2754,7 +2316,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "16"
+          "viewers": "19"
         },
         {
           "id": 5191,
@@ -2783,7 +2345,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 16623,
@@ -2832,7 +2394,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 31729,
@@ -2861,7 +2423,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 31730,
@@ -2890,14 +2452,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "0"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-05T22:38:07.349302+00:00",
+    "captured_utc": "2026-12-06T03:36:55.636957+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
