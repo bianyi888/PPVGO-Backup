@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1796729760,
+  "timestamp": 1796770020,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.0587460994720459,
+  "performance": 0.058122873306274414,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "7"
         },
         {
           "id": 33429,
@@ -210,7 +210,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33439,
@@ -507,7 +507,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "10"
+          "viewers": "7"
         }
       ]
     },
@@ -543,7 +543,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "6"
         },
         {
           "id": 33448,
@@ -601,7 +601,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "11"
         },
         {
           "id": 33450,
@@ -833,7 +833,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 33458,
@@ -1046,7 +1046,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "6"
         },
         {
           "id": 27496,
@@ -1075,7 +1075,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         }
       ]
     },
@@ -1085,265 +1085,33 @@
       "always_live": false,
       "streams": [
         {
-          "id": 33508,
-          "name": "Viking FK vs. Feyenoord Rotterdam",
+          "id": 33589,
+          "name": "The Golazo Show",
           "tag": "Champions League",
-          "source_tag": "HD | Champions League",
-          "poster": "https://static.ppvservices.st/assets/thumb/c44b3ab1d67c1ef6d66ed651d6aee84c-thumbnail.jpg",
-          "blurhash": "L6D%U$0@|4K%oLa}fQa|00-.Ft[B",
+          "source_tag": "HD | Paramount+",
+          "poster": "https://static.ppvservices.st/assets/thumb/101ad164ae332c52a02f84d5994156c9-thumbnail.jpg",
+          "blurhash": "L83cDOj]Dgaya$fQayfQI7ay%Qj@",
           "colors": [
-            "#000080",
-            "#e30613"
+            "#001a66",
+            "#001a66"
           ],
-          "uri_name": "ucl/2026-12-08/vfk-fey",
-          "starts_at": 1796751900,
-          "ends_at": 1796760900,
+          "uri_name": "the-golazo-show-33589",
+          "starts_at": 1796756400,
+          "ends_at": 1796770800,
           "always_live": 0,
           "locale": "en",
           "category_name": "Football",
           "substreams": [
             {
-              "id": 1033508,
-              "name": "Viking FK vs. Feyenoord Rotterdam",
+              "id": 1033589,
+              "name": "The Golazo Show",
               "tag": "Champions League",
-              "uri_name": "ucl/2026-12-08/vfk-fey_540p",
-              "source_tag": "SD | Champions League",
+              "uri_name": "the-golazo-show-33589_540p",
+              "source_tag": "SD | Paramount+",
               "locale": "en"
             }
           ],
-          "viewers": "0"
-        },
-        {
-          "id": 33509,
-          "name": "Villarreal vs. Sabah FK",
-          "tag": "Champions League",
-          "source_tag": "HD | Champions League",
-          "poster": "https://static.ppvservices.st/assets/thumb/3e9b00abf295362f76e80b59d0b1027d-thumbnail.jpg",
-          "blurhash": "LYELKy}{xbafoKbFfQjt9sIwWUS6",
-          "colors": [
-            "#f4c300",
-            "#2020ee"
-          ],
-          "uri_name": "ucl/2026-12-08/vil-sab",
-          "starts_at": 1796751900,
-          "ends_at": 1796760900,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033509,
-              "name": "Villarreal vs. Sabah FK",
-              "tag": "Champions League",
-              "uri_name": "ucl/2026-12-08/vil-sab_540p",
-              "source_tag": "SD | Champions League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33510,
-          "name": "AEK Athens vs. Galatasaray",
-          "tag": "Champions League",
-          "source_tag": "HD | Champions League",
-          "poster": "https://static.ppvservices.st/assets/thumb/f43371d9eea5877eb1463f49dd079038-thumbnail.jpg",
-          "blurhash": "LXIgl8?%pCtRoffkfQj?0MV#aPM|",
-          "colors": [
-            "#ffff00",
-            "#a90432"
-          ],
-          "uri_name": "ucl/2026-12-08/aek-gal",
-          "starts_at": 1796760000,
-          "ends_at": 1796769000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033510,
-              "name": "AEK Athens vs. Galatasaray",
-              "tag": "Champions League",
-              "uri_name": "ucl/2026-12-08/aek-gal_540p",
-              "source_tag": "SD | Champions League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33511,
-          "name": "AS Roma vs. Sporting CP",
-          "tag": "Champions League",
-          "source_tag": "HD | Champions League",
-          "poster": "https://static.ppvservices.st/assets/thumb/dfd241bb89ff88789e722493fc573d24-thumbnail.jpg",
-          "blurhash": "LF9%eY_+s+OsoeoLfQay4pKibbnh",
-          "colors": [
-            "#970a2c",
-            "#008057"
-          ],
-          "uri_name": "ucl/2026-12-08/roma-scp",
-          "starts_at": 1796760000,
-          "ends_at": 1796769000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033511,
-              "name": "AS Roma vs. Sporting CP",
-              "tag": "Champions League",
-              "uri_name": "ucl/2026-12-08/roma-scp_540p",
-              "source_tag": "SD | Champions League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
-          "id": 33512,
-          "name": "Aston Villa vs. Paris Saint-Germain",
-          "tag": "Champions League",
-          "source_tag": "HD | Champions League",
-          "poster": "https://static.ppvservices.st/assets/thumb/3aa81caefc8dd6bd6a2a5c7ab5fefefd-thumbnail.jpg",
-          "blurhash": "L68W?%}3i%M+t7ocfQWE00EVtPtk",
-          "colors": [
-            "#670e36",
-            "#0033a0"
-          ],
-          "uri_name": "ucl/2026-12-08/avl-psg",
-          "starts_at": 1796760000,
-          "ends_at": 1796769000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033512,
-              "name": "Aston Villa vs. Paris Saint-Germain",
-              "tag": "Champions League",
-              "uri_name": "ucl/2026-12-08/avl-psg_540p",
-              "source_tag": "SD | Champions League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33513,
-          "name": "Barcelona vs. Manchester City",
-          "tag": "Champions League",
-          "source_tag": "HD | Champions League",
-          "poster": "https://static.ppvservices.st/assets/thumb/e51923af6a2d16d2a7ab5b283200bf9b-thumbnail.jpg",
-          "blurhash": "L9D99]?_cEtnt6s,fRWD00T}nhNF",
-          "colors": [
-            "#a50044",
-            "#6cabdd"
-          ],
-          "uri_name": "ucl/2026-12-08/bar-mci",
-          "starts_at": 1796760000,
-          "ends_at": 1796769000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033513,
-              "name": "Barcelona vs. Manchester City",
-              "tag": "Champions League",
-              "uri_name": "ucl/2026-12-08/bar-mci_540p",
-              "source_tag": "SD | Champions League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "3"
-        },
-        {
-          "id": 33514,
-          "name": "Bayern Munich vs. Slavia Prague",
-          "tag": "Champions League",
-          "source_tag": "HD | Champions League",
-          "poster": "https://static.ppvservices.st/assets/thumb/94c5df2ada3141bcc3681dd94e472b29-thumbnail.jpg",
-          "blurhash": "L7IKb,%%nOZMsoa}f6js00QlXScs",
-          "colors": [
-            "#dc052d",
-            "#d7141a"
-          ],
-          "uri_name": "ucl/2026-12-08/bay-slp",
-          "starts_at": 1796760000,
-          "ends_at": 1796769000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033514,
-              "name": "Bayern Munich vs. Slavia Prague",
-              "tag": "Champions League",
-              "uri_name": "ucl/2026-12-08/bay-slp_540p",
-              "source_tag": "SD | Champions League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33515,
-          "name": "Manchester United vs. RB Leipzig",
-          "tag": "Champions League",
-          "source_tag": "HD | Champions League",
-          "poster": "https://static.ppvservices.st/assets/thumb/a17bbf2101e5059c34d0a5e3ce48fd62-thumbnail.jpg",
-          "blurhash": "L3In5mDzrDcbxGaxf6j]00pMTdq?",
-          "colors": [
-            "#da020e",
-            "#e30613"
-          ],
-          "uri_name": "ucl/2026-12-08/mun-rbl",
-          "starts_at": 1796760000,
-          "ends_at": 1796769000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033515,
-              "name": "Manchester United vs. RB Leipzig",
-              "tag": "Champions League",
-              "uri_name": "ucl/2026-12-08/mun-rbl_540p",
-              "source_tag": "SD | Champions League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33516,
-          "name": "Napoli vs. Club Brugge",
-          "tag": "Champions League",
-          "source_tag": "HD | Champions League",
-          "poster": "https://static.ppvservices.st/assets/thumb/e00685983a9e893ded12e7a34639d79b-thumbnail.jpg",
-          "blurhash": "LO5j8+YRX8n$a}j[fQayH;nMoJaf",
-          "colors": [
-            "#00a1e6",
-            "#0a2e7a"
-          ],
-          "uri_name": "ucl/2026-12-08/nap-bru",
-          "starts_at": 1796760000,
-          "ends_at": 1796769000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033516,
-              "name": "Napoli vs. Club Brugge",
-              "tag": "Champions League",
-              "uri_name": "ucl/2026-12-08/nap-bru_540p",
-              "source_tag": "SD | Champions League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
+          "viewers": "521"
         },
         {
           "id": 33517,
@@ -1401,7 +1169,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33459,
@@ -1459,7 +1227,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 33520,
@@ -4337,7 +4105,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         },
         {
           "id": 33575,
@@ -4366,7 +4134,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33576,
@@ -4424,7 +4192,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33578,
@@ -4482,7 +4250,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33580,
@@ -4569,7 +4337,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33583,
@@ -4735,7 +4503,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "5"
         }
       ]
     },
@@ -4923,7 +4691,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "15"
+          "viewers": "18"
         },
         {
           "id": 3663,
@@ -4981,7 +4749,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "8"
+          "viewers": "22"
         },
         {
           "id": 5191,
@@ -5010,7 +4778,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         },
         {
           "id": 16623,
@@ -5039,7 +4807,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "3"
         },
         {
           "id": 17270,
@@ -5059,7 +4827,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "1"
+          "viewers": "3"
         },
         {
           "id": 31729,
@@ -5088,7 +4856,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 31730,
@@ -5124,7 +4892,7 @@
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-08T11:36:00.550703+00:00",
+    "captured_utc": "2026-12-08T22:46:56.906872+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
