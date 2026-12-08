@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1796644250,
+  "timestamp": 1796691440,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.060957908630371094,
+  "performance": 0.11974978446960449,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "8"
+          "viewers": "63"
         },
         {
           "id": 33133,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "759"
         },
         {
           "id": 33429,
@@ -123,7 +123,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33433,
@@ -181,7 +181,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33436,
@@ -536,7 +536,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         }
       ]
     },
@@ -588,7 +588,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3096"
         },
         {
           "id": 33423,
@@ -617,7 +617,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "96"
         },
         {
           "id": 33419,
@@ -646,7 +646,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1237"
         },
         {
           "id": 33420,
@@ -691,7 +691,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "15"
         },
         {
           "id": 33422,
@@ -720,7 +720,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "155"
         },
         {
           "id": 33424,
@@ -1165,7 +1165,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "9"
+          "viewers": "5"
         },
         {
           "id": 27496,
@@ -1194,7 +1194,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         }
       ]
     },
@@ -1203,93 +1203,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 33205,
-          "name": "Venezia vs. Sassuolo",
-          "tag": "Serie A",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/44fe214676e46a65cede595424be2c3d-thumbnail.jpg",
-          "blurhash": "L7C;t+1G*dXms:f6jYj[00=yuP+b",
-          "colors": [
-            "#000000",
-            "#e30613"
-          ],
-          "uri_name": "seriea/2026-12-07/ven-sas",
-          "starts_at": 1796664600,
-          "ends_at": 1796673600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033205,
-              "name": "Venezia vs. Sassuolo",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-12-07/ven-sas_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
-          "id": 33206,
-          "name": "Fiorentina vs. Cagliari",
-          "tag": "Serie A",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/5634eb7152dd24c941b46b56e64dd163-thumbnail.jpg",
-          "blurhash": "L59Zvh+U00xt%2ofaxWB00S]_NNF",
-          "colors": [
-            "#4b0082",
-            "#002350"
-          ],
-          "uri_name": "seriea/2026-12-07/fio-cag",
-          "starts_at": 1796672700,
-          "ends_at": 1796681700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033206,
-              "name": "Fiorentina vs. Cagliari",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-12-07/fio-cag_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33167,
-          "name": "Sevilla vs. Málaga",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/19151fa4bd44effda1cd8c21b7bf97db-thumbnail.jpg",
-          "blurhash": "LXD*xJ{JwhR*oeazayj?55K5baf,",
-          "colors": [
-            "#e30613",
-            "#0088ce"
-          ],
-          "uri_name": "laliga/2026-12-07/sev-mcf",
-          "starts_at": 1796673600,
-          "ends_at": 1796682600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033167,
-              "name": "Sevilla vs. Málaga",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-12-07/sev-mcf_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
         {
           "id": 33508,
           "name": "Viking FK vs. Feyenoord Rotterdam",
@@ -1375,7 +1288,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33511,
@@ -1433,7 +1346,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33513,
@@ -2187,7 +2100,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33547,
@@ -4543,36 +4456,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
-        },
-        {
-          "id": 33428,
-          "name": "Colorado Avalanche vs. New York Islanders",
-          "tag": "NHL",
-          "source_tag": "HD | MSGSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/429ee7bc9106440236251c9dae6a8d8a-thumbnail.jpg",
-          "blurhash": "L5AcS@_hQ:=wogaKayoz00xw%fAw",
-          "colors": [
-            "#860038",
-            "#00529b"
-          ],
-          "uri_name": "nhl/2026-12-07/col-nyi",
-          "starts_at": 1796666400,
-          "ends_at": 1796677200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033428,
-              "name": "Colorado Avalanche vs. New York Islanders",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-07/col-nyi_540p",
-              "source_tag": "SD | MSGSN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 33430,
@@ -4601,7 +4485,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "88"
         },
         {
           "id": 33432,
@@ -4630,7 +4514,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "225"
         },
         {
           "id": 33434,
@@ -4659,7 +4543,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         }
       ]
     },
@@ -4955,7 +4839,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "10"
+          "viewers": "16"
         },
         {
           "id": 3663,
@@ -4984,7 +4868,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 8008,
@@ -5013,7 +4897,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "15"
         },
         {
           "id": 5191,
@@ -5042,7 +4926,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 16623,
@@ -5071,7 +4955,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "1"
         },
         {
           "id": 17270,
@@ -5091,7 +4975,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 31729,
@@ -5120,7 +5004,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "5"
         },
         {
           "id": 31730,
@@ -5149,14 +5033,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-07T11:50:44.123594+00:00",
+    "captured_utc": "2026-12-08T00:57:19.801888+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
