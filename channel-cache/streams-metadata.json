@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1796900250,
+  "timestamp": 1796962010,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.05878305435180664,
+  "performance": 0.055860042572021484,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "7"
         },
         {
           "id": 33429,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "4371"
         },
         {
           "id": 33431,
@@ -123,7 +123,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33435,
@@ -326,7 +326,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33444,
@@ -507,7 +507,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "0"
         }
       ]
     },
@@ -516,331 +516,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 33613,
-          "name": "Illawarra Hawks vs. Tasmania JackJumpers",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/b5a9c5413a377012dd1d3fd3351df7cd-thumbnail.jpg",
-          "blurhash": "LQB{P${PwvS2j[f6fQj[9aK0bbbb",
-          "colors": [
-            "#ce202f",
-            "#008b45"
-          ],
-          "uri_name": "nbl/2026-12-10/hwk-tas",
-          "starts_at": 1796891400,
-          "ends_at": 1796902200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033613,
-              "name": "Illawarra Hawks vs. Tasmania JackJumpers",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-10/hwk-tas_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "14"
-        },
-        {
-          "id": 33593,
-          "name": "New York Knicks vs. Charlotte Hornets",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/943d1e5c898b68f42cc32cd0497971c2-thumbnail.jpg",
-          "blurhash": "L37C5Q_OEL6,%2axj[j[007}%2=q",
-          "colors": [
-            "#1d428a",
-            "#008ca8"
-          ],
-          "uri_name": "nba/2026-12-10/ny-cha",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033593,
-              "name": "New York Knicks vs. Charlotte Hornets",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/ny-cha_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
-          "id": 33594,
-          "name": "Chicago Bulls vs. Orlando Magic",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/3caca740699b47e20575c09e94795e29-thumbnail.jpg",
-          "blurhash": "LQCXt5{bwgS$j[j[fQay5OKPW.n%",
-          "colors": [
-            "#ce1141",
-            "#0150b5"
-          ],
-          "uri_name": "nba/2026-12-10/chi-orl",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033594,
-              "name": "Chicago Bulls vs. Orlando Magic",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/chi-orl_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33595,
-          "name": "Indiana Pacers vs. Washington Wizards",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/3bdece99d2afe00ee2c6629478bb2349-thumbnail.jpg",
-          "blurhash": "L5DRBM0c@]K--TX4azah00^TX,{u",
-          "colors": [
-            "#0c2340",
-            "#e31837"
-          ],
-          "uri_name": "nba/2026-12-10/ind-wsh",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033595,
-              "name": "Indiana Pacers vs. Washington Wizards",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/ind-wsh_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 33596,
-              "name": "Indiana Pacers vs. Washington Wizards",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/ind-wsh/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1033596,
-              "name": "Indiana Pacers vs. Washington Wizards",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/ind-wsh/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33597,
-          "name": "Detroit Pistons vs. Philadelphia 76ers",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/ffd23408d8565fb8ba36f0cd2e98b029-thumbnail.jpg",
-          "blurhash": "L4A9{n{LOY1IE3%2V@Na007ewb^5",
-          "colors": [
-            "#1d428a",
-            "#1d428a"
-          ],
-          "uri_name": "nba/2026-12-10/det-phi",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033597,
-              "name": "Detroit Pistons vs. Philadelphia 76ers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/det-phi_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2"
-        },
-        {
-          "id": 33598,
-          "name": "New Orleans Pelicans vs. Brooklyn Nets",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg",
-          "blurhash": "L984lI01M{~qofayj[j[00_3xu4n",
-          "colors": [
-            "#0a2240",
-            "#000000"
-          ],
-          "uri_name": "nba/2026-12-10/no-bkn",
-          "starts_at": 1796949000,
-          "ends_at": 1796959800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033598,
-              "name": "New Orleans Pelicans vs. Brooklyn Nets",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/no-bkn_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 33599,
-              "name": "New Orleans Pelicans vs. Brooklyn Nets",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/no-bkn/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1033599,
-              "name": "New Orleans Pelicans vs. Brooklyn Nets",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/no-bkn/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33600,
-          "name": "Cleveland Cavaliers vs. Miami Heat",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/21928f035125c8fbf3a3fa93c9852c51-thumbnail.jpg",
-          "blurhash": "L0C:|81E4TO_?bDjNcTd00Th_N+X",
-          "colors": [
-            "#860038",
-            "#98002e"
-          ],
-          "uri_name": "nba/2026-12-10/cle-mia",
-          "starts_at": 1796949000,
-          "ends_at": 1796959800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033600,
-              "name": "Cleveland Cavaliers vs. Miami Heat",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/cle-mia_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 33601,
-              "name": "Cleveland Cavaliers vs. Miami Heat",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/cle-mia/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1033601,
-              "name": "Cleveland Cavaliers vs. Miami Heat",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/cle-mia/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33602,
-          "name": "Toronto Raptors vs. Milwaukee Bucks",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/019219e0cc2d17b189f3ddbf1301026e-thumbnail.jpg",
-          "blurhash": "LZDkoj}ar?M_j[jufQf656ELX8tR",
-          "colors": [
-            "#d91244",
-            "#00471b"
-          ],
-          "uri_name": "nba/2026-12-10/tor-mil",
-          "starts_at": 1796950800,
-          "ends_at": 1796961600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033602,
-              "name": "Toronto Raptors vs. Milwaukee Bucks",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/tor-mil_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33603,
-          "name": "Portland Trail Blazers vs. Dallas Mavericks",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/2e5d014425b38ce1775c306786f9f564-thumbnail.jpg",
-          "blurhash": "LSC=Pz{vw1oejGjZjtfk9YOYbuS5",
-          "colors": [
-            "#e03a3e",
-            "#0064b1"
-          ],
-          "uri_name": "nba/2026-12-10/por-dal",
-          "starts_at": 1796950800,
-          "ends_at": 1796961600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033603,
-              "name": "Portland Trail Blazers vs. Dallas Mavericks",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/por-dal_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 33604,
-              "name": "Portland Trail Blazers vs. Dallas Mavericks",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/por-dal/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1033604,
-              "name": "Portland Trail Blazers vs. Dallas Mavericks",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-10/por-dal/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
         {
           "id": 33605,
           "name": "Oklahoma City Thunder vs. Phoenix Suns",
@@ -884,7 +559,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "701"
         },
         {
           "id": 33607,
@@ -913,7 +588,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2061"
         },
         {
           "id": 33608,
@@ -958,7 +633,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1308"
         },
         {
           "id": 33610,
@@ -1003,7 +678,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "404"
         },
         {
           "id": 33612,
@@ -1032,7 +707,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "383"
         },
         {
           "id": 33627,
@@ -1090,7 +765,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33628,
@@ -1187,7 +862,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "18"
+          "viewers": "51"
         },
         {
           "id": 27496,
@@ -1216,7 +891,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "40"
+          "viewers": "137"
         }
       ]
     },
@@ -1225,1050 +900,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 33544,
-          "name": "Kairat Almaty vs. Universitatea Craiova",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/ed1b405b86c2ad303b3ecde9952cacce-thumbnail.jpg",
-          "blurhash": "LcE.@O~FxtbdoeayfQj[9FIyWBV@",
-          "colors": [
-            "#fcee33",
-            "#2020ee"
-          ],
-          "uri_name": "uecl/2026-12-10/kai-cra",
-          "starts_at": 1796916600,
-          "ends_at": 1796925600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033544,
-              "name": "Kairat Almaty vs. Universitatea Craiova",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/kai-cra_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33526,
-          "name": "Anderlecht vs. TSG Hoffenheim",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/5c426423584da64a96bfd917858d9f26-thumbnail.jpg",
-          "blurhash": "L48XS8*KbdgjRoxaf6Rj00pys8V=",
-          "colors": [
-            "#5c2d91",
-            "#1961b5"
-          ],
-          "uri_name": "uel/2026-12-10/and-tsg",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033526,
-              "name": "Anderlecht vs. TSG Hoffenheim",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/and-tsg_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
-          "id": 33527,
-          "name": "Ararat-Armenia vs. NEC Nijmegen",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/d866abe0dc5402382a446a2296f25cf4-thumbnail.jpg",
-          "blurhash": "L9H*dk{|V@xajFoMa|ax0KOrozI;",
-          "colors": [
-            "#ee2020",
-            "#c8102e"
-          ],
-          "uri_name": "uel/2026-12-10/ara-nec",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033527,
-              "name": "Ararat-Armenia vs. NEC Nijmegen",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/ara-nec_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33528,
-          "name": "AZ Alkmaar vs. SK Sturm Graz",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/1bd02846bcafe1a192cba9fdfbc54719-thumbnail.jpg",
-          "blurhash": "L2IKoB?_qvLz#maKaykW00LzT_u*",
-          "colors": [
-            "#e4002b",
-            "#e30613"
-          ],
-          "uri_name": "uel/2026-12-10/az-stg",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033528,
-              "name": "AZ Alkmaar vs. SK Sturm Graz",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/az-stg_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33529,
-          "name": "Hapoel Be'er vs. Juventus",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/bfbbcad5ce8195198077440fa94cf234-thumbnail.jpg",
-          "blurhash": "LeFW3#{@wiW?jtayfQj[5OJ;W-a#",
-          "colors": [
-            "#fd0000",
-            "#2020ee"
-          ],
-          "uri_name": "uel/2026-12-10/hbe-juv",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033529,
-              "name": "Hapoel Be'er vs. Juventus",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/hbe-juv_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33530,
-          "name": "Jagiellonia Bialystok vs. Crystal Palace",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/638ee121827ad3f554d0f77a78ee6cf6-thumbnail.jpg",
-          "blurhash": "LeEyI*~JxZWZfjj@fQay9aIvWWWB",
-          "colors": [
-            "#ffed00",
-            "#1b458f"
-          ],
-          "uri_name": "uel/2026-12-10/jag-cry",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033530,
-              "name": "Jagiellonia Bialystok vs. Crystal Palace",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/jag-cry_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33531,
-          "name": "Marseille vs. Celta Vigo",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/d299d58600abcba4507d8f585eecb11e-thumbnail.jpg",
-          "blurhash": "L36vcV_OGG4pt8WCfPoJ006C,n?]",
-          "colors": [
-            "#0033a0",
-            "#00a1e6"
-          ],
-          "uri_name": "uel/2026-12-10/olm-cel",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033531,
-              "name": "Marseille vs. Celta Vigo",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/olm-cel_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33532,
-          "name": "NK Celje vs. Olympiacos",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/41625a976bfd4203593a5053bd28f9db-thumbnail.jpg",
-          "blurhash": "LGC;MH3Z#qm,j[a}fQf60w+GX5tR",
-          "colors": [
-            "#000099",
-            "#d01729"
-          ],
-          "uri_name": "uel/2026-12-10/nkc-oly",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033532,
-              "name": "NK Celje vs. Olympiacos",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/nkc-oly_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33533,
-          "name": "Omonia Nicosia vs. Celtic",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/909adc9877498062ac53a373b26969aa-thumbnail.jpg",
-          "blurhash": "L47.$;00I._MR%Rjf6oz00_M$+4.",
-          "colors": [
-            "#025719",
-            "#018749"
-          ],
-          "uri_name": "uel/2026-12-10/omon-cel",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033533,
-              "name": "Omonia Nicosia vs. Celtic",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/omon-cel_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33534,
-          "name": "Stade Rennais vs. Dinamo Zagreb",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/0b222a8877bef804656ae2affed4c983-thumbnail.jpg",
-          "blurhash": "LQEATv{cr^tRoea|a|j?0yOsoeNG",
-          "colors": [
-            "#e30613",
-            "#1c388c"
-          ],
-          "uri_name": "uel/2026-12-10/ren-dzg",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033534,
-              "name": "Stade Rennais vs. Dinamo Zagreb",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/ren-dzg_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33545,
-          "name": "F.C. København vs. FC Lugano",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/82dc04b8c9cad94f79d9bdeed56095cd-thumbnail.jpg",
-          "blurhash": "LZEC#9~l%0s.oMj[fQay9DM}RkM~",
-          "colors": [
-            "#ffffff",
-            "#2020ee"
-          ],
-          "uri_name": "uecl/2026-12-10/kbh-lug",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033545,
-              "name": "F.C. København vs. FC Lugano",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/kbh-lug_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33546,
-          "name": "Getafe vs. Inter D'Escaldes",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/c33ecee941a774d07940b529bab66eb4-thumbnail.jpg",
-          "blurhash": "L16kcf~Y4iD[t6RqR*xn000H?h-:",
-          "colors": [
-            "#0000cc",
-            "#2020ee"
-          ],
-          "uri_name": "uecl/2026-12-10/get-ide",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033546,
-              "name": "Getafe vs. Inter D'Escaldes",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/get-ide_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33547,
-          "name": "Iberia 1999 vs. Red Star Belgrade",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/15d47a72fdebc0be85b71fd0d4aea3ab-thumbnail.jpg",
-          "blurhash": "L4J|0C1Iz=^jt7WCaykB00}tK$9Z",
-          "colors": [
-            "#ee2020",
-            "#ff0000"
-          ],
-          "uri_name": "uecl/2026-12-10/ibe-rsb",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033547,
-              "name": "Iberia 1999 vs. Red Star Belgrade",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/ibe-rsb_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33548,
-          "name": "KuPS Kuopio vs. CSKA Sofia",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/375f603b14f015c425fbc9fb39aeb024-thumbnail.jpg",
-          "blurhash": "L5Hkke|{v#+^s8RjfQt700bHO?Fa",
-          "colors": [
-            "#e30613",
-            "#c60000"
-          ],
-          "uri_name": "uecl/2026-12-10/kups-cska",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033548,
-              "name": "KuPS Kuopio vs. CSKA Sofia",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/kups-cska_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33549,
-          "name": "Lincoln Red Imps vs. FC Midtjylland",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/ac79ff8e2bb23d880594b6d79892f38e-thumbnail.jpg",
-          "blurhash": "LUEAU7}4wPV?jujsfQfQ55I]X3XT",
-          "colors": [
-            "#e30613",
-            "#2020ee"
-          ],
-          "uri_name": "uecl/2026-12-10/lri-mid",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033549,
-              "name": "Lincoln Red Imps vs. FC Midtjylland",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/lri-mid_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33550,
-          "name": "Riga FC vs. Atalanta",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/87de0f6df869c47e7d654193221f14c2-thumbnail.jpg",
-          "blurhash": "LB6,Gal.X9XAkDjsfQbI00VtoIiv",
-          "colors": [
-            "#00aae4",
-            "#2d5cae"
-          ],
-          "uri_name": "uecl/2026-12-10/rig-ata",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033550,
-              "name": "Riga FC vs. Atalanta",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/rig-ata_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33551,
-          "name": "SC Freiburg vs. Panathinaikos",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/b2d64db995bc480fa0190f18a45c2e3c-thumbnail.jpg",
-          "blurhash": "LWFNYn{Mw^xuj[j[fQay4:O=SgNG",
-          "colors": [
-            "#fd1220",
-            "#2b6a36"
-          ],
-          "uri_name": "uecl/2026-12-10/scf-pao",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033551,
-              "name": "SC Freiburg vs. Panathinaikos",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/scf-pao_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33552,
-          "name": "SK Brann vs. Braga",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/efedeb2d59f5efc5503dc2b24b0a831b-thumbnail.jpg",
-          "blurhash": "LEJpcU{zr@OWjZoLf6ay0yFvSzsC",
-          "colors": [
-            "#ff0000",
-            "#de1f26"
-          ],
-          "uri_name": "uecl/2026-12-10/skbr-scb",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033552,
-              "name": "SK Brann vs. Braga",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/skbr-scb_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33553,
-          "name": "Trabzonspor vs. Jablonec",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/91c9672c9e04a2e67ce4f2761bd30fb2-thumbnail.jpg",
-          "blurhash": "LV72?itWfnkBoLayfQj[I9f3j;V@",
-          "colors": [
-            "#5699eb",
-            "#025719"
-          ],
-          "uri_name": "uecl/2026-12-10/trab-jabl",
-          "starts_at": 1796924700,
-          "ends_at": 1796933700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033553,
-              "name": "Trabzonspor vs. Jablonec",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/trab-jabl_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33535,
-          "name": "AC Milan vs. Sunderland",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/dca1480a3f9f2124baa8ce4e1c5a917f-thumbnail.jpg",
-          "blurhash": "L0IwQq49y@zA[DXSfPaK00veLz-?",
-          "colors": [
-            "#e21c2a",
-            "#eb172b"
-          ],
-          "uri_name": "uel/2026-12-10/mil-sun",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033535,
-              "name": "AC Milan vs. Sunderland",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/mil-sun_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33536,
-          "name": "AFC Bournemouth vs. Viktoria Plzen",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/77cc99d8c55fb6049c5371aebaabd060-thumbnail.jpg",
-          "blurhash": "L1IBQ30_*{?wt8RPj?s;00?HGuMI",
-          "colors": [
-            "#da291c",
-            "#e30613"
-          ],
-          "uri_name": "uel/2026-12-10/bou-plz",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033536,
-              "name": "AFC Bournemouth vs. Viktoria Plzen",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/bou-plz_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33537,
-          "name": "Bayer Leverkusen vs. Besiktas",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/48aaf416b649743dbb367193eab11cb7-thumbnail.jpg",
-          "blurhash": "L7JskU4TuiM}spjbfkWU00uiR5yX",
-          "colors": [
-            "#e32221",
-            "#ffffff"
-          ],
-          "uri_name": "uel/2026-12-10/b04-bes",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033537,
-              "name": "Bayer Leverkusen vs. Besiktas",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/b04-bes_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33538,
-          "name": "Benfica vs. OFI Crete",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/d59557b2e33a2c5f4ec6ec53305a1904-thumbnail.jpg",
-          "blurhash": "LBI;3Z00pwtSn$jYayfl00.mVso|",
-          "colors": [
-            "#ca281d",
-            "#ffffff"
-          ],
-          "uri_name": "uel/2026-12-10/slb-ofi",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033538,
-              "name": "Benfica vs. OFI Crete",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/slb-ofi_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33539,
-          "name": "Lech Poznan vs. Ferencvaros",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/dca99a3deb767e1c2802e2e340351829-thumbnail.jpg",
-          "blurhash": "LBDkDr2|+~xUn*f+jtae00]zSxrZ",
-          "colors": [
-            "#004b92",
-            "#e30613"
-          ],
-          "uri_name": "uel/2026-12-10/lech-fer",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033539,
-              "name": "Lech Poznan vs. Ferencvaros",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/lech-fer_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33540,
-          "name": "Levski Sofia vs. Lillestrom",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/cb936e07cbde1d894e68c2568223d3a4-thumbnail.jpg",
-          "blurhash": "LREp4T0bogsQkBa#fQfQ4o$vaxoy",
-          "colors": [
-            "#6182cf",
-            "#e8e337"
-          ],
-          "uri_name": "uel/2026-12-10/lev-lsk",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033540,
-              "name": "Levski Sofia vs. Lillestrom",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/lev-lsk_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33541,
-          "name": "Lyon vs. Union St.-Gilloise",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/82dd6882ac13351a709acaea7645dcc8-thumbnail.jpg",
-          "blurhash": "L4Ji5w0G*6D~=anla|W.00piM-.R",
-          "colors": [
-            "#e30613",
-            "#ffc72c"
-          ],
-          "uri_name": "uel/2026-12-10/lyon-usg",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033541,
-              "name": "Lyon vs. Union St.-Gilloise",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/lyon-usg_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33542,
-          "name": "RB Salzburg vs. Sparta Prague",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/8c2c2932bbe334451c3ebcf8e50d8428-thumbnail.jpg",
-          "blurhash": "LRFV%T}FniNGjtj[fQay0|I:bbof",
-          "colors": [
-            "#e30613",
-            "#791b29"
-          ],
-          "uri_name": "uel/2026-12-10/slz-spp",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033542,
-              "name": "RB Salzburg vs. Sparta Prague",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/slz-spp_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33543,
-          "name": "Real Sociedad vs. Torreense",
-          "tag": "Europa League",
-          "source_tag": "HD | Europa League",
-          "poster": "https://static.ppvservices.st/assets/thumb/aac27332da9d97ad0efd43a883d143ad-thumbnail.jpg",
-          "blurhash": "LD9s0^B@r_R*jsWBj@of0dnMk9xC",
-          "colors": [
-            "#0033a0",
-            "#950025"
-          ],
-          "uri_name": "uel/2026-12-10/rso-tor",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033543,
-              "name": "Real Sociedad vs. Torreense",
-              "tag": "Europa League",
-              "uri_name": "uel/2026-12-10/rso-tor_540p",
-              "source_tag": "SD | Europa League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33554,
-          "name": "AGF vs. FC Twente",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/fba482a4cdcaaea1db29c67f74ff0aae-thumbnail.jpg",
-          "blurhash": "L5Jg${?^v$u*$*n%fQbH00Z3O=LL",
-          "colors": [
-            "#ee2020",
-            "#e1001a"
-          ],
-          "uri_name": "uecl/2026-12-10/agf-twe",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033554,
-              "name": "AGF vs. FC Twente",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/agf-twe_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33555,
-          "name": "Brighton & Hove Albion vs. AS Monaco",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/70da2b8724ad5fa809fd29ecfac5605e-thumbnail.jpg",
-          "blurhash": "LOE1aw3Z#=nNf7bHfQay0d#6Swt7",
-          "colors": [
-            "#0057b7",
-            "#e51b22"
-          ],
-          "uri_name": "uecl/2026-12-10/bha-mon",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033555,
-              "name": "Brighton & Hove Albion vs. AS Monaco",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/bha-mon_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33556,
-          "name": "Egnatia vs. Kauno Zalgiris",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/87d47da9ec75e71531016db801cfe2ae-thumbnail.jpg",
-          "blurhash": "LRDjx_{twPxakBayjuj@5OS*SwJB",
-          "colors": [
-            "#ee2020",
-            "#2020ee"
-          ],
-          "uri_name": "uecl/2026-12-10/egn-zal",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033556,
-              "name": "Egnatia vs. Kauno Zalgiris",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/egn-zal_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33557,
-          "name": "FC Thun vs. KAA Gent",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/a8360185ee7e67d99aead122cf3fd1d6-thumbnail.jpg",
-          "blurhash": "LhE,20{|wdS$off6fQj[9[K5Sge.",
-          "colors": [
-            "#ff0900",
-            "#0a1f44"
-          ],
-          "uri_name": "uecl/2026-12-10/thun-gent",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033557,
-              "name": "FC Thun vs. KAA Gent",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/thun-gent_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33558,
-          "name": "Hajduk Split vs. FC Nordsjælland",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/3fe1db6be35f3d30d22f4db55ac87495-thumbnail.jpg",
-          "blurhash": "L8IK;x}ww0it$gS5fPsl00IlS}Xo",
-          "colors": [
-            "#ee2020",
-            "#cf010e"
-          ],
-          "uri_name": "uecl/2026-12-10/haj-fcn",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033558,
-              "name": "Hajduk Split vs. FC Nordsjælland",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/haj-fcn_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33559,
-          "name": "Heart of Midlothian vs. Borac Banja Luka",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/cc60abc2dc0cdee5fe38f3c95016db13-thumbnail.jpg",
-          "blurhash": "L4E]_m0MrZ?vxuWBayof00~CTIMJ",
-          "colors": [
-            "#8e003b",
-            "#c60000"
-          ],
-          "uri_name": "uecl/2026-12-10/hom-bbl",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033559,
-              "name": "Heart of Midlothian vs. Borac Banja Luka",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/hom-bbl_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33560,
-          "name": "Mjällby AIF vs. Pafos",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/e4bae13525a6d2471b061d133f50d590-thumbnail.jpg",
-          "blurhash": "LRGbYO{asGt8jsj[fRay01OuW,NI",
-          "colors": [
-            "#ffb81c",
-            "#82c0fe"
-          ],
-          "uri_name": "uecl/2026-12-10/mja-paf",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033560,
-              "name": "Mjällby AIF vs. Pafos",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/mja-paf_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33561,
-          "name": "Sint-Truidense vs. Ajax Amsterdam",
-          "tag": "Conference League",
-          "source_tag": "HD | Conference League",
-          "poster": "https://static.ppvservices.st/assets/thumb/1fb9f944c8dfa18b37654d920b536825-thumbnail.jpg",
-          "blurhash": "LKI{_[?$tLtSofa|fQj[02RqWFR6",
-          "colors": [
-            "#ffd100",
-            "#d2122e"
-          ],
-          "uri_name": "uecl/2026-12-10/stvv-aja",
-          "starts_at": 1796932800,
-          "ends_at": 1796941800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033561,
-              "name": "Sint-Truidense vs. Ajax Amsterdam",
-              "tag": "Conference League",
-              "uri_name": "uecl/2026-12-10/stvv-aja_540p",
-              "source_tag": "SD | Conference League",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
         {
           "id": 33470,
           "name": "Hamburg SV vs. Schalke 04",
@@ -3927,239 +2558,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
-        },
-        {
-          "id": 33615,
-          "name": "Edmonton Oilers vs. Buffalo Sabres",
-          "tag": "NHL",
-          "source_tag": "HD | MSGB",
-          "poster": "https://static.ppvservices.st/assets/thumb/7326d1838ad5ef6e82ed2cebe3ab829d-thumbnail.jpg",
-          "blurhash": "L17e6#:|01D*~qnhWBkW009O~p.8",
-          "colors": [
-            "#00205b",
-            "#00468b"
-          ],
-          "uri_name": "nhl/2026-12-10/edm-buf",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033615,
-              "name": "Edmonton Oilers vs. Buffalo Sabres",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-10/edm-buf_540p",
-              "source_tag": "SD | MSGB",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33616,
-          "name": "Anaheim Ducks vs. Montreal Canadiens",
-          "tag": "NHL",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/c51d04286fe1cbfb8935db615ca5b4ac-thumbnail.jpg",
-          "blurhash": "LFIUk#}SrrnloLfkf6jZ0KNdXSSe",
-          "colors": [
-            "#fc4c02",
-            "#c41230"
-          ],
-          "uri_name": "nhl/2026-12-10/ana-mtl",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033616,
-              "name": "Anaheim Ducks vs. Montreal Canadiens",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-10/ana-mtl_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33617,
-          "name": "Vegas Golden Knights vs. Ottawa Senators",
-          "tag": "NHL",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/318dfdd128b0b7000d071bb77776f496-thumbnail.jpg",
-          "blurhash": "L6Da1G3U+a#As.bHjZay01{#XnxZ",
-          "colors": [
-            "#344043",
-            "#dd1a32"
-          ],
-          "uri_name": "nhl/2026-12-10/vgk-ott",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033617,
-              "name": "Vegas Golden Knights vs. Ottawa Senators",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-10/vgk-ott_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33618,
-          "name": "Boston Bruins vs. Tampa Bay Lightning",
-          "tag": "NHL",
-          "source_tag": "HD | The Spot - MTN",
-          "poster": "https://static.ppvservices.st/assets/thumb/d390f27b83aec7c80f400c85a8b24ab7-thumbnail.jpg",
-          "blurhash": "L59Qgj}3IW5aofayoLWC005v%L==",
-          "colors": [
-            "#231f20",
-            "#003e7e"
-          ],
-          "uri_name": "nhl/2026-12-10/bos-tb",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033618,
-              "name": "Boston Bruins vs. Tampa Bay Lightning",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-10/bos-tb_540p",
-              "source_tag": "SD | The Spot - MTN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33619,
-          "name": "Pittsburgh Penguins vs. Florida Panthers",
-          "tag": "NHL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/78c34e6442a3bdf8983d4544c42dc6b5-thumbnail.jpg",
-          "blurhash": "L5DQl%2-{LRQxaf+ayae00{gK%^6",
-          "colors": [
-            "#000000",
-            "#e51937"
-          ],
-          "uri_name": "nhl/2026-12-10/pit-fla",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033619,
-              "name": "Pittsburgh Penguins vs. Florida Panthers",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-10/pit-fla_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33620,
-          "name": "Calgary Flames vs. New York Islanders",
-          "tag": "NHL",
-          "source_tag": "HD | MSGSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/6debbbce5bd1d6759368a452926dd963-thumbnail.jpg",
-          "blurhash": "LSEToa{cwKkXj]f6azj[0{KPbbRj",
-          "colors": [
-            "#dd1a32",
-            "#00529b"
-          ],
-          "uri_name": "nhl/2026-12-10/cgy-nyi",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033620,
-              "name": "Calgary Flames vs. New York Islanders",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-10/cgy-nyi_540p",
-              "source_tag": "SD | MSGSN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33621,
-          "name": "Minnesota Wild vs. Columbus Blue Jackets",
-          "tag": "NHL",
-          "source_tag": "HD | CBJNHL",
-          "poster": "https://static.ppvservices.st/assets/thumb/8cf54b4cbd50c771ecdb6b2f8e795402-thumbnail.jpg",
-          "blurhash": "L25hx:Ko0L=~s:n%ayS300$:~V9s",
-          "colors": [
-            "#124734",
-            "#002d62"
-          ],
-          "uri_name": "nhl/2026-12-10/min-cbj",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033621,
-              "name": "Minnesota Wild vs. Columbus Blue Jackets",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-10/min-cbj_540p",
-              "source_tag": "SD | CBJNHL",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33622,
-          "name": "Chicago Blackhawks vs. Winnipeg Jets",
-          "tag": "NHL",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/2ebe21556a991ec93938080000f4fa69-thumbnail.jpg",
-          "blurhash": "LRDaQ8{xw0o#juayfQj@56OsX8NG",
-          "colors": [
-            "#e31937",
-            "#002d62"
-          ],
-          "uri_name": "nhl/2026-12-10/chi-wpg",
-          "starts_at": 1796947200,
-          "ends_at": 1796958000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033622,
-              "name": "Chicago Blackhawks vs. Winnipeg Jets",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-10/chi-wpg_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33623,
@@ -4188,7 +2587,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "23"
         },
         {
           "id": 33624,
@@ -4217,7 +2616,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "29"
         },
         {
           "id": 33625,
@@ -4246,7 +2645,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "30"
         }
       ]
     },
@@ -4318,7 +2717,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -4354,7 +2753,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "1"
         }
       ]
     },
@@ -4390,7 +2789,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "5"
         },
         {
           "id": 33573,
@@ -4484,7 +2883,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "11"
         },
         {
           "id": 3663,
@@ -4542,7 +2941,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "15"
+          "viewers": "17"
         },
         {
           "id": 5191,
@@ -4600,7 +2999,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "3"
         },
         {
           "id": 17270,
@@ -4620,7 +3019,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 31729,
@@ -4649,7 +3048,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "5"
         },
         {
           "id": 31730,
@@ -4685,7 +3084,7 @@
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-10T10:57:26.464054+00:00",
+    "captured_utc": "2026-12-11T04:06:43.475010+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
