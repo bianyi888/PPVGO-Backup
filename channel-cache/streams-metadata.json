@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797023410,
+  "timestamp": 1797074260,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.03475594520568848,
+  "performance": 0.05545997619628906,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "12"
+          "viewers": "3"
         },
         {
           "id": 33431,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "2"
         },
         {
           "id": 33433,
@@ -478,7 +478,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -487,93 +487,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 33626,
-          "name": "San Antonio Spurs vs. Boston Celtics",
-          "tag": "NBA",
-          "source_tag": "HD | Prime Video",
-          "poster": "https://static.ppvservices.st/assets/thumb/8d53f19a53037034cde009067e8b6e27-thumbnail.jpg",
-          "blurhash": "L669O58wOR?uW.oMayWB00?[xb9G",
-          "colors": [
-            "#000000",
-            "#008348"
-          ],
-          "uri_name": "nba/2026-12-11/sa-bos",
-          "starts_at": 1797037200,
-          "ends_at": 1797048000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033626,
-              "name": "San Antonio Spurs vs. Boston Celtics",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-11/sa-bos_540p",
-              "source_tag": "SD | Prime Video",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2"
-        },
-        {
-          "id": 33628,
-          "name": "Tennessee Volunteers at Purdue Boilermakers",
-          "tag": "College Basketball",
-          "source_tag": "HD | Fox",
-          "poster": "https://static.ppvservices.st/assets/thumb/66b1bdcb6bd6b37bb21306b94139f0ce-thumbnail.jpg",
-          "blurhash": "LNJj0N|LoMIUt7oga|ae02EfW:xu",
-          "colors": [
-            "#ff8200",
-            "#ceb888"
-          ],
-          "uri_name": "cbb/2026-12-11/tenn-pur",
-          "starts_at": 1797037200,
-          "ends_at": 1797048000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033628,
-              "name": "Tennessee Volunteers at Purdue Boilermakers",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-11/tenn-pur_540p",
-              "source_tag": "SD | Fox",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
-          "id": 33643,
-          "name": "Cairns Taipans vs. Brisbane Bullets",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/4f3a425c13aedc4cf4d6e380b337bc1e-thumbnail.jpg",
-          "blurhash": "LYEUu~}Qwfa#oMjsfQj[9YNfW;S4",
-          "colors": [
-            "#f69138",
-            "#1f4fa2"
-          ],
-          "uri_name": "nbl/2026-12-12/cns-bri",
-          "starts_at": 1797057000,
-          "ends_at": 1797067800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033643,
-              "name": "Cairns Taipans vs. Brisbane Bullets",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-12/cns-bri_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
         {
           "id": 33644,
           "name": "Melbourne United vs. Tasmania JackJumpers",
@@ -601,7 +514,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "14"
         },
         {
           "id": 33646,
@@ -688,7 +601,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33649,
@@ -1026,6 +939,35 @@
           "viewers": "0"
         },
         {
+          "id": 33688,
+          "name": "Missouri Tigers at Nebraska Cornhuskers",
+          "tag": "College Basketball",
+          "source_tag": "HD | ESPNU",
+          "poster": "https://static.ppvservices.st/assets/thumb/1f7e3deb46fd5e11238c5c7141d722fa-thumbnail.jpg",
+          "blurhash": "LIJh%3P_o[#po0ayfkj[0gz^a$JA",
+          "colors": [
+            "#f1b82d",
+            "#e31937"
+          ],
+          "uri_name": "cbb/2026-12-12/miz-neb",
+          "starts_at": 1797120000,
+          "ends_at": 1797130800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033688,
+              "name": "Missouri Tigers at Nebraska Cornhuskers",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2026-12-12/miz-neb_540p",
+              "source_tag": "SD | ESPNU",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
           "id": 33636,
           "name": "Orlando Magic vs. Philadelphia 76ers",
           "tag": "NBA",
@@ -1139,7 +1081,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33639,
@@ -1301,6 +1243,357 @@
             }
           ],
           "viewers": "0"
+        },
+        {
+          "id": 33687,
+          "name": "South East Melbourne Phoenix vs. Perth Wildcats",
+          "tag": "NBL",
+          "source_tag": "HD | ESPN",
+          "poster": "https://static.ppvservices.st/assets/thumb/6cbb5e5639f8060da65bd7968e7bd06d-thumbnail.jpg",
+          "blurhash": "LNF4[O4Mt2nOofoffQWU0gz@a$oM",
+          "colors": [
+            "#69bf29",
+            "#ec1c23"
+          ],
+          "uri_name": "nbl/2026-12-13/pnx-per",
+          "starts_at": 1797141600,
+          "ends_at": 1797152400,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033687,
+              "name": "South East Melbourne Phoenix vs. Perth Wildcats",
+              "tag": "NBL",
+              "uri_name": "nbl/2026-12-13/pnx-per_540p",
+              "source_tag": "SD | ESPN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33689,
+          "name": "Western Carolina Catamounts at Virginia Cavaliers",
+          "tag": "College Basketball",
+          "source_tag": "HD | CW",
+          "poster": "https://static.ppvservices.st/assets/thumb/c21df2bc9536495a42a569ee6511fb6a-thumbnail.jpg",
+          "blurhash": "LA8Dk,xzWEnNt7ofj[WV0JRNoeXS",
+          "colors": [
+            "#492f91",
+            "#232d4b"
+          ],
+          "uri_name": "cbb/2026-12-13/wcu-uva",
+          "starts_at": 1797181200,
+          "ends_at": 1797192000,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033689,
+              "name": "Western Carolina Catamounts at Virginia Cavaliers",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2026-12-13/wcu-uva_540p",
+              "source_tag": "SD | CW",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33690,
+          "name": "USC Trojans at Texas Tech Red Raiders",
+          "tag": "College Basketball",
+          "source_tag": "HD | ESPN2",
+          "poster": "https://static.ppvservices.st/assets/thumb/da28b70589ad4bef97ecf431d6f553bf-thumbnail.jpg",
+          "blurhash": "L5GOys0zn5=}xGWVj[oL00}abvM_",
+          "colors": [
+            "#9d2235",
+            "#da291c"
+          ],
+          "uri_name": "cbb/2026-12-13/usc-ttu",
+          "starts_at": 1797188400,
+          "ends_at": 1797199200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033690,
+              "name": "USC Trojans at Texas Tech Red Raiders",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2026-12-13/usc-ttu_540p",
+              "source_tag": "SD | ESPN2",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33679,
+          "name": "Boston Celtics vs. Brooklyn Nets",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/8c4de48e4559469269c277a1aaea3417-thumbnail.jpg",
+          "blurhash": "L598PG4EJN~Df*R*j[of00=O%39F",
+          "colors": [
+            "#008348",
+            "#000000"
+          ],
+          "uri_name": "nba/2026-12-13/bos-bkn",
+          "starts_at": 1797192000,
+          "ends_at": 1797202800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033679,
+              "name": "Boston Celtics vs. Brooklyn Nets",
+              "tag": "NBA",
+              "uri_name": "nba/2026-12-13/bos-bkn_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33680,
+          "name": "Toronto Raptors vs. Oklahoma City Thunder",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/0eab25a01655f50d57b8747a6594135b-thumbnail.jpg",
+          "blurhash": "LXD+4C|qr]M{j[fQjtjs4-I=bao}",
+          "colors": [
+            "#d91244",
+            "#007ac1"
+          ],
+          "uri_name": "nba/2026-12-13/tor-okc",
+          "starts_at": 1797193800,
+          "ends_at": 1797204600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033680,
+              "name": "Toronto Raptors vs. Oklahoma City Thunder",
+              "tag": "NBA",
+              "uri_name": "nba/2026-12-13/tor-okc_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33691,
+          "name": "LSU Tigers at Houston Cougars",
+          "tag": "College Basketball",
+          "source_tag": "HD | ESPN",
+          "poster": "https://static.ppvservices.st/assets/thumb/5d96becd46463542256a960be5fec402-thumbnail.jpg",
+          "blurhash": "L6D%nM2dw3=4n+bHWVoL00{,XRbn",
+          "colors": [
+            "#461d76",
+            "#c8102e"
+          ],
+          "uri_name": "cbb/2026-12-13/lsu-hou",
+          "starts_at": 1797193800,
+          "ends_at": 1797204600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033691,
+              "name": "LSU Tigers at Houston Cougars",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2026-12-13/lsu-hou_540p",
+              "source_tag": "SD | ESPN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33681,
+          "name": "Detroit Pistons vs. Indiana Pacers",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/07012793a9b208fae9f65a88e3e536bf-thumbnail.jpg",
+          "blurhash": "LB9j7u=kWBATs.WEj[oJ00Evog,[",
+          "colors": [
+            "#1d428a",
+            "#0c2340"
+          ],
+          "uri_name": "nba/2026-12-13/det-ind",
+          "starts_at": 1797199200,
+          "ends_at": 1797210000,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033681,
+              "name": "Detroit Pistons vs. Indiana Pacers",
+              "tag": "NBA",
+              "uri_name": "nba/2026-12-13/det-ind_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33682,
+          "name": "Houston Rockets vs. Chicago Bulls",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/c665bea25050eb39e64a6699569f766a-thumbnail.jpg",
+          "blurhash": "L1HHK2MHQS?I-Wiwj[bv00%$uND%",
+          "colors": [
+            "#ce0e2d",
+            "#ce1141"
+          ],
+          "uri_name": "nba/2026-12-13/hou-chi",
+          "starts_at": 1797202800,
+          "ends_at": 1797213600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033682,
+              "name": "Houston Rockets vs. Chicago Bulls",
+              "tag": "NBA",
+              "uri_name": "nba/2026-12-13/hou-chi_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33683,
+          "name": "LA Clippers vs. San Antonio Spurs",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/6156689b3f51a358c8621a684bc2efe7-thumbnail.jpg",
+          "blurhash": "L97d,,_4M{9Foff6j[ay009Fxu-;",
+          "colors": [
+            "#12173f",
+            "#000000"
+          ],
+          "uri_name": "nba/2026-12-13/lac-sa",
+          "starts_at": 1797206400,
+          "ends_at": 1797217200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033683,
+              "name": "LA Clippers vs. San Antonio Spurs",
+              "tag": "NBA",
+              "uri_name": "nba/2026-12-13/lac-sa_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            },
+            {
+              "id": 33684,
+              "name": "LA Clippers vs. San Antonio Spurs",
+              "tag": "NBA",
+              "uri_name": "nba/2026-12-13/lac-sa/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1033684,
+              "name": "LA Clippers vs. San Antonio Spurs",
+              "tag": "NBA",
+              "uri_name": "nba/2026-12-13/lac-sa/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33692,
+          "name": "UCLA Bruins at Washington Huskies",
+          "tag": "College Basketball",
+          "source_tag": "HD | BTN",
+          "poster": "https://static.ppvservices.st/assets/thumb/d7139640eb056426fcba44880a410c72-thumbnail.jpg",
+          "blurhash": "LA5=k*T}X7s9j]a#j@j@9DrXoLWB",
+          "colors": [
+            "#2774ae",
+            "#33006f"
+          ],
+          "uri_name": "cbb/2026-12-13/ucla-wash",
+          "starts_at": 1797210000,
+          "ends_at": 1797220800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033692,
+              "name": "UCLA Bruins at Washington Huskies",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2026-12-13/ucla-wash_540p",
+              "source_tag": "SD | BTN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33685,
+          "name": "New Orleans Pelicans vs. Sacramento Kings",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/7012e5183ce01eab9f36175b94907574-thumbnail.jpg",
+          "blurhash": "L68W?t00RQ_4jcf$j[ag00^-xu9F",
+          "colors": [
+            "#0a2240",
+            "#5a2d81"
+          ],
+          "uri_name": "nba/2026-12-13/no-sac",
+          "starts_at": 1797213600,
+          "ends_at": 1797224400,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1033685,
+              "name": "New Orleans Pelicans vs. Sacramento Kings",
+              "tag": "NBA",
+              "uri_name": "nba/2026-12-13/no-sac_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            },
+            {
+              "id": 33686,
+              "name": "New Orleans Pelicans vs. Sacramento Kings",
+              "tag": "NBA",
+              "uri_name": "nba/2026-12-13/no-sac/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1033686,
+              "name": "New Orleans Pelicans vs. Sacramento Kings",
+              "tag": "NBA",
+              "uri_name": "nba/2026-12-13/no-sac/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
         }
       ]
     },
@@ -1310,33 +1603,65 @@
       "always_live": false,
       "streams": [
         {
-          "id": 33660,
-          "name": "Tyson Fury vs Anthony Joshua",
-          "tag": "Boxing",
-          "source_tag": "HD | Netflix",
-          "poster": "https://static.ppvservices.st/assets/thumb/07ff94f08cdbc070b983ac6c3ced953c-thumbnail.jpg",
-          "blurhash": "L8OM]I~W00_NIB-pX8%M.8-;xGw{",
+          "id": 33694,
+          "name": "UFC 335: Oliveira vs Lopes",
+          "tag": "Mixed Martial Arts",
+          "source_tag": "HD | Paramount+",
+          "poster": "https://static.ppvservices.st/assets/thumb/eab32ef0996852f9de69bc33963114f1-thumbnail.jpg",
+          "blurhash": "LGL#5??b00In~qo3IUM{-;_3%Mxb",
           "colors": [
-            "#e2dfd8",
-            "#545454"
+            "#242424",
+            "#f7f7f7"
           ],
-          "uri_name": "tyson-fury-vs-anthony-joshua-33660",
-          "starts_at": 1797030000,
-          "ends_at": 1797058800,
+          "uri_name": "ufc-335-oliveira-vs-lopes-33694",
+          "starts_at": 1797112800,
+          "ends_at": 1797141600,
           "always_live": 0,
           "locale": "en",
           "category_name": "Combat Sports",
           "substreams": [
             {
-              "id": 1033660,
-              "name": "Tyson Fury vs Anthony Joshua",
-              "tag": "Boxing",
-              "uri_name": "tyson-fury-vs-anthony-joshua-33660_540p",
-              "source_tag": "SD | Netflix",
+              "id": 1033694,
+              "name": "UFC 335: Oliveira vs Lopes",
+              "tag": "Mixed Martial Arts",
+              "uri_name": "ufc-335-oliveira-vs-lopes-33694_540p",
+              "source_tag": "SD | Paramount+",
               "locale": "en"
+            },
+            {
+              "id": 33695,
+              "name": "UFC 335: Oliveira vs Lopes",
+              "tag": "Mixed Martial Arts",
+              "uri_name": "ufc-335-oliveira-vs-lopes-33695",
+              "source_tag": "HD | Paramount+",
+              "locale": "es"
+            },
+            {
+              "id": 1033695,
+              "name": "UFC 335: Oliveira vs Lopes",
+              "tag": "Mixed Martial Arts",
+              "uri_name": "ufc-335-oliveira-vs-lopes-33695_540p",
+              "source_tag": "SD | Paramount+",
+              "locale": "es"
+            },
+            {
+              "id": 33696,
+              "name": "UFC 335: Oliveira vs Lopes",
+              "tag": "Mixed Martial Arts",
+              "uri_name": "ufc-335-oliveira-vs-lopes-33696",
+              "source_tag": "HD | Paramount+",
+              "locale": "pt"
+            },
+            {
+              "id": 1033696,
+              "name": "UFC 335: Oliveira vs Lopes",
+              "tag": "Mixed Martial Arts",
+              "uri_name": "ufc-335-oliveira-vs-lopes-33696_540p",
+              "source_tag": "SD | Paramount+",
+              "locale": "pt"
             }
           ],
-          "viewers": "474"
+          "viewers": "3"
         }
       ]
     },
@@ -1404,7 +1729,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "53"
         },
         {
           "id": 27496,
@@ -1433,7 +1758,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "19"
+          "viewers": "150"
         }
       ]
     },
@@ -1442,35 +1767,6 @@
       "id": 32,
       "always_live": false,
       "streams": [
-        {
-          "id": 33661,
-          "name": "World Darts Championship: D1",
-          "tag": "Darts",
-          "source_tag": "HD | PDC.TV",
-          "poster": "https://static.ppvservices.st/assets/thumb/74368e0a38c52d55ba97fa2f59a7e0cb-thumbnail.jpg",
-          "blurhash": "L9ATZtNA5p%E_4x,NG%106n+bFV{",
-          "colors": [
-            "#000142",
-            "#193e97"
-          ],
-          "uri_name": "world-darts-championship-d1-33661",
-          "starts_at": 1797013800,
-          "ends_at": 1797028200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Darts",
-          "substreams": [
-            {
-              "id": 1033661,
-              "name": "World Darts Championship: D1",
-              "tag": "Darts",
-              "uri_name": "world-darts-championship-d1-33661_540p",
-              "source_tag": "SD | PDC.TV",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1793"
-        },
         {
           "id": 33662,
           "name": "World Darts Championship: D2 Aft",
@@ -1498,7 +1794,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33663,
@@ -1595,120 +1891,62 @@
       "always_live": false,
       "streams": [
         {
-          "id": 33470,
-          "name": "Hamburg SV vs. Schalke 04",
-          "tag": "Bundesliga",
-          "source_tag": "HD | USA",
-          "poster": "https://static.ppvservices.st/assets/thumb/da73a785d4120635d28f1489c8f8125e-thumbnail.jpg",
-          "blurhash": "L468{^^v024:kDj@fQay004:~V?b",
-          "colors": [
-            "#0a3f86",
-            "#004d9d"
-          ],
-          "uri_name": "bundesliga/2026-12-11/hsv-s04",
-          "starts_at": 1797017400,
-          "ends_at": 1797026400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033470,
-              "name": "Hamburg SV vs. Schalke 04",
-              "tag": "Bundesliga",
-              "uri_name": "bundesliga/2026-12-11/hsv-s04_540p",
-              "source_tag": "SD | USA",
-              "locale": "en"
-            }
-          ],
-          "viewers": "822"
-        },
-        {
-          "id": 33489,
-          "name": "Udinese vs. Frosinone",
-          "tag": "Serie A",
+          "id": 33697,
+          "name": "Stoke City vs. West Bromwich Albion",
+          "tag": "EFL Championship",
           "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/66e68a978729ad3254a227e680fcffd7-thumbnail.jpg",
-          "blurhash": "LAEVyO0I=VXBbIayjZa$00^]by-f",
+          "poster": "https://static.ppvservices.st/assets/thumb/5c6153db04e39695e6fc3c546979ef9f-thumbnail.jpg",
+          "blurhash": "LYE^c|{{rrkWofaya|j[56OYkWR*",
           "colors": [
-            "#0033a0",
-            "#ffed00"
+            "#f32728",
+            "#091452"
           ],
-          "uri_name": "seriea/2026-12-11/udi-fro",
-          "starts_at": 1797018300,
-          "ends_at": 1797027300,
+          "uri_name": "efl-championship/2026-12-12/stk-wba",
+          "starts_at": 1797078600,
+          "ends_at": 1797087600,
           "always_live": 0,
           "locale": "en",
           "category_name": "Football",
           "substreams": [
             {
-              "id": 1033489,
-              "name": "Udinese vs. Frosinone",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-12-11/udi-fro_540p",
+              "id": 1033697,
+              "name": "Stoke City vs. West Bromwich Albion",
+              "tag": "EFL Championship",
+              "uri_name": "efl-championship/2026-12-12/stk-wba_540p",
               "source_tag": "SD | Paramount+",
               "locale": "en"
             }
           ],
-          "viewers": "20"
+          "viewers": "0"
         },
         {
-          "id": 33499,
-          "name": "AJ Auxerre vs. Toulouse",
-          "tag": "Ligue 1",
-          "source_tag": "HD | Ligue 1+",
-          "poster": "https://static.ppvservices.st/assets/thumb/61248b8e60559507a676b6b083b45a44-thumbnail.jpg",
-          "blurhash": "Le8NJMT5WGjEj[j[j@ayIRnfobf$",
+          "id": 33698,
+          "name": "Preston North End vs. Middlesbrough",
+          "tag": "EFL Championship",
+          "source_tag": "HD | Paramount+",
+          "poster": "https://static.ppvservices.st/assets/thumb/3e8a5249363174310157ed7cf20d9d83-thumbnail.jpg",
+          "blurhash": "LZKJMzdBozs:j[bHjtjt0KrXWVRj",
           "colors": [
-            "#0000ff",
-            "#670e36"
+            "#ffffff",
+            "#f32728"
           ],
-          "uri_name": "ligue1/2026-12-11/aux-tou",
-          "starts_at": 1797018300,
-          "ends_at": 1797027300,
-          "always_live": 0,
-          "locale": "fr",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033499,
-              "name": "AJ Auxerre vs. Toulouse",
-              "tag": "Ligue 1",
-              "uri_name": "ligue1/2026-12-11/aux-tou_540p",
-              "source_tag": "SD | Ligue 1+",
-              "locale": "fr"
-            }
-          ],
-          "viewers": "100"
-        },
-        {
-          "id": 33460,
-          "name": "Elche vs. Sevilla",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/63440840822768998d5a77727e4d6e35-thumbnail.jpg",
-          "blurhash": "LMJ~Pe*7kjoMofj@fQa{03Vza%V[",
-          "colors": [
-            "#ffcc00",
-            "#e30613"
-          ],
-          "uri_name": "laliga/2026-12-11/elc-sev",
-          "starts_at": 1797019200,
-          "ends_at": 1797028200,
+          "uri_name": "efl-championship/2026-12-12/pne-mid",
+          "starts_at": 1797078600,
+          "ends_at": 1797087600,
           "always_live": 0,
           "locale": "en",
           "category_name": "Football",
           "substreams": [
             {
-              "id": 1033460,
-              "name": "Elche vs. Sevilla",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-12-11/elc-sev_540p",
-              "source_tag": "SD | ESPN+",
+              "id": 1033698,
+              "name": "Preston North End vs. Middlesbrough",
+              "tag": "EFL Championship",
+              "uri_name": "efl-championship/2026-12-12/pne-mid_540p",
+              "source_tag": "SD | Paramount+",
               "locale": "en"
             }
           ],
-          "viewers": "298"
+          "viewers": "0"
         },
         {
           "id": 33461,
@@ -1772,7 +2010,7 @@
           "id": 33471,
           "name": "Borussia Dortmund vs. FC Augsburg",
           "tag": "Bundesliga",
-          "source_tag": "HD | Bundesliga",
+          "source_tag": "HD | Fandango",
           "poster": "https://static.ppvservices.st/assets/thumb/05b9d517f4a82e08727a2be38fa26a24-thumbnail.jpg",
           "blurhash": "LPJ?J_yyo@ogofayfPj[03a8bJV@",
           "colors": [
@@ -1791,7 +2029,7 @@
               "name": "Borussia Dortmund vs. FC Augsburg",
               "tag": "Bundesliga",
               "uri_name": "bundesliga/2026-12-12/dor-fca_540p",
-              "source_tag": "SD | Bundesliga",
+              "source_tag": "SD | Fandango",
               "locale": "en"
             }
           ],
@@ -1801,7 +2039,7 @@
           "id": 33472,
           "name": "FC Cologne vs. RB Leipzig",
           "tag": "Bundesliga",
-          "source_tag": "HD | Bundesliga",
+          "source_tag": "HD | Fandango",
           "poster": "https://static.ppvservices.st/assets/thumb/1d90acded0ec0a4f26a80d57731c78b7-thumbnail.jpg",
           "blurhash": "L7J;Ga|HmRxasAe.a|f+00OYcsNG",
           "colors": [
@@ -1820,7 +2058,7 @@
               "name": "FC Cologne vs. RB Leipzig",
               "tag": "Bundesliga",
               "uri_name": "bundesliga/2026-12-12/koe-rbl_540p",
-              "source_tag": "SD | Bundesliga",
+              "source_tag": "SD | Fandango",
               "locale": "en"
             }
           ],
@@ -1830,7 +2068,7 @@
           "id": 33473,
           "name": "SC Paderborn 07 vs. SV Elversberg",
           "tag": "Bundesliga",
-          "source_tag": "HD | Bundesliga",
+          "source_tag": "HD | Fandango",
           "poster": "https://static.ppvservices.st/assets/thumb/32688aaa80ffda20084f054a8a975a78-thumbnail.jpg",
           "blurhash": "LP8EAbN9N3xtj[j[fQay8^xTxsRi",
           "colors": [
@@ -1849,7 +2087,7 @@
               "name": "SC Paderborn 07 vs. SV Elversberg",
               "tag": "Bundesliga",
               "uri_name": "bundesliga/2026-12-12/scp-elv_540p",
-              "source_tag": "SD | Bundesliga",
+              "source_tag": "SD | Fandango",
               "locale": "en"
             }
           ],
@@ -1859,7 +2097,7 @@
           "id": 33474,
           "name": "VfB Stuttgart vs. 1. FC Union Berlin",
           "tag": "Bundesliga",
-          "source_tag": "HD | Bundesliga",
+          "source_tag": "HD | Fandango",
           "poster": "https://static.ppvservices.st/assets/thumb/4ddc42ed59b78af150018ea35f26f217-thumbnail.jpg",
           "blurhash": "L4JgvuPpQ8U^%3t8jaRi00ZNuit,",
           "colors": [
@@ -1878,7 +2116,7 @@
               "name": "VfB Stuttgart vs. 1. FC Union Berlin",
               "tag": "Bundesliga",
               "uri_name": "bundesliga/2026-12-12/vfb-fcu_540p",
-              "source_tag": "SD | Bundesliga",
+              "source_tag": "SD | Fandango",
               "locale": "en"
             }
           ],
@@ -1888,7 +2126,7 @@
           "id": 33479,
           "name": "Fulham vs. Brentford",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Stan Sport",
           "poster": "https://static.ppvservices.st/assets/thumb/32d34785ec688f25678e6fdbb03cd701-thumbnail.jpg",
           "blurhash": "LEE^jS3G+$V[oej[f7az00+[S|xB",
           "colors": [
@@ -1899,7 +2137,7 @@
           "starts_at": 1797087600,
           "ends_at": 1797096600,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-au",
           "category_name": "Football",
           "substreams": [
             {
@@ -1907,8 +2145,8 @@
               "name": "Fulham vs. Brentford",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-12/ful-bre_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Stan Sport",
+              "locale": "en-au"
             }
           ],
           "viewers": "0"
@@ -1917,7 +2155,7 @@
           "id": 33480,
           "name": "Ipswich Town vs. Newcastle United",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Stan Sport",
           "poster": "https://static.ppvservices.st/assets/thumb/70b0d61198f3b1523f3a40ddf8eb2c65-thumbnail.jpg",
           "blurhash": "L47BpX_NIWAAwKxtayRj00D$%K-E",
           "colors": [
@@ -1928,7 +2166,7 @@
           "starts_at": 1797087600,
           "ends_at": 1797096600,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-au",
           "category_name": "Football",
           "substreams": [
             {
@@ -1936,8 +2174,8 @@
               "name": "Ipswich Town vs. Newcastle United",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-12/ips-new_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Stan Sport",
+              "locale": "en-au"
             }
           ],
           "viewers": "0"
@@ -1946,7 +2184,7 @@
           "id": 33481,
           "name": "Liverpool vs. Leeds United",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Stan Sport",
           "poster": "https://static.ppvservices.st/assets/thumb/6d94ba53ddf570ac26f27d2442799b35-thumbnail.jpg",
           "blurhash": "LMC}hb{er@bXjuj[f6ay0eKNbbR.",
           "colors": [
@@ -1957,7 +2195,7 @@
           "starts_at": 1797087600,
           "ends_at": 1797096600,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-au",
           "category_name": "Football",
           "substreams": [
             {
@@ -1965,7 +2203,152 @@
               "name": "Liverpool vs. Leeds United",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-12/liv-lee_540p",
-              "source_tag": "SD | Premier League",
+              "source_tag": "SD | Stan Sport",
+              "locale": "en-au"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33699,
+          "name": "Charlton Athletic vs. Swansea City",
+          "tag": "EFL Championship",
+          "source_tag": "HD | Paramount+",
+          "poster": "https://static.ppvservices.st/assets/thumb/bbcde5d86ebb373796fd60d666a57bcc-thumbnail.jpg",
+          "blurhash": "LDJ7B:00pbx]s:aefkfk00.maybH",
+          "colors": [
+            "#c8142f",
+            "#ffffff"
+          ],
+          "uri_name": "efl-championship/2026-12-12/cha-swa",
+          "starts_at": 1797087600,
+          "ends_at": 1797096600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1033699,
+              "name": "Charlton Athletic vs. Swansea City",
+              "tag": "EFL Championship",
+              "uri_name": "efl-championship/2026-12-12/cha-swa_540p",
+              "source_tag": "SD | Paramount+",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33700,
+          "name": "Wolverhampton Wanderers vs. Millwall",
+          "tag": "EFL Championship",
+          "source_tag": "HD | Paramount+",
+          "poster": "https://static.ppvservices.st/assets/thumb/80fbb08192a4648d12118c408e006a6c-thumbnail.jpg",
+          "blurhash": "LeEU*.}+s8WYj[fPfQj[9aI[kDWC",
+          "colors": [
+            "#fcb913",
+            "#091452"
+          ],
+          "uri_name": "efl-championship/2026-12-12/wol-mil",
+          "starts_at": 1797087600,
+          "ends_at": 1797096600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1033700,
+              "name": "Wolverhampton Wanderers vs. Millwall",
+              "tag": "EFL Championship",
+              "uri_name": "efl-championship/2026-12-12/wol-mil_540p",
+              "source_tag": "SD | Paramount+",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33701,
+          "name": "West Ham United vs. Bristol City",
+          "tag": "EFL Championship",
+          "source_tag": "HD | Paramount+",
+          "poster": "https://static.ppvservices.st/assets/thumb/7308911565a6293cb84c5a982c600d6f-thumbnail.jpg",
+          "blurhash": "L9GY{80}d=-ps;bIayay00}tt,VY",
+          "colors": [
+            "#7d2c3b",
+            "#f32728"
+          ],
+          "uri_name": "efl-championship/2026-12-12/whu-brc",
+          "starts_at": 1797087600,
+          "ends_at": 1797096600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1033701,
+              "name": "West Ham United vs. Bristol City",
+              "tag": "EFL Championship",
+              "uri_name": "efl-championship/2026-12-12/whu-brc_540p",
+              "source_tag": "SD | Paramount+",
+              "locale": "en"
+            }
+          ],
+          "viewers": "1"
+        },
+        {
+          "id": 33702,
+          "name": "Sheffield United vs. Burnley",
+          "tag": "EFL Championship",
+          "source_tag": "HD | Paramount+",
+          "poster": "https://static.ppvservices.st/assets/thumb/d2972a47c059d0f8bfd713d9071eb1ae-thumbnail.jpg",
+          "blurhash": "LTF:Aj|@n5a#oLfQfQjt0yNwozSe",
+          "colors": [
+            "#f32728",
+            "#6b1d44"
+          ],
+          "uri_name": "efl-championship/2026-12-12/shu-bur",
+          "starts_at": 1797087600,
+          "ends_at": 1797096600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1033702,
+              "name": "Sheffield United vs. Burnley",
+              "tag": "EFL Championship",
+              "uri_name": "efl-championship/2026-12-12/shu-bur_540p",
+              "source_tag": "SD | Paramount+",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33703,
+          "name": "Cardiff City vs. Southampton",
+          "tag": "EFL Championship",
+          "source_tag": "HD | Paramount+",
+          "poster": "https://static.ppvservices.st/assets/thumb/a8ac13244c89a2b1f4a0ebad442d5044-thumbnail.jpg",
+          "blurhash": "LdEdT67QrxV@oLbHfQf754v|kSs,",
+          "colors": [
+            "#0000f8",
+            "#ed1c3c"
+          ],
+          "uri_name": "efl-championship/2026-12-12/car-sou",
+          "starts_at": 1797087600,
+          "ends_at": 1797096600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1033703,
+              "name": "Cardiff City vs. Southampton",
+              "tag": "EFL Championship",
+              "uri_name": "efl-championship/2026-12-12/car-sou_540p",
+              "source_tag": "SD | Paramount+",
               "locale": "en"
             }
           ],
@@ -2004,7 +2387,7 @@
           "id": 33562,
           "name": "FC Utrecht vs. Fortuna Sittard",
           "tag": "Eredivisie",
-          "source_tag": "HD | ESPN",
+          "source_tag": "HD | ESPN2",
           "poster": "https://static.ppvservices.st/assets/thumb/7cc61e9baadbf3092478d03a506704d5-thumbnail.jpg",
           "blurhash": "L5IgDJ0E*6E$tlx]j]RO00*7M-?8",
           "colors": [
@@ -2023,7 +2406,7 @@
               "name": "FC Utrecht vs. Fortuna Sittard",
               "tag": "Eredivisie",
               "uri_name": "eredivisie/2026-12-12/utr-for_540p",
-              "source_tag": "SD | ESPN",
+              "source_tag": "SD | ESPN2",
               "locale": "nl"
             }
           ],
@@ -2120,7 +2503,7 @@
           "id": 33475,
           "name": "Borussia Mönchengladbach vs. Eintracht Frankfurt",
           "tag": "Bundesliga",
-          "source_tag": "HD | Bundesliga",
+          "source_tag": "HD | Fandango",
           "poster": "https://static.ppvservices.st/assets/thumb/594590ed5fd61ec7232af2f8ab6dc183-thumbnail.jpg",
           "blurhash": "LDD@{#33vg=yoLa{jtj[00}GtlM{",
           "colors": [
@@ -2139,7 +2522,7 @@
               "name": "Borussia Mönchengladbach vs. Eintracht Frankfurt",
               "tag": "Bundesliga",
               "uri_name": "bundesliga/2026-12-12/bmg-sge_540p",
-              "source_tag": "SD | Bundesliga",
+              "source_tag": "SD | Fandango",
               "locale": "en"
             }
           ],
@@ -2149,7 +2532,7 @@
           "id": 33482,
           "name": "Manchester City vs. Chelsea",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Stan Sport",
           "poster": "https://static.ppvservices.st/assets/thumb/e072a7d30b256ef72bb0978e1e2db409-thumbnail.jpg",
           "blurhash": "LFA_0Z.TW=bIofaya|j[00RPoeaJ",
           "colors": [
@@ -2160,7 +2543,7 @@
           "starts_at": 1797096600,
           "ends_at": 1797105600,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-au",
           "category_name": "Football",
           "substreams": [
             {
@@ -2168,11 +2551,11 @@
               "name": "Manchester City vs. Chelsea",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-12/mci-che_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Stan Sport",
+              "locale": "en-au"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33563,
@@ -2694,7 +3077,7 @@
               "locale": "fr"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33476,
@@ -3252,31 +3635,234 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
-          "id": 33629,
-          "name": "New York Rangers vs. Detroit Red Wings",
+          "id": 33666,
+          "name": "New Jersey Devils vs. Boston Bruins",
           "tag": "NHL",
-          "source_tag": "HD | DSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/f59afeaf48f603d5e8fce58c7e67033f-thumbnail.jpg",
-          "blurhash": "LKE1IC3Z#qrrjbaya|fQ0c+aX7oe",
+          "source_tag": "HD | NESN",
+          "poster": "https://static.ppvservices.st/assets/thumb/4af54765297affa3268c6849e4556fef-thumbnail.jpg",
+          "blurhash": "LOE^QZ{iv~t6oLj[fQa|0fOqbvNH",
           "colors": [
-            "#0056ae",
-            "#e30526"
+            "#e30b2b",
+            "#231f20"
           ],
-          "uri_name": "nhl/2026-12-11/nyr-det",
-          "starts_at": 1797033600,
-          "ends_at": 1797044400,
+          "uri_name": "nhl/2026-12-12/nj-bos",
+          "starts_at": 1797098400,
+          "ends_at": 1797109200,
           "always_live": 0,
           "locale": "en",
           "category_name": "Ice Hockey",
           "substreams": [
             {
-              "id": 1033629,
-              "name": "New York Rangers vs. Detroit Red Wings",
+              "id": 1033666,
+              "name": "New Jersey Devils vs. Boston Bruins",
               "tag": "NHL",
-              "uri_name": "nhl/2026-12-11/nyr-det_540p",
+              "uri_name": "nhl/2026-12-12/nj-bos_540p",
+              "source_tag": "SD | NESN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33667,
+          "name": "Montreal Canadiens vs. Columbus Blue Jackets",
+          "tag": "NHL",
+          "source_tag": "HD | CBJNHL",
+          "poster": "https://static.ppvservices.st/assets/thumb/28fdbf1aeb867ad8265000c87f389787-thumbnail.jpg",
+          "blurhash": "LNB_V-|srrWBj[jtfQa|56J8kWX8",
+          "colors": [
+            "#c41230",
+            "#002d62"
+          ],
+          "uri_name": "nhl/2026-12-12/mtl-cbj",
+          "starts_at": 1797098400,
+          "ends_at": 1797109200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1033667,
+              "name": "Montreal Canadiens vs. Columbus Blue Jackets",
+              "tag": "NHL",
+              "uri_name": "nhl/2026-12-12/mtl-cbj_540p",
+              "source_tag": "SD | CBJNHL",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33668,
+          "name": "Pittsburgh Penguins vs. Tampa Bay Lightning",
+          "tag": "NHL",
+          "source_tag": "HD | The Spot - MTN",
+          "poster": "https://static.ppvservices.st/assets/thumb/0be4fdb231dc67e3e83b4522a33febd0-thumbnail.jpg",
+          "blurhash": "L47UVgQRIZtnt7oeoeRj00pM%LVr",
+          "colors": [
+            "#000000",
+            "#003e7e"
+          ],
+          "uri_name": "nhl/2026-12-12/pit-tb",
+          "starts_at": 1797107400,
+          "ends_at": 1797118200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1033668,
+              "name": "Pittsburgh Penguins vs. Tampa Bay Lightning",
+              "tag": "NHL",
+              "uri_name": "nhl/2026-12-12/pit-tb_540p",
+              "source_tag": "SD | The Spot - MTN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33669,
+          "name": "Winnipeg Jets vs. Minnesota Wild",
+          "tag": "NHL",
+          "source_tag": "HD | MINNHL",
+          "poster": "https://static.ppvservices.st/assets/thumb/1bcfc515c8bd82aea4d5415c1806f282-thumbnail.jpg",
+          "blurhash": "L76kx8-tM{D$ofa}f6f600D$xu-;",
+          "colors": [
+            "#002d62",
+            "#124734"
+          ],
+          "uri_name": "nhl/2026-12-12/wpg-min",
+          "starts_at": 1797107400,
+          "ends_at": 1797118200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1033669,
+              "name": "Winnipeg Jets vs. Minnesota Wild",
+              "tag": "NHL",
+              "uri_name": "nhl/2026-12-12/wpg-min_540p",
+              "source_tag": "SD | MINNHL",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33670,
+          "name": "Anaheim Ducks vs. Buffalo Sabres",
+          "tag": "NHL",
+          "source_tag": "HD | MSGB",
+          "poster": "https://static.ppvservices.st/assets/thumb/00c348c0c11b1f4c9c96ec75cfa362f4-thumbnail.jpg",
+          "blurhash": "LbEde-|qwMj]ofayfQj[9sNyX8S2",
+          "colors": [
+            "#fc4c02",
+            "#00468b"
+          ],
+          "uri_name": "nhl/2026-12-12/ana-buf",
+          "starts_at": 1797120000,
+          "ends_at": 1797130800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1033670,
+              "name": "Anaheim Ducks vs. Buffalo Sabres",
+              "tag": "NHL",
+              "uri_name": "nhl/2026-12-12/ana-buf_540p",
+              "source_tag": "SD | MSGB",
+              "locale": "en"
+            }
+          ],
+          "viewers": "1"
+        },
+        {
+          "id": 33671,
+          "name": "Vegas Golden Knights vs. Toronto Maple Leafs",
+          "tag": "NHL",
+          "source_tag": "HD | ESPN+",
+          "poster": "https://static.ppvservices.st/assets/thumb/b37a82265b69cfcc0db938000282fb24-thumbnail.jpg",
+          "blurhash": "L67_HBH;IV?wjuoff6WB00.A%LDi",
+          "colors": [
+            "#344043",
+            "#003e7e"
+          ],
+          "uri_name": "nhl/2026-12-12/vgk-tor",
+          "starts_at": 1797120000,
+          "ends_at": 1797130800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1033671,
+              "name": "Vegas Golden Knights vs. Toronto Maple Leafs",
+              "tag": "NHL",
+              "uri_name": "nhl/2026-12-12/vgk-tor_540p",
+              "source_tag": "SD | ESPN+",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33672,
+          "name": "Edmonton Oilers vs. Ottawa Senators",
+          "tag": "NHL",
+          "source_tag": "HD | NHL Net",
+          "poster": "https://static.ppvservices.st/assets/thumb/8d5f3c192c07d4bbffa4b6f162f25eb9-thumbnail.jpg",
+          "blurhash": "L8DQyT3s:+VDxaofjZWB00:PTJ-;",
+          "colors": [
+            "#00205b",
+            "#dd1a32"
+          ],
+          "uri_name": "nhl/2026-12-12/edm-ott",
+          "starts_at": 1797120000,
+          "ends_at": 1797130800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1033672,
+              "name": "Edmonton Oilers vs. Ottawa Senators",
+              "tag": "NHL",
+              "uri_name": "nhl/2026-12-12/edm-ott_540p",
+              "source_tag": "SD | NHL Net",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33673,
+          "name": "Florida Panthers vs. Detroit Red Wings",
+          "tag": "NHL",
+          "source_tag": "HD | DSN",
+          "poster": "https://static.ppvservices.st/assets/thumb/f582571fcafabe4d6cc761711ad651ee-thumbnail.jpg",
+          "blurhash": "L3Im~j7dv2|3xZj@j[ay00[vPo61",
+          "colors": [
+            "#e51937",
+            "#e30526"
+          ],
+          "uri_name": "nhl/2026-12-12/fla-det",
+          "starts_at": 1797120000,
+          "ends_at": 1797130800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1033673,
+              "name": "Florida Panthers vs. Detroit Red Wings",
+              "tag": "NHL",
+              "uri_name": "nhl/2026-12-12/fla-det_540p",
               "source_tag": "SD | DSN",
               "locale": "en"
             }
@@ -3284,91 +3870,149 @@
           "viewers": "0"
         },
         {
-          "id": 33630,
-          "name": "Calgary Flames vs. Philadelphia Flyers",
+          "id": 33674,
+          "name": "Utah Mammoth vs. Chicago Blackhawks",
           "tag": "NHL",
-          "source_tag": "HD | NBC Sports Phil",
-          "poster": "https://static.ppvservices.st/assets/thumb/00b372ee38b2b3371e3eac741867e64b-thumbnail.jpg",
-          "blurhash": "L6JNXyDm#77Lson%ayWq01GFKj{{",
+          "source_tag": "HD | CHSN",
+          "poster": "https://static.ppvservices.st/assets/thumb/b45d58c52f8dbd85d38f00f4cdfc6693-thumbnail.jpg",
+          "blurhash": "L8C;Fl1|:kwGj[j[juWX0K|FTdxc",
           "colors": [
-            "#dd1a32",
-            "#fe5823"
+            "#000000",
+            "#e31937"
           ],
-          "uri_name": "nhl/2026-12-11/cgy-phi",
-          "starts_at": 1797033600,
-          "ends_at": 1797044400,
+          "uri_name": "nhl/2026-12-12/uta-chi",
+          "starts_at": 1797120000,
+          "ends_at": 1797130800,
           "always_live": 0,
           "locale": "en",
           "category_name": "Ice Hockey",
           "substreams": [
             {
-              "id": 1033630,
-              "name": "Calgary Flames vs. Philadelphia Flyers",
+              "id": 1033674,
+              "name": "Utah Mammoth vs. Chicago Blackhawks",
               "tag": "NHL",
-              "uri_name": "nhl/2026-12-11/cgy-phi_540p",
-              "source_tag": "SD | NBC Sports Phil",
+              "uri_name": "nhl/2026-12-12/uta-chi_540p",
+              "source_tag": "SD | CHSN",
               "locale": "en"
             }
           ],
           "viewers": "0"
         },
         {
-          "id": 33631,
-          "name": "New York Islanders vs. Carolina Hurricanes",
+          "id": 33675,
+          "name": "St. Louis Blues vs. Dallas Stars",
           "tag": "NHL",
-          "source_tag": "HD | CARNHL",
-          "poster": "https://static.ppvservices.st/assets/thumb/1f8d3dada391237c941fe6cb65c3fd6f-thumbnail.jpg",
-          "blurhash": "LDEAvj3s+zRjoff+j[ae00#7Oq$g",
+          "source_tag": "HD | Prime Video (Local)",
+          "poster": "https://static.ppvservices.st/assets/thumb/5f16216b73a8f1ac9b6f8a1cfee42f2c-thumbnail.jpg",
+          "blurhash": "LH4zjWV,Rnoaj[j[a|azHqk5t6WV",
           "colors": [
-            "#00529b",
-            "#e30426"
+            "#0070b9",
+            "#20864c"
           ],
-          "uri_name": "nhl/2026-12-11/nyi-car",
-          "starts_at": 1797033600,
-          "ends_at": 1797044400,
+          "uri_name": "nhl/2026-12-12/stl-dal",
+          "starts_at": 1797123600,
+          "ends_at": 1797134400,
           "always_live": 0,
           "locale": "en",
           "category_name": "Ice Hockey",
           "substreams": [
             {
-              "id": 1033631,
-              "name": "New York Islanders vs. Carolina Hurricanes",
+              "id": 1033675,
+              "name": "St. Louis Blues vs. Dallas Stars",
               "tag": "NHL",
-              "uri_name": "nhl/2026-12-11/nyi-car_540p",
-              "source_tag": "SD | CARNHL",
+              "uri_name": "nhl/2026-12-12/stl-dal_540p",
+              "source_tag": "SD | Prime Video (Local)",
               "locale": "en"
             }
           ],
           "viewers": "0"
         },
         {
-          "id": 33632,
-          "name": "Los Angeles Kings vs. San Jose Sharks",
+          "id": 33676,
+          "name": "Washington Capitals vs. Colorado Avalanche",
           "tag": "NHL",
-          "source_tag": "HD | NBC Sports BA",
-          "poster": "https://static.ppvservices.st/assets/thumb/a5b11c3f73d9fe712452bd3489f64b96-thumbnail.jpg",
-          "blurhash": "L14ys3?_109uozs.ayRk00CS~C.S",
+          "source_tag": "HD | Altitude 2 Sports",
+          "poster": "https://static.ppvservices.st/assets/thumb/6e26f3d2d65d244a3b372929fb2d972b-thumbnail.jpg",
+          "blurhash": "LIFMCn{ynOS~jZj[fQay0xKPbvaK",
           "colors": [
-            "#121212",
-            "#00788a"
+            "#d71830",
+            "#860038"
           ],
-          "uri_name": "nhl/2026-12-11/la-sj",
-          "starts_at": 1797044400,
-          "ends_at": 1797055200,
+          "uri_name": "nhl/2026-12-12/wsh-col",
+          "starts_at": 1797127200,
+          "ends_at": 1797138000,
           "always_live": 0,
           "locale": "en",
           "category_name": "Ice Hockey",
           "substreams": [
             {
-              "id": 1033632,
-              "name": "Los Angeles Kings vs. San Jose Sharks",
+              "id": 1033676,
+              "name": "Washington Capitals vs. Colorado Avalanche",
               "tag": "NHL",
-              "uri_name": "nhl/2026-12-11/la-sj_540p",
-              "source_tag": "SD | NBC Sports BA",
+              "uri_name": "nhl/2026-12-12/wsh-col_540p",
+              "source_tag": "SD | Altitude 2 Sports",
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
+        },
+        {
+          "id": 33677,
+          "name": "Vancouver Canucks vs. Los Angeles Kings",
+          "tag": "NHL",
+          "source_tag": "HD | ABTV",
+          "poster": "https://static.ppvservices.st/assets/thumb/39f09727b1d7462a615e0bcadce2d264-thumbnail.jpg",
+          "blurhash": "L95=Y9tpM~WAR*Rkayof00RhxtoI",
+          "colors": [
+            "#003e7e",
+            "#121212"
+          ],
+          "uri_name": "nhl/2026-12-12/van-la",
+          "starts_at": 1797130800,
+          "ends_at": 1797141600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1033677,
+              "name": "Vancouver Canucks vs. Los Angeles Kings",
+              "tag": "NHL",
+              "uri_name": "nhl/2026-12-12/van-la_540p",
+              "source_tag": "SD | ABTV",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 33678,
+          "name": "Nashville Predators vs. Seattle Kraken",
+          "tag": "NHL",
+          "source_tag": "HD | KONG",
+          "poster": "https://static.ppvservices.st/assets/thumb/d56df826f91bcf8792af024dff6c4f19-thumbnail.jpg",
+          "blurhash": "LhEB$o}-xCR,j[jtfQfQE2I?W=f8",
+          "colors": [
+            "#fdba31",
+            "#000d33"
+          ],
+          "uri_name": "nhl/2026-12-12/nsh-sea",
+          "starts_at": 1797130800,
+          "ends_at": 1797141600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1033678,
+              "name": "Nashville Predators vs. Seattle Kraken",
+              "tag": "NHL",
+              "uri_name": "nhl/2026-12-12/nsh-sea_540p",
+              "source_tag": "SD | KONG",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
         }
       ]
     },
@@ -3440,7 +4084,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -3476,7 +4120,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "13"
+          "viewers": "6"
         }
       ]
     },
@@ -3486,33 +4130,33 @@
       "always_live": false,
       "streams": [
         {
-          "id": 33573,
-          "name": "WWE Friday Night Smackdown",
-          "tag": "Wrestling",
-          "source_tag": "HD | USA",
-          "poster": "https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg",
-          "blurhash": "LF4ezej]M?s{kFkDf2fKIUWGxsfT",
+          "id": 33693,
+          "name": "WWE: Wrestlepalooza Perth",
+          "tag": "Pro Wrestling",
+          "source_tag": "HD | ESPN Unlimited",
+          "poster": "https://static.ppvservices.st/assets/thumb/7806317d8ceb09669c5ceaecf227b22c-thumbnail.jpg",
+          "blurhash": "LRDb=i~AouR%-j$~t5od9bNZs.xG",
           "colors": [
-            "#001b65",
-            "#0001b4"
+            "#ffff96",
+            "#030102"
           ],
-          "uri_name": "wwe/2026-12-11",
-          "starts_at": 1797037200,
-          "ends_at": 1797048000,
+          "uri_name": "wwe-wrestlepalooza-perth-33693",
+          "starts_at": 1797076800,
+          "ends_at": 1797091200,
           "always_live": 0,
           "locale": "en",
           "category_name": "Wrestling",
           "substreams": [
             {
-              "id": 1033573,
-              "name": "WWE Friday Night Smackdown",
-              "tag": "Wrestling",
-              "uri_name": "wwe/2026-12-11_540p",
-              "source_tag": "SD | USA",
+              "id": 1033693,
+              "name": "WWE: Wrestlepalooza Perth",
+              "tag": "Pro Wrestling",
+              "uri_name": "wwe-wrestlepalooza-perth-33693_540p",
+              "source_tag": "SD | ESPN Unlimited",
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "43"
         },
         {
           "id": 33574,
@@ -3606,7 +4250,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 8008,
@@ -3635,7 +4279,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "11"
+          "viewers": "12"
         },
         {
           "id": 5191,
@@ -3693,7 +4337,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "6"
         },
         {
           "id": 17270,
@@ -3713,7 +4357,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 31729,
@@ -3742,7 +4386,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "2"
         },
         {
           "id": 31730,
@@ -3771,14 +4415,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-11T21:10:11.083822+00:00",
+    "captured_utc": "2026-12-12T11:17:33.260149+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
