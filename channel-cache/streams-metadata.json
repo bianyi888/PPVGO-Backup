@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797424790,
+  "timestamp": 1797456470,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.05979490280151367,
+  "performance": 0.06500506401062012,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "6"
         },
         {
           "id": 33729,
@@ -812,7 +812,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33769,
@@ -938,7 +938,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -947,35 +947,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 33884,
-          "name": "Perth Wildcats vs. Melbourne United",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/b37ba2908cd852ea5df2dff56f1dcb54-thumbnail.jpg",
-          "blurhash": "LUETx+{IsDbwjujsfQfR5PKQX5R*",
-          "colors": [
-            "#ec1c23",
-            "#4370b7"
-          ],
-          "uri_name": "nbl/2026-12-16/per-mel",
-          "starts_at": 1797417000,
-          "ends_at": 1797427800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033884,
-              "name": "Perth Wildcats vs. Melbourne United",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-16/per-mel_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "66"
-        },
         {
           "id": 33861,
           "name": "Washington Wizards vs. Boston Celtics",
@@ -1019,7 +990,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33863,
@@ -1109,7 +1080,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33867,
@@ -1138,7 +1109,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33868,
@@ -1331,7 +1302,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33874,
@@ -1405,7 +1376,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33877,
@@ -1627,7 +1598,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 33906,
@@ -1656,7 +1627,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33901,
@@ -1746,7 +1717,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33907,
@@ -1930,7 +1901,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "311"
+          "viewers": "27"
         },
         {
           "id": 27496,
@@ -1959,7 +1930,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "20"
+          "viewers": "6"
         }
       ]
     },
@@ -1968,35 +1939,6 @@
       "id": 32,
       "always_live": false,
       "streams": [
-        {
-          "id": 33910,
-          "name": "World Darts Championship - Day 6 Afternoon",
-          "tag": "Darts",
-          "source_tag": "HD | PDC.TV",
-          "poster": "https://static.ppvservices.st/assets/thumb/9663390f2b19b4419f86f22be294c482-thumbnail.jpg",
-          "blurhash": "L19RzAKS03}F009ZIp,H08S|~d%I",
-          "colors": [
-            "#2d5032",
-            "#345c37"
-          ],
-          "uri_name": "world-darts-championship---day-6-afternoon-33910",
-          "starts_at": 1797424200,
-          "ends_at": 1797438600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Darts",
-          "substreams": [
-            {
-              "id": 1033910,
-              "name": "World Darts Championship - Day 6 Afternoon",
-              "tag": "Darts",
-              "uri_name": "world-darts-championship---day-6-afternoon-33910_540p",
-              "source_tag": "SD | PDC.TV",
-              "locale": "en"
-            }
-          ],
-          "viewers": "152"
-        },
         {
           "id": 33911,
           "name": "World Darts Championship - Day 6 Evening",
@@ -2024,7 +1966,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1594"
         }
       ]
     },
@@ -2060,7 +2002,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "0"
+          "viewers": "341"
         },
         {
           "id": 33913,
@@ -2089,7 +2031,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "0"
+          "viewers": "5527"
         },
         {
           "id": 33813,
@@ -2118,7 +2060,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33814,
@@ -2147,7 +2089,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33815,
@@ -3220,7 +3162,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33834,
@@ -3452,7 +3394,7 @@
               "locale": "nl"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33838,
@@ -3742,7 +3684,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33800,
@@ -3771,7 +3713,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 33810,
@@ -3916,7 +3858,7 @@
               "locale": "nl"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33811,
@@ -4068,7 +4010,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 33897,
@@ -4292,7 +4234,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         }
       ]
     },
@@ -4451,7 +4393,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "14"
+          "viewers": "16"
         },
         {
           "id": 3663,
@@ -4509,7 +4451,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "12"
+          "viewers": "13"
         },
         {
           "id": 5191,
@@ -4567,7 +4509,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "2"
         },
         {
           "id": 17270,
@@ -4587,7 +4529,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 31729,
@@ -4616,7 +4558,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "7"
         },
         {
           "id": 31730,
@@ -4645,14 +4587,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-16T12:39:47.887244+00:00",
+    "captured_utc": "2026-12-16T21:27:47.197022+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
