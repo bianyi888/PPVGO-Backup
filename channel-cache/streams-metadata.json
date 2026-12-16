@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797312330,
+  "timestamp": 1797384360,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.06398701667785645,
+  "performance": 0.06726384162902832,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "12"
         },
         {
           "id": 33729,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33756,
@@ -948,67 +948,6 @@
       "always_live": false,
       "streams": [
         {
-          "id": 33723,
-          "name": "New Orleans Pelicans vs. Los Angeles Lakers",
-          "tag": "NBA",
-          "source_tag": "HD | NBA TV",
-          "poster": "https://static.ppvservices.st/assets/thumb/a1d3d7f9d7407de6d71b6179243a5094-thumbnail.jpg",
-          "blurhash": "L57^cS0cRR^iflj@j[WV00~Cxt9d",
-          "colors": [
-            "#0a2240",
-            "#552583"
-          ],
-          "uri_name": "nba/2026-12-14/no-lal",
-          "starts_at": 1797303600,
-          "ends_at": 1797314400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033723,
-              "name": "New Orleans Pelicans vs. Los Angeles Lakers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-14/no-lal_540p",
-              "source_tag": "SD | NBA TV",
-              "locale": "en"
-            },
-            {
-              "id": 33724,
-              "name": "New Orleans Pelicans vs. Los Angeles Lakers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-14/no-lal/home",
-              "source_tag": "HD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 1033724,
-              "name": "New Orleans Pelicans vs. Los Angeles Lakers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-14/no-lal/home_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 33725,
-              "name": "New Orleans Pelicans vs. Los Angeles Lakers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-14/no-lal/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1033725,
-              "name": "New Orleans Pelicans vs. Los Angeles Lakers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-14/no-lal/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "5273"
-        },
-        {
           "id": 33748,
           "name": "Campbell Fighting Camels at Duke Blue Devils",
           "tag": "College Basketball",
@@ -1035,7 +974,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "53"
         },
         {
           "id": 33750,
@@ -1064,7 +1003,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "22"
         },
         {
           "id": 33752,
@@ -1093,7 +1032,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "7"
         },
         {
           "id": 33754,
@@ -1122,7 +1061,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "9"
         },
         {
           "id": 33741,
@@ -1151,7 +1090,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3949"
         },
         {
           "id": 33755,
@@ -1209,7 +1148,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33884,
@@ -1283,7 +1222,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33863,
@@ -1550,7 +1489,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33872,
@@ -1959,7 +1898,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "14"
+          "viewers": "9"
         },
         {
           "id": 27496,
@@ -1989,71 +1928,6 @@
             }
           ],
           "viewers": "14"
-        }
-      ]
-    },
-    {
-      "category": "Darts",
-      "id": 32,
-      "always_live": false,
-      "streams": [
-        {
-          "id": 33847,
-          "name": "2026/27 World Championships | Day 5 - Afternoon Session",
-          "tag": "Darts",
-          "source_tag": "HD | PDC.TV",
-          "poster": "https://static.ppvservices.st/assets/thumb/703783bcc866a1ad41ac7dbc428ea2c0-thumbnail.jpg",
-          "blurhash": "L19IIiK903}F009ZIp,H08S|~d%I",
-          "colors": [
-            "#284b2b",
-            "#355d38"
-          ],
-          "uri_name": "2026/27-world-championships--day-5---afternoon-session-33847",
-          "starts_at": 1797337800,
-          "ends_at": 1797354000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Darts",
-          "substreams": [
-            {
-              "id": 1033847,
-              "name": "2026/27 World Championships | Day 5 - Afternoon Session",
-              "tag": "Darts",
-              "uri_name": "2026/27-world-championships--day-5---afternoon-session-33847_540p",
-              "source_tag": "SD | PDC.TV",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33848,
-          "name": "2026/27 World Championships | Day 5 - Evening Session",
-          "tag": "Darts",
-          "source_tag": "HD | PDC.TV",
-          "poster": "https://static.ppvservices.st/assets/thumb/703783bcc866a1ad41ac7dbc428ea2c0-thumbnail.jpg",
-          "blurhash": "L19IIiK903}F009ZIp,H08S|~d%I",
-          "colors": [
-            "#284b2b",
-            "#355d38"
-          ],
-          "uri_name": "2026/27-world-championships--day-5---evening-session-33848",
-          "starts_at": 1797361200,
-          "ends_at": 1797375600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Darts",
-          "substreams": [
-            {
-              "id": 1033848,
-              "name": "2026/27 World Championships | Day 5 - Evening Session",
-              "tag": "Darts",
-              "uri_name": "2026/27-world-championships--day-5---evening-session-33848_540p",
-              "source_tag": "SD | PDC.TV",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
         }
       ]
     },
@@ -2843,7 +2717,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33785,
@@ -4039,36 +3913,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
-        },
-        {
-          "id": 33738,
-          "name": "Vancouver Canucks vs. San Jose Sharks",
-          "tag": "NHL",
-          "source_tag": "HD | NBC Sports BA",
-          "poster": "https://static.ppvservices.st/assets/thumb/19a0a883b56c9a0c9ffe7f23c6da0c3b-thumbnail.jpg",
-          "blurhash": "L25Pk2_b9t9ZIVM{ayxu005i-p.7",
-          "colors": [
-            "#003e7e",
-            "#00788a"
-          ],
-          "uri_name": "nhl/2026-12-14/van-sj",
-          "starts_at": 1797303600,
-          "ends_at": 1797314400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033738,
-              "name": "Vancouver Canucks vs. San Jose Sharks",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-14/van-sj_540p",
-              "source_tag": "SD | NBC Sports BA",
-              "locale": "en"
-            }
-          ],
-          "viewers": "403"
+          "viewers": "4"
         },
         {
           "id": 33850,
@@ -4097,7 +3942,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "175"
         },
         {
           "id": 33851,
@@ -4126,7 +3971,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "102"
         },
         {
           "id": 33852,
@@ -4155,7 +4000,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "235"
         },
         {
           "id": 33853,
@@ -4184,7 +4029,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "128"
         },
         {
           "id": 33854,
@@ -4213,7 +4058,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "91"
         },
         {
           "id": 33855,
@@ -4242,7 +4087,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "95"
         },
         {
           "id": 33856,
@@ -4271,7 +4116,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "93"
         },
         {
           "id": 33857,
@@ -4300,7 +4145,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "31"
         },
         {
           "id": 33858,
@@ -4329,7 +4174,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "561"
         },
         {
           "id": 33859,
@@ -4387,7 +4232,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         }
       ]
     },
@@ -4459,7 +4304,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -4495,7 +4340,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "5"
         }
       ]
     },
@@ -4531,7 +4376,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "41"
         },
         {
           "id": 33842,
@@ -4683,7 +4528,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "20"
+          "viewers": "21"
         },
         {
           "id": 3663,
@@ -4712,7 +4557,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 8008,
@@ -4741,7 +4586,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "23"
+          "viewers": "14"
         },
         {
           "id": 5191,
@@ -4770,7 +4615,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 16623,
@@ -4799,7 +4644,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "2"
         },
         {
           "id": 17270,
@@ -4819,7 +4664,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 31729,
@@ -4848,7 +4693,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "6"
         },
         {
           "id": 31730,
@@ -4877,14 +4722,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "4"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-15T05:25:25.281958+00:00",
+    "captured_utc": "2026-12-16T01:26:00.024268+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
