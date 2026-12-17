@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797518720,
+  "timestamp": 1797535680,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.06619596481323242,
+  "performance": 0.0620119571685791,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "10"
         },
         {
           "id": 33729,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33756,
@@ -200,7 +200,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33762,
@@ -229,7 +229,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33730,
@@ -938,7 +938,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         }
       ]
     },
@@ -1035,7 +1035,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 33907,
@@ -1151,7 +1151,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33938,
@@ -1660,7 +1660,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "250"
+          "viewers": "29"
         },
         {
           "id": 27496,
@@ -1689,7 +1689,43 @@
               "locale": "en"
             }
           ],
-          "viewers": "29"
+          "viewers": "13"
+        }
+      ]
+    },
+    {
+      "category": "Darts",
+      "id": 32,
+      "always_live": false,
+      "streams": [
+        {
+          "id": 33944,
+          "name": "Sky Sports Darts",
+          "tag": "24/7 channel",
+          "source_tag": "HD | Sky Sports Darts",
+          "poster": "https://static.ppvservices.st/assets/thumb/075d62b4d00630300ead26c08fe287e8-thumbnail.jpg",
+          "blurhash": "L868HoRj00%Mj[fQayfQ00t7~qIU",
+          "colors": [
+            "#010208",
+            "#010208"
+          ],
+          "uri_name": "sky-sports-darts-33944",
+          "starts_at": 1796947200,
+          "ends_at": 1799539200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Darts",
+          "substreams": [
+            {
+              "id": 1033944,
+              "name": "Sky Sports Darts",
+              "tag": "24/7 channel",
+              "uri_name": "sky-sports-darts-33944_540p",
+              "source_tag": "SD | Sky Sports Darts",
+              "locale": "en"
+            }
+          ],
+          "viewers": "896"
         }
       ]
     },
@@ -1725,7 +1761,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "103"
         },
         {
           "id": 33941,
@@ -1754,7 +1790,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "36"
         },
         {
           "id": 33813,
@@ -1783,7 +1819,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "4"
         },
         {
           "id": 33814,
@@ -1812,7 +1848,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33815,
@@ -1841,7 +1877,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "5"
         },
         {
           "id": 33816,
@@ -1870,7 +1906,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33817,
@@ -1986,7 +2022,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33821,
@@ -2044,7 +2080,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33823,
@@ -2102,7 +2138,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33825,
@@ -2131,7 +2167,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33826,
@@ -2160,7 +2196,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33827,
@@ -2189,7 +2225,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33828,
@@ -2218,7 +2254,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "8"
         },
         {
           "id": 33829,
@@ -2247,7 +2283,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33830,
@@ -2276,7 +2312,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33939,
@@ -2305,7 +2341,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "0"
+          "viewers": "16"
         },
         {
           "id": 33942,
@@ -2334,7 +2370,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33943,
@@ -2363,7 +2399,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "72"
         },
         {
           "id": 33802,
@@ -2537,7 +2573,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33773,
@@ -3204,7 +3240,7 @@
               "locale": "nl"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33838,
@@ -3523,7 +3559,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 33810,
@@ -4160,7 +4196,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "4"
         }
       ]
     },
@@ -4196,7 +4232,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33844,
@@ -4290,7 +4326,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "11"
+          "viewers": "7"
         },
         {
           "id": 3663,
@@ -4319,7 +4355,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 8008,
@@ -4348,7 +4384,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "15"
+          "viewers": "23"
         },
         {
           "id": 5191,
@@ -4377,7 +4413,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 16623,
@@ -4406,7 +4442,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "4"
         },
         {
           "id": 17270,
@@ -4455,7 +4491,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "10"
         },
         {
           "id": 31730,
@@ -4484,14 +4520,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "5"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-17T14:45:15.645944+00:00",
+    "captured_utc": "2026-12-17T19:27:58.383233+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
