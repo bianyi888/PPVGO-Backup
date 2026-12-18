@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797579020,
+  "timestamp": 1797604200,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.05462503433227539,
+  "performance": 0.06208205223083496,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "9"
+          "viewers": "6"
         },
         {
           "id": 33756,
@@ -81,7 +81,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33758,
@@ -909,7 +909,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -918,35 +918,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 33938,
-          "name": "New Zealand Breakers vs. Tasmania JackJumpers",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/367d5d00f97cdf5b9a89f92651e24ba3-thumbnail.jpg",
-          "blurhash": "LYDR,1{pwfR%jbf6fQj[9ZJOW;kV",
-          "colors": [
-            "#e33c95",
-            "#008b45"
-          ],
-          "uri_name": "nbl/2026-12-18/nzl-tas",
-          "starts_at": 1797575400,
-          "ends_at": 1797586200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033938,
-              "name": "New Zealand Breakers vs. Tasmania JackJumpers",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-18/nzl-tas_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "7"
-        },
         {
           "id": 33922,
           "name": "Oklahoma City Thunder vs. Charlotte Hornets",
@@ -1563,7 +1534,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33961,
@@ -1660,7 +1631,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "98"
+          "viewers": "264"
         },
         {
           "id": 27496,
@@ -1689,7 +1660,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "261"
+          "viewers": "30"
         }
       ]
     },
@@ -1725,7 +1696,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "34"
+          "viewers": "610"
         }
       ]
     },
@@ -2573,7 +2544,7 @@
               "locale": "nl"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33838,
@@ -2892,7 +2863,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33810,
@@ -3189,7 +3160,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 33945,
@@ -3493,7 +3464,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -3529,7 +3500,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "1"
         }
       ]
     },
@@ -3630,7 +3601,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "15"
+          "viewers": "8"
         },
         {
           "id": 3663,
@@ -3659,7 +3630,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 8008,
@@ -3688,7 +3659,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "31"
+          "viewers": "18"
         },
         {
           "id": 5191,
@@ -3717,7 +3688,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 16623,
@@ -3746,7 +3717,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "2"
         },
         {
           "id": 17270,
@@ -3766,7 +3737,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 31729,
@@ -3795,7 +3766,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 31730,
@@ -3824,14 +3795,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "1"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-18T07:30:18.265694+00:00",
+    "captured_utc": "2026-12-18T14:29:59.838314+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
