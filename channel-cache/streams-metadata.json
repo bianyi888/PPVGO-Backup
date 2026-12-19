@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797702320,
+  "timestamp": 1797712920,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.035965919494628906,
+  "performance": 0.0682210922241211,
   "streams": [
     {
       "category": "American Football",
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1782"
+          "viewers": "1405"
         },
         {
           "id": 33762,
@@ -94,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "155"
         },
         {
           "id": 33730,
@@ -123,7 +123,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "7"
         },
         {
           "id": 33763,
@@ -152,7 +152,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33732,
@@ -181,7 +181,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33734,
@@ -239,7 +239,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33737,
@@ -355,7 +355,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33744,
@@ -471,7 +471,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33749,
@@ -813,35 +813,6 @@
       "always_live": false,
       "streams": [
         {
-          "id": 33993,
-          "name": "Kansas Jayhawks at Ohio State Buckeyes",
-          "tag": "College Basketball",
-          "source_tag": "HD | CBS",
-          "poster": "https://static.ppvservices.st/assets/thumb/0620a6d8839dfc74ecaf8600d6801c41-thumbnail.jpg",
-          "blurhash": "LGC5iK2|wPkDn$j@a#WE0J$dbXrq",
-          "colors": [
-            "#0051ba",
-            "#ba0c2f"
-          ],
-          "uri_name": "cbb/2026-12-19/ku-osu",
-          "starts_at": 1797699600,
-          "ends_at": 1797710400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033993,
-              "name": "Kansas Jayhawks at Ohio State Buckeyes",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-19/ku-osu_540p",
-              "source_tag": "SD | CBS",
-              "locale": "en"
-            }
-          ],
-          "viewers": "60"
-        },
-        {
           "id": 33994,
           "name": "West Virginia Mountaineers at Wake Forest Demon Deacons",
           "tag": "College Basketball",
@@ -868,7 +839,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33995,
@@ -1058,7 +1029,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33999,
@@ -1174,7 +1145,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33957,
@@ -1454,7 +1425,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33976,
@@ -1937,7 +1908,7 @@
               "locale": "en-au"
             }
           ],
-          "viewers": "277"
+          "viewers": "340"
         }
       ]
     },
@@ -2005,7 +1976,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "49"
+          "viewers": "42"
         },
         {
           "id": 27496,
@@ -2034,7 +2005,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "27"
+          "viewers": "25"
         }
       ]
     },
@@ -2070,7 +2041,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "129"
+          "viewers": "447"
         }
       ]
     },
@@ -2079,180 +2050,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 33833,
-          "name": "Excelsior vs. AZ Alkmaar",
-          "tag": "Eredivisie",
-          "source_tag": "HD | ESPN2",
-          "poster": "https://static.ppvservices.st/assets/thumb/2ccacab1065284870edda0c6053e82eb-thumbnail.jpg",
-          "blurhash": "L7H9OT4Sic8xjFX8f6jF00Qmk=^+",
-          "colors": [
-            "#a6192e",
-            "#e4002b"
-          ],
-          "uri_name": "eredivisie/2026-12-19/exc-az",
-          "starts_at": 1797694200,
-          "ends_at": 1797703200,
-          "always_live": 0,
-          "locale": "nl",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033833,
-              "name": "Excelsior vs. AZ Alkmaar",
-              "tag": "Eredivisie",
-              "uri_name": "eredivisie/2026-12-19/exc-az_540p",
-              "source_tag": "SD | ESPN2",
-              "locale": "nl"
-            }
-          ],
-          "viewers": "7"
-        },
-        {
-          "id": 33805,
-          "name": "AC Milan vs. Como",
-          "tag": "Serie A",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/47c50cf02aca77cb0bbe1e6db5f3bbbb-thumbnail.jpg",
-          "blurhash": "LSD@:[{crXozofayf6j[0dOso}Rk",
-          "colors": [
-            "#e21c2a",
-            "#0033a0"
-          ],
-          "uri_name": "seriea/2026-12-19/mil-como",
-          "starts_at": 1797699600,
-          "ends_at": 1797708600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033805,
-              "name": "AC Milan vs. Como",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-12-19/mil-como_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1045"
-        },
-        {
-          "id": 33775,
-          "name": "Osasuna vs. Villarreal",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/c67c37cd0b18a538b0f4195c46a3cb73-thumbnail.jpg",
-          "blurhash": "L5KIg^_XwFSdxWWEf6j?00G+O[ti",
-          "colors": [
-            "#ff6600",
-            "#f4c300"
-          ],
-          "uri_name": "laliga/2026-12-19/osa-vil",
-          "starts_at": 1797701400,
-          "ends_at": 1797710400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033775,
-              "name": "Osasuna vs. Villarreal",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-12-19/osa-vil_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "8"
-        },
-        {
-          "id": 33788,
-          "name": "RB Leipzig vs. Borussia Dortmund",
-          "tag": "Bundesliga",
-          "source_tag": "HD | Sky Sports Football",
-          "poster": "https://static.ppvservices.st/assets/thumb/b5e4a3f17f6d91d0c29470d6204989a7-thumbnail.jpg",
-          "blurhash": "L5J$p60HcKW$xZjbj@ay00uRku%#",
-          "colors": [
-            "#e30613",
-            "#fde100"
-          ],
-          "uri_name": "bundesliga/2026-12-19/rbl-dor",
-          "starts_at": 1797701400,
-          "ends_at": 1797710400,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033788,
-              "name": "RB Leipzig vs. Borussia Dortmund",
-              "tag": "Bundesliga",
-              "uri_name": "bundesliga/2026-12-19/rbl-dor_540p",
-              "source_tag": "SD | Sky Sports Football",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "1272"
-        },
-        {
-          "id": 33796,
-          "name": "Liverpool vs. Tottenham Hotspur",
-          "tag": "Premier League",
-          "source_tag": "HD | Sky Sports Premier League",
-          "poster": "https://static.ppvservices.st/assets/thumb/32645d61f85d6f550e7a1927f60b184a-thumbnail.jpg",
-          "blurhash": "LPCN{t|sr?S2j[j[f6ay5PJTbbj[",
-          "colors": [
-            "#c8102e",
-            "#132257"
-          ],
-          "uri_name": "pl/2026-12-19/liv-tot",
-          "starts_at": 1797701400,
-          "ends_at": 1797710400,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033796,
-              "name": "Liverpool vs. Tottenham Hotspur",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-19/liv-tot_540p",
-              "source_tag": "SD | Sky Sports Premier League",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "10125"
-        },
-        {
-          "id": 33834,
-          "name": "Fortuna Sittard vs. Sparta Rotterdam",
-          "tag": "Eredivisie",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/1e48e85c266f6509226e5c8a48ecd114-thumbnail.jpg",
-          "blurhash": "LJIgiM?#o?%fj@WUj?oe00oPj_IC",
-          "colors": [
-            "#ffe500",
-            "#af1e2d"
-          ],
-          "uri_name": "eredivisie/2026-12-19/for-spa",
-          "starts_at": 1797702300,
-          "ends_at": 1797711300,
-          "always_live": 0,
-          "locale": "nl",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033834,
-              "name": "Fortuna Sittard vs. Sparta Rotterdam",
-              "tag": "Eredivisie",
-              "uri_name": "eredivisie/2026-12-19/for-spa_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "nl"
-            }
-          ],
-          "viewers": "6"
-        },
         {
           "id": 33806,
           "name": "AS Roma vs. Juventus",
@@ -2280,7 +2077,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "261"
         },
         {
           "id": 33776,
@@ -2309,7 +2106,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "2601"
         },
         {
           "id": 33835,
@@ -2338,7 +2135,7 @@
               "locale": "nl"
             }
           ],
-          "viewers": "0"
+          "viewers": "21"
         },
         {
           "id": 33836,
@@ -2425,7 +2222,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33837,
@@ -2512,7 +2309,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33798,
@@ -2976,7 +2773,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33782,
@@ -3070,36 +2867,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
-        },
-        {
-          "id": 33963,
-          "name": "Boston Bruins vs. New Jersey Devils",
-          "tag": "NHL",
-          "source_tag": "HD | MSGSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/c41166fa1e8137a82a93d921ea471b5e-thumbnail.jpg",
-          "blurhash": "L4E^QZ4M@t8~t6WVjZj]00@cPB~9",
-          "colors": [
-            "#231f20",
-            "#e30b2b"
-          ],
-          "uri_name": "nhl/2026-12-19/bos-nj",
-          "starts_at": 1797699600,
-          "ends_at": 1797710400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033963,
-              "name": "Boston Bruins vs. New Jersey Devils",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-19/bos-nj_540p",
-              "source_tag": "SD | MSGSN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "152"
+          "viewers": "2"
         },
         {
           "id": 33964,
@@ -3128,7 +2896,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "25"
         },
         {
           "id": 33965,
@@ -3157,7 +2925,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "37"
         },
         {
           "id": 33966,
@@ -3244,7 +3012,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33969,
@@ -3273,7 +3041,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33970,
@@ -3403,7 +3171,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "1"
         }
       ]
     },
@@ -3439,7 +3207,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         }
       ]
     },
@@ -3511,7 +3279,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "8"
+          "viewers": "6"
         },
         {
           "id": 3663,
@@ -3540,7 +3308,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 8008,
@@ -3627,7 +3395,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "1"
         },
         {
           "id": 17270,
@@ -3676,7 +3444,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "2"
         },
         {
           "id": 31730,
@@ -3705,14 +3473,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "1"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-19T17:45:14.025973+00:00",
+    "captured_utc": "2026-12-19T20:41:55.512425+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
