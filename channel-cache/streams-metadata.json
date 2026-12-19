@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797712920,
+  "timestamp": 1797723510,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.0682210922241211,
+  "performance": 0.06787705421447754,
   "streams": [
     {
       "category": "American Football",
@@ -36,36 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "9"
-        },
-        {
-          "id": 33760,
-          "name": "Iowa Hawkeyes at Tennessee Volunteers",
-          "tag": "College Football",
-          "source_tag": "HD | ABC",
-          "poster": "https://static.ppvservices.st/assets/thumb/cd991eccfa14fbeb7857a59c6b642efa-thumbnail.jpg",
-          "blurhash": "LAGa8w00=F.Ax]V?j@oz00}]J.rU",
-          "colors": [
-            "#231f20",
-            "#ff8200"
-          ],
-          "uri_name": "cfb/2026-12-19/iowa-tenn",
-          "starts_at": 1797699600,
-          "ends_at": 1797714000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033760,
-              "name": "Iowa Hawkeyes at Tennessee Volunteers",
-              "tag": "College Football",
-              "uri_name": "cfb/2026-12-19/iowa-tenn_540p",
-              "source_tag": "SD | ABC",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1405"
+          "viewers": "10"
         },
         {
           "id": 33762,
@@ -94,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "155"
+          "viewers": "1708"
         },
         {
           "id": 33730,
@@ -123,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "6590"
         },
         {
           "id": 33763,
@@ -152,7 +123,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "12"
         },
         {
           "id": 33732,
@@ -181,7 +152,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "7"
         },
         {
           "id": 33734,
@@ -210,7 +181,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33735,
@@ -239,7 +210,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33737,
@@ -471,7 +442,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33749,
@@ -803,7 +774,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -839,7 +810,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "6"
         },
         {
           "id": 33995,
@@ -868,7 +839,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "6"
         },
         {
           "id": 33996,
@@ -897,7 +868,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33997,
@@ -926,7 +897,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "164"
         },
         {
           "id": 33953,
@@ -971,7 +942,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1302"
         },
         {
           "id": 33998,
@@ -1000,7 +971,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "31"
         },
         {
           "id": 33955,
@@ -1029,7 +1000,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "4"
         },
         {
           "id": 33999,
@@ -1087,7 +1058,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 34000,
@@ -1145,7 +1116,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33957,
@@ -1190,7 +1161,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "4"
         },
         {
           "id": 34002,
@@ -1908,7 +1879,7 @@
               "locale": "en-au"
             }
           ],
-          "viewers": "340"
+          "viewers": "93"
         }
       ]
     },
@@ -1976,7 +1947,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "42"
+          "viewers": "31"
         },
         {
           "id": 27496,
@@ -2005,7 +1976,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "25"
+          "viewers": "34"
         }
       ]
     },
@@ -2041,7 +2012,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "447"
+          "viewers": "289"
         }
       ]
     },
@@ -2050,93 +2021,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 33806,
-          "name": "AS Roma vs. Juventus",
-          "tag": "Serie A",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/22a29408c1bc17dfed525ed251be1294-thumbnail.jpg",
-          "blurhash": "LBB2y4{LQ,b_t6jsf6a}00O@yEV?",
-          "colors": [
-            "#970a2c",
-            "#000000"
-          ],
-          "uri_name": "seriea/2026-12-19/roma-juv",
-          "starts_at": 1797709500,
-          "ends_at": 1797718500,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033806,
-              "name": "AS Roma vs. Juventus",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-12-19/roma-juv_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "261"
-        },
-        {
-          "id": 33776,
-          "name": "Barcelona vs. Real Sociedad",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/b72468fbd6419026c3a2674544800b1e-thumbnail.jpg",
-          "blurhash": "LGBC1a{[nPW?oJoeazWC0dJWoyWq",
-          "colors": [
-            "#a50044",
-            "#0033a0"
-          ],
-          "uri_name": "laliga/2026-12-19/bar-rso",
-          "starts_at": 1797710400,
-          "ends_at": 1797719400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033776,
-              "name": "Barcelona vs. Real Sociedad",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-12-19/bar-rso_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2601"
-        },
-        {
-          "id": 33835,
-          "name": "FC Utrecht vs. Heerenveen",
-          "tag": "Eredivisie",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/dda6b36ce9e612065e9b57638b2e4fe1-thumbnail.jpg",
-          "blurhash": "LMC#.P|Vr^W?ozofj[ae0JJDkBWU",
-          "colors": [
-            "#c1121f",
-            "#003da5"
-          ],
-          "uri_name": "eredivisie/2026-12-19/utr-hee",
-          "starts_at": 1797710400,
-          "ends_at": 1797719400,
-          "always_live": 0,
-          "locale": "nl",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033835,
-              "name": "FC Utrecht vs. Heerenveen",
-              "tag": "Eredivisie",
-              "uri_name": "eredivisie/2026-12-19/utr-hee_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "nl"
-            }
-          ],
-          "viewers": "21"
-        },
         {
           "id": 33836,
           "name": "NEC Nijmegen vs. ADO Den Haag",
@@ -2222,7 +2106,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33837,
@@ -2251,7 +2135,7 @@
               "locale": "nl"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33838,
@@ -2309,7 +2193,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33798,
@@ -2867,65 +2751,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
-        },
-        {
-          "id": 33964,
-          "name": "Calgary Flames vs. Florida Panthers",
-          "tag": "NHL",
-          "source_tag": "HD | Scripps Sports",
-          "poster": "https://static.ppvservices.st/assets/thumb/a4be31badbfc2d8c824571a3aaa7ec2a-thumbnail.jpg",
-          "blurhash": "L3Im]Q@@zo3pxGayayfk003VL1{L",
-          "colors": [
-            "#dd1a32",
-            "#e51937"
-          ],
-          "uri_name": "nhl/2026-12-19/cgy-fla",
-          "starts_at": 1797703200,
-          "ends_at": 1797714000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033964,
-              "name": "Calgary Flames vs. Florida Panthers",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-19/cgy-fla_540p",
-              "source_tag": "SD | Scripps Sports",
-              "locale": "en"
-            }
-          ],
-          "viewers": "25"
-        },
-        {
-          "id": 33965,
-          "name": "Utah Mammoth vs. Edmonton Oilers",
-          "tag": "NHL",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/b3752bb7827c45cf04c09164354fdc72-thumbnail.jpg",
-          "blurhash": "L36ken009G^,%2NGa}xa00_4?b9Z",
-          "colors": [
-            "#000000",
-            "#00205b"
-          ],
-          "uri_name": "nhl/2026-12-19/uta-edm",
-          "starts_at": 1797712200,
-          "ends_at": 1797723000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1033965,
-              "name": "Utah Mammoth vs. Edmonton Oilers",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-19/uta-edm_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "37"
+          "viewers": "5"
         },
         {
           "id": 33966,
@@ -2954,7 +2780,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "9"
         },
         {
           "id": 33967,
@@ -2983,7 +2809,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33968,
@@ -3041,7 +2867,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "7"
         },
         {
           "id": 33970,
@@ -3070,7 +2896,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "6"
         },
         {
           "id": 33971,
@@ -3171,7 +2997,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         }
       ]
     },
@@ -3207,7 +3033,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         }
       ]
     },
@@ -3243,7 +3069,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "12"
         }
       ]
     },
@@ -3279,7 +3105,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "11"
         },
         {
           "id": 3663,
@@ -3337,7 +3163,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "10"
+          "viewers": "15"
         },
         {
           "id": 5191,
@@ -3366,7 +3192,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "4"
         },
         {
           "id": 16623,
@@ -3395,7 +3221,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 17270,
@@ -3415,7 +3241,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 31729,
@@ -3444,7 +3270,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 31730,
@@ -3480,7 +3306,7 @@
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-19T20:41:55.512425+00:00",
+    "captured_utc": "2026-12-19T23:38:30.128768+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
