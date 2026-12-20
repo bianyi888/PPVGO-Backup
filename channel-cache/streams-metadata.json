@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797723510,
+  "timestamp": 1797734950,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.06787705421447754,
+  "performance": 0.06611299514770508,
   "streams": [
     {
       "category": "American Football",
@@ -36,65 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "10"
-        },
-        {
-          "id": 33762,
-          "name": "Boise State Broncos at Texas Longhorns",
-          "tag": "College Football",
-          "source_tag": "HD | TNT",
-          "poster": "https://static.ppvservices.st/assets/thumb/845ac66c6ec6f570c14e3013bd33ac10-thumbnail.jpg",
-          "blurhash": "LCB2$a0[wOxrj]ayfRj[0J-NX6aK",
-          "colors": [
-            "#0033a0",
-            "#af5c37"
-          ],
-          "uri_name": "cfb/2026-12-19/bois-tex",
-          "starts_at": 1797712200,
-          "ends_at": 1797726600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033762,
-              "name": "Boise State Broncos at Texas Longhorns",
-              "tag": "College Football",
-              "uri_name": "cfb/2026-12-19/bois-tex_540p",
-              "source_tag": "SD | TNT",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1708"
-        },
-        {
-          "id": 33730,
-          "name": "Seattle Seahawks at Philadelphia Eagles",
-          "tag": "NFL",
-          "source_tag": "HD | Fox",
-          "poster": "https://static.ppvservices.st/assets/thumb/af98fdb1c6ef693f0201a210e4d8b3ea-thumbnail.jpg",
-          "blurhash": "LH8Fi4*6S0n,j[ayj[fj4UVyt7V]",
-          "colors": [
-            "#69be28",
-            "#004c54"
-          ],
-          "uri_name": "nfl/2026-12-19/sea-phi",
-          "starts_at": 1797717600,
-          "ends_at": 1797732000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033730,
-              "name": "Seattle Seahawks at Philadelphia Eagles",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-12-19/sea-phi_540p",
-              "source_tag": "SD | Fox",
-              "locale": "en"
-            }
-          ],
-          "viewers": "6590"
+          "viewers": "6"
         },
         {
           "id": 33763,
@@ -123,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "12"
+          "viewers": "2292"
         },
         {
           "id": 33732,
@@ -152,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "8902"
         },
         {
           "id": 33734,
@@ -210,7 +152,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33737,
@@ -326,7 +268,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33744,
@@ -774,7 +716,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -783,196 +725,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 33994,
-          "name": "West Virginia Mountaineers at Wake Forest Demon Deacons",
-          "tag": "College Basketball",
-          "source_tag": "HD | ESPN2",
-          "poster": "https://static.ppvservices.st/assets/thumb/98ebe6874b95d75a10913073fc736166-thumbnail.jpg",
-          "blurhash": "LCIqGF}Ri|I9tRozj[ae00E2bcx_",
-          "colors": [
-            "#eaaa00",
-            "#ceb888"
-          ],
-          "uri_name": "cbb/2026-12-19/wvu-wake",
-          "starts_at": 1797713100,
-          "ends_at": 1797723900,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033994,
-              "name": "West Virginia Mountaineers at Wake Forest Demon Deacons",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-19/wvu-wake_540p",
-              "source_tag": "SD | ESPN2",
-              "locale": "en"
-            }
-          ],
-          "viewers": "6"
-        },
-        {
-          "id": 33995,
-          "name": "Quinnipiac Bobcats at UCLA Bruins",
-          "tag": "College Basketball",
-          "source_tag": "HD | NBCSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/09f774942661f3bc29584e7c39e2385e-thumbnail.jpg",
-          "blurhash": "L36uht_OOG0nRjV?j[oz001TxY~A",
-          "colors": [
-            "#041b43",
-            "#2774ae"
-          ],
-          "uri_name": "cbb/2026-12-19/quin-ucla",
-          "starts_at": 1797715800,
-          "ends_at": 1797726600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033995,
-              "name": "Quinnipiac Bobcats at UCLA Bruins",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-19/quin-ucla_540p",
-              "source_tag": "SD | NBCSN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "6"
-        },
-        {
-          "id": 33996,
-          "name": "Jacksonville Dolphins at USC Trojans",
-          "tag": "College Basketball",
-          "source_tag": "HD | NBCSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/046848f6ea5b614131955c7be0322c02-thumbnail.jpg",
-          "blurhash": "L59Y}L3m#S]koLbGa}oK0L{#XSJA",
-          "colors": [
-            "#00523e",
-            "#9d2235"
-          ],
-          "uri_name": "cbb/2026-12-19/jax-usc",
-          "starts_at": 1797715800,
-          "ends_at": 1797726600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033996,
-              "name": "Jacksonville Dolphins at USC Trojans",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-19/jax-usc_540p",
-              "source_tag": "SD | NBCSN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2"
-        },
-        {
-          "id": 33997,
-          "name": "Gonzaga Bulldogs at Michigan State Spartans",
-          "tag": "College Basketball",
-          "source_tag": "HD | CBS",
-          "poster": "https://static.ppvservices.st/assets/thumb/bee37168ca3c8bf922a119589c268170-thumbnail.jpg",
-          "blurhash": "L58}A84VRj~qt7R*fkt700.7tR4.",
-          "colors": [
-            "#041e42",
-            "#173f35"
-          ],
-          "uri_name": "cbb/2026-12-19/gonz-msu",
-          "starts_at": 1797717600,
-          "ends_at": 1797728400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033997,
-              "name": "Gonzaga Bulldogs at Michigan State Spartans",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-19/gonz-msu_540p",
-              "source_tag": "SD | CBS",
-              "locale": "en"
-            }
-          ],
-          "viewers": "164"
-        },
-        {
-          "id": 33953,
-          "name": "Portland Trail Blazers vs. Charlotte Hornets",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/4beac846b0060972191bd4a6cfc4ee5f-thumbnail.jpg",
-          "blurhash": "LTC$D|{KwKahn%aejtj[9YK5X8X8",
-          "colors": [
-            "#e03a3e",
-            "#008ca8"
-          ],
-          "uri_name": "nba/2026-12-19/por-cha",
-          "starts_at": 1797721200,
-          "ends_at": 1797732000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033953,
-              "name": "Portland Trail Blazers vs. Charlotte Hornets",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-19/por-cha_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 33954,
-              "name": "Portland Trail Blazers vs. Charlotte Hornets",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-19/por-cha/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1033954,
-              "name": "Portland Trail Blazers vs. Charlotte Hornets",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-19/por-cha/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1302"
-        },
-        {
-          "id": 33998,
-          "name": "Arkansas Razorbacks at Arizona Wildcats",
-          "tag": "College Basketball",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/40390f6ef9aefa26c77a13ca019702d6-thumbnail.jpg",
-          "blurhash": "L6FV?y00i_?^nOkWj[WB00_3kWHr",
-          "colors": [
-            "#a32136",
-            "#cc0033"
-          ],
-          "uri_name": "cbb/2026-12-19/ark-ariz",
-          "starts_at": 1797723000,
-          "ends_at": 1797733800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1033998,
-              "name": "Arkansas Razorbacks at Arizona Wildcats",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-19/ark-ariz_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "31"
-        },
         {
           "id": 33955,
           "name": "Orlando Magic vs. Atlanta Hawks",
@@ -1000,7 +752,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "154"
         },
         {
           "id": 33999,
@@ -1029,7 +781,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "5"
         },
         {
           "id": 33956,
@@ -1058,7 +810,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "1091"
         },
         {
           "id": 34000,
@@ -1087,7 +839,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "21"
         },
         {
           "id": 34001,
@@ -1116,7 +868,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "8"
         },
         {
           "id": 33957,
@@ -1161,7 +913,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "3526"
         },
         {
           "id": 34002,
@@ -1190,7 +942,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33961,
@@ -1470,7 +1222,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34006,
@@ -1848,42 +1600,6 @@
       ]
     },
     {
-      "category": "Combat Sports",
-      "id": 33,
-      "always_live": false,
-      "streams": [
-        {
-          "id": 34009,
-          "name": "PFL Lyon",
-          "tag": "Mixed Martial Arts",
-          "source_tag": "HD | Stan Sport",
-          "poster": "https://static.ppvservices.st/assets/thumb/ff7354f153dfafc4b05727c3f04fe177-thumbnail.jpg",
-          "blurhash": "LTHBYqNIZ#bc~Wt6Rjt7S5xZEMt6",
-          "colors": [
-            "#9c6041",
-            "#d49668"
-          ],
-          "uri_name": "pfl-lyon-34009",
-          "starts_at": 1797696000,
-          "ends_at": 1797724800,
-          "always_live": 0,
-          "locale": "en-au",
-          "category_name": "Combat Sports",
-          "substreams": [
-            {
-              "id": 1034009,
-              "name": "PFL Lyon",
-              "tag": "Mixed Martial Arts",
-              "uri_name": "pfl-lyon-34009_540p",
-              "source_tag": "SD | Stan Sport",
-              "locale": "en-au"
-            }
-          ],
-          "viewers": "93"
-        }
-      ]
-    },
-    {
       "category": "Cricket",
       "id": 47,
       "always_live": false,
@@ -1947,7 +1663,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "31"
+          "viewers": "45"
         },
         {
           "id": 27496,
@@ -1976,7 +1692,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "34"
+          "viewers": "144"
         }
       ]
     },
@@ -2012,7 +1728,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "289"
+          "viewers": "71"
         }
       ]
     },
@@ -2135,7 +1851,7 @@
               "locale": "nl"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33838,
@@ -2780,7 +2496,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "9"
+          "viewers": "234"
         },
         {
           "id": 33967,
@@ -2809,7 +2525,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "14"
         },
         {
           "id": 33968,
@@ -2838,7 +2554,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "75"
         },
         {
           "id": 33969,
@@ -2867,7 +2583,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "854"
         },
         {
           "id": 33970,
@@ -2896,7 +2612,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "72"
         },
         {
           "id": 33971,
@@ -2925,7 +2641,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "15"
         }
       ]
     },
@@ -2961,7 +2677,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -2997,7 +2713,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "1"
         }
       ]
     },
@@ -3069,7 +2785,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "12"
+          "viewers": "53"
         }
       ]
     },
@@ -3105,7 +2821,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "11"
+          "viewers": "9"
         },
         {
           "id": 3663,
@@ -3134,7 +2850,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "2"
         },
         {
           "id": 8008,
@@ -3163,7 +2879,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "15"
+          "viewers": "22"
         },
         {
           "id": 5191,
@@ -3192,7 +2908,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "2"
         },
         {
           "id": 16623,
@@ -3221,7 +2937,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 17270,
@@ -3306,7 +3022,7 @@
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-19T23:38:30.128768+00:00",
+    "captured_utc": "2026-12-20T02:49:10.552698+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
