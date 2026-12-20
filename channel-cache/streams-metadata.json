@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797793210,
+  "timestamp": 1797804730,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.03370404243469238,
+  "performance": 0.05454301834106445,
   "streams": [
     {
       "category": "American Football",
@@ -36,239 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "49"
-        },
-        {
-          "id": 33734,
-          "name": "Miami Dolphins at Green Bay Packers",
-          "tag": "NFL",
-          "source_tag": "HD | Fox",
-          "poster": "https://static.ppvservices.st/assets/thumb/d229836560241db5356737c8aa0aacd7-thumbnail.jpg",
-          "blurhash": "L985foP;Ipoyfkj[j@f600r=%2Vs",
-          "colors": [
-            "#008e97",
-            "#203731"
-          ],
-          "uri_name": "nfl/2026-12-20/mia-gb",
-          "starts_at": 1797789600,
-          "ends_at": 1797804000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033734,
-              "name": "Miami Dolphins at Green Bay Packers",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-12-20/mia-gb_540p",
-              "source_tag": "SD | Fox",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1428"
-        },
-        {
-          "id": 33735,
-          "name": "Indianapolis Colts at Tennessee Titans",
-          "tag": "NFL",
-          "source_tag": "HD | CBS",
-          "poster": "https://static.ppvservices.st/assets/thumb/e2c6ba17992ee931dc908e7963495fe4-thumbnail.jpg",
-          "blurhash": "L98r5_00NK?bkCayj[j[00?wxtE1",
-          "colors": [
-            "#002c5f",
-            "#4b92db"
-          ],
-          "uri_name": "nfl/2026-12-20/ind-ten",
-          "starts_at": 1797789600,
-          "ends_at": 1797804000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033735,
-              "name": "Indianapolis Colts at Tennessee Titans",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-12-20/ind-ten_540p",
-              "source_tag": "SD | CBS",
-              "locale": "en"
-            }
-          ],
-          "viewers": "611"
-        },
-        {
-          "id": 33737,
-          "name": "Cleveland Browns at New York Giants",
-          "tag": "NFL",
-          "source_tag": "HD | CBS",
-          "poster": "https://static.ppvservices.st/assets/thumb/806d811d96451ddb60ee383a3a749dad-thumbnail.jpg",
-          "blurhash": "LYGP]%{x#mozjZjZfkj[0eOsX8Na",
-          "colors": [
-            "#ff3c00",
-            "#0b2265"
-          ],
-          "uri_name": "nfl/2026-12-20/cle-nyg",
-          "starts_at": 1797789600,
-          "ends_at": 1797804000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033737,
-              "name": "Cleveland Browns at New York Giants",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-12-20/cle-nyg_540p",
-              "source_tag": "SD | CBS",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2428"
-        },
-        {
-          "id": 33739,
-          "name": "Baltimore Ravens at Pittsburgh Steelers",
-          "tag": "NFL",
-          "source_tag": "HD | CBS",
-          "poster": "https://static.ppvservices.st/assets/thumb/6655334f6fb53c14fdce01e19def30c7-thumbnail.jpg",
-          "blurhash": "LDFEu}04$L.8oeWXj[j@00~UbwVW",
-          "colors": [
-            "#241773",
-            "#ffb612"
-          ],
-          "uri_name": "nfl/2026-12-20/bal-pit",
-          "starts_at": 1797789600,
-          "ends_at": 1797804000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033739,
-              "name": "Baltimore Ravens at Pittsburgh Steelers",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-12-20/bal-pit_540p",
-              "source_tag": "SD | CBS",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1654"
-        },
-        {
-          "id": 33740,
-          "name": "New Orleans Saints at Tampa Bay Buccaneers",
-          "tag": "NFL",
-          "source_tag": "HD | Fox",
-          "poster": "https://static.ppvservices.st/assets/thumb/e1638b7d0bd0712391418ee8082936a8-thumbnail.jpg",
-          "blurhash": "LKHT26d8XPnjoLj@fka}0feBoMae",
-          "colors": [
-            "#d3bc8d",
-            "#d50a0a"
-          ],
-          "uri_name": "nfl/2026-12-20/no-tb",
-          "starts_at": 1797789600,
-          "ends_at": 1797804000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033740,
-              "name": "New Orleans Saints at Tampa Bay Buccaneers",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-12-20/no-tb_540p",
-              "source_tag": "SD | Fox",
-              "locale": "en"
-            }
-          ],
-          "viewers": "524"
-        },
-        {
-          "id": 33742,
-          "name": "Atlanta Falcons at Washington Commanders",
-          "tag": "NFL",
-          "source_tag": "HD | Fox",
-          "poster": "https://static.ppvservices.st/assets/thumb/d8af9383f16d28c744f2f1977aea7d75-thumbnail.jpg",
-          "blurhash": "L9CERl}bRPr;off+j[jY0LRhxuOZ",
-          "colors": [
-            "#a71930",
-            "#5a1414"
-          ],
-          "uri_name": "nfl/2026-12-20/atl-wsh",
-          "starts_at": 1797789600,
-          "ends_at": 1797804000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033742,
-              "name": "Atlanta Falcons at Washington Commanders",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-12-20/atl-wsh_540p",
-              "source_tag": "SD | Fox",
-              "locale": "en"
-            }
-          ],
-          "viewers": "755"
-        },
-        {
-          "id": 33744,
-          "name": "Cincinnati Bengals at Carolina Panthers",
-          "tag": "NFL",
-          "source_tag": "HD | Fox",
-          "poster": "https://static.ppvservices.st/assets/thumb/aff31934b71074d1caf33710ecb93a43-thumbnail.jpg",
-          "blurhash": "LhEK.x{^wNNba}a|jtjt9sJVbaof",
-          "colors": [
-            "#fb4f14",
-            "#0085ca"
-          ],
-          "uri_name": "nfl/2026-12-20/cin-car",
-          "starts_at": 1797789600,
-          "ends_at": 1797804000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033744,
-              "name": "Cincinnati Bengals at Carolina Panthers",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-12-20/cin-car_540p",
-              "source_tag": "SD | Fox",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2005"
-        },
-        {
-          "id": 33745,
-          "name": "Jacksonville Jaguars at Houston Texans",
-          "tag": "NFL",
-          "source_tag": "HD | CBS",
-          "poster": "https://static.ppvservices.st/assets/thumb/266f03e5a2ad93431f9cb76b612a63e4-thumbnail.jpg",
-          "blurhash": "L57BfpP;IBSQslsmj[SO00v#yDr;",
-          "colors": [
-            "#006778",
-            "#03202f"
-          ],
-          "uri_name": "nfl/2026-12-20/jax-hou",
-          "starts_at": 1797789600,
-          "ends_at": 1797804000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033745,
-              "name": "Jacksonville Jaguars at Houston Texans",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-12-20/jax-hou_540p",
-              "source_tag": "SD | CBS",
-              "locale": "en"
-            }
-          ],
-          "viewers": "786"
+          "viewers": "15"
         },
         {
           "id": 34053,
@@ -297,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4262"
+          "viewers": "1671"
         },
         {
           "id": 33746,
@@ -326,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "264"
         },
         {
           "id": 33747,
@@ -355,7 +123,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "1314"
         },
         {
           "id": 33749,
@@ -384,7 +152,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1443"
         },
         {
           "id": 33751,
@@ -413,7 +181,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "7"
         },
         {
           "id": 33753,
@@ -487,7 +255,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33766,
@@ -516,7 +284,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33767,
@@ -687,7 +455,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         }
       ]
     },
@@ -696,35 +464,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 34003,
-          "name": "Houston Cougars at Florida State Seminoles",
-          "tag": "College Basketball",
-          "source_tag": "HD | ESPN2",
-          "poster": "https://static.ppvservices.st/assets/thumb/7ee2a88305fd4cbec1a7397c3bed7ffe-thumbnail.jpg",
-          "blurhash": "LHE^7~{fsAOqj[jtj[j[0eKOX8nP",
-          "colors": [
-            "#c8102e",
-            "#782f40"
-          ],
-          "uri_name": "cbb/2026-12-20/hou-fsu",
-          "starts_at": 1797789600,
-          "ends_at": 1797800400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034003,
-              "name": "Houston Cougars at Florida State Seminoles",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-20/hou-fsu_540p",
-              "source_tag": "SD | ESPN2",
-              "locale": "en"
-            }
-          ],
-          "viewers": "18"
-        },
         {
           "id": 33972,
           "name": "Washington Wizards vs. Brooklyn Nets",
@@ -768,7 +507,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "915"
         },
         {
           "id": 34004,
@@ -797,7 +536,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "44"
         },
         {
           "id": 33974,
@@ -842,7 +581,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "887"
         },
         {
           "id": 33976,
@@ -887,7 +626,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "193"
         },
         {
           "id": 34005,
@@ -916,7 +655,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "11"
         },
         {
           "id": 34006,
@@ -945,7 +684,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "5"
         },
         {
           "id": 33978,
@@ -990,7 +729,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 33980,
@@ -1035,7 +774,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33982,
@@ -1080,7 +819,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33984,
@@ -1125,7 +864,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "5"
         },
         {
           "id": 34007,
@@ -1154,7 +893,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 33986,
@@ -1199,7 +938,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 33988,
@@ -1244,7 +983,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 33990,
@@ -2097,7 +1836,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "26"
+          "viewers": "19"
         },
         {
           "id": 27496,
@@ -2126,7 +1865,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "33"
+          "viewers": "21"
         }
       ]
     },
@@ -2162,7 +1901,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "476"
+          "viewers": "1217"
         }
       ]
     },
@@ -2171,151 +1910,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 33810,
-          "name": "Genoa vs. Udinese",
-          "tag": "Serie A",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/9e94620a1fa2eec0577f7050aa5b059e-thumbnail.jpg",
-          "blurhash": "L58Nq~^64U9]xvxtaxM|00AC_M$j",
-          "colors": [
-            "#0033a0",
-            "#0033a0"
-          ],
-          "uri_name": "seriea/2026-12-20/gen-udi",
-          "starts_at": 1797786000,
-          "ends_at": 1797795000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033810,
-              "name": "Genoa vs. Udinese",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-12-20/gen-udi_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "17"
-        },
-        {
-          "id": 33779,
-          "name": "Alavés vs. Elche",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/003dd6164e2fe1bea7cc4071ee53ef76-thumbnail.jpg",
-          "blurhash": "LJF5pb0I,@nfofayfPj[00=oS#xu",
-          "colors": [
-            "#004fa3",
-            "#ffcc00"
-          ],
-          "uri_name": "laliga/2026-12-20/ala-elc",
-          "starts_at": 1797787800,
-          "ends_at": 1797796800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033779,
-              "name": "Alavés vs. Elche",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-12-20/ala-elc_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "125"
-        },
-        {
-          "id": 33780,
-          "name": "Getafe vs. Levante",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/7ed13c7aa566f116692a75a57f63c23b-thumbnail.jpg",
-          "blurhash": "LC6*kjxgM~RPfla#ayfi00ROxstP",
-          "colors": [
-            "#0000cc",
-            "#0033a0"
-          ],
-          "uri_name": "laliga/2026-12-20/get-lev",
-          "starts_at": 1797787800,
-          "ends_at": 1797796800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033780,
-              "name": "Getafe vs. Levante",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-12-20/get-lev_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "79"
-        },
-        {
-          "id": 33791,
-          "name": "Schalke 04 vs. Borussia Mönchengladbach",
-          "tag": "Bundesliga",
-          "source_tag": "HD | Fandango",
-          "poster": "https://static.ppvservices.st/assets/thumb/3b83912a295fd85f889517613a18ae33-thumbnail.jpg",
-          "blurhash": "LC4:WQRJE2t2j[fRfQfQ8^s~%MRk",
-          "colors": [
-            "#004d9d",
-            "#006633"
-          ],
-          "uri_name": "bundesliga/2026-12-20/s04-bmg",
-          "starts_at": 1797791400,
-          "ends_at": 1797800400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033791,
-              "name": "Schalke 04 vs. Borussia Mönchengladbach",
-              "tag": "Bundesliga",
-              "uri_name": "bundesliga/2026-12-20/s04-bmg_540p",
-              "source_tag": "SD | Fandango",
-              "locale": "en"
-            }
-          ],
-          "viewers": "983"
-        },
-        {
-          "id": 33840,
-          "name": "PSV Eindhoven vs. PEC Zwolle",
-          "tag": "Eredivisie",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/20b326320e779516af5902028fa2fae4-thumbnail.jpg",
-          "blurhash": "LZEdlI|;w1R-n%ayfQoK4.I[bubb",
-          "colors": [
-            "#ed1c24",
-            "#0033a0"
-          ],
-          "uri_name": "eredivisie/2026-12-20/psv-pec",
-          "starts_at": 1797793200,
-          "ends_at": 1797802200,
-          "always_live": 0,
-          "locale": "nl",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033840,
-              "name": "PSV Eindhoven vs. PEC Zwolle",
-              "tag": "Eredivisie",
-              "uri_name": "eredivisie/2026-12-20/psv-pec_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "nl"
-            }
-          ],
-          "viewers": "43"
-        },
         {
           "id": 33811,
           "name": "Atalanta vs. Napoli",
@@ -2343,7 +1937,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "33"
         },
         {
           "id": 33781,
@@ -2372,7 +1966,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "27"
+          "viewers": "903"
         },
         {
           "id": 33782,
@@ -2469,35 +2063,6 @@
           "viewers": "1"
         },
         {
-          "id": 34015,
-          "name": "Philadelphia Flyers vs. Boston Bruins",
-          "tag": "NHL",
-          "source_tag": "HD | NESN",
-          "poster": "https://static.ppvservices.st/assets/thumb/2f028211506561a0110de3805c435781-thumbnail.jpg",
-          "blurhash": "LRFWnJ{|wI%1j[fQfQjt0fXRX9Iq",
-          "colors": [
-            "#fe5823",
-            "#231f20"
-          ],
-          "uri_name": "nhl/2026-12-20/phi-bos",
-          "starts_at": 1797789600,
-          "ends_at": 1797800400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034015,
-              "name": "Philadelphia Flyers vs. Boston Bruins",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-20/phi-bos_540p",
-              "source_tag": "SD | NESN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "87"
-        },
-        {
           "id": 34016,
           "name": "Tampa Bay Lightning vs. Detroit Red Wings",
           "tag": "NHL",
@@ -2524,7 +2089,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "42"
         },
         {
           "id": 34017,
@@ -2553,7 +2118,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "52"
         },
         {
           "id": 34018,
@@ -2770,7 +2335,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -2806,7 +2371,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "0"
         }
       ]
     },
@@ -2871,7 +2436,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 8008,
@@ -2929,7 +2494,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 16623,
@@ -2958,7 +2523,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "5"
         },
         {
           "id": 17270,
@@ -3007,7 +2572,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "7"
         },
         {
           "id": 31730,
@@ -3036,14 +2601,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-20T19:00:11.093714+00:00",
+    "captured_utc": "2026-12-20T22:12:05.310916+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
