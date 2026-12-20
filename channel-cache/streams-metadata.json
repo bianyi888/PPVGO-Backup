@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797778650,
+  "timestamp": 1797793210,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.07260704040527344,
+  "performance": 0.03370404243469238,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "30"
+          "viewers": "49"
         },
         {
           "id": 33734,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1428"
         },
         {
           "id": 33735,
@@ -94,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "611"
         },
         {
           "id": 33737,
@@ -123,7 +123,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2428"
         },
         {
           "id": 33739,
@@ -152,7 +152,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1654"
         },
         {
           "id": 33740,
@@ -181,7 +181,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "524"
         },
         {
           "id": 33742,
@@ -210,7 +210,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "755"
         },
         {
           "id": 33744,
@@ -239,7 +239,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2005"
         },
         {
           "id": 33745,
@@ -268,7 +268,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "786"
         },
         {
           "id": 34053,
@@ -297,7 +297,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "4262"
         },
         {
           "id": 33746,
@@ -326,7 +326,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33747,
@@ -355,7 +355,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33749,
@@ -413,7 +413,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 33753,
@@ -442,7 +442,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33764,
@@ -487,7 +487,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33766,
@@ -687,7 +687,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -723,7 +723,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "18"
         },
         {
           "id": 33972,
@@ -768,7 +768,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34004,
@@ -842,7 +842,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33976,
@@ -990,7 +990,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33980,
@@ -1154,7 +1154,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 33986,
@@ -1199,7 +1199,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33988,
@@ -1244,7 +1244,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33990,
@@ -1640,7 +1640,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34028,
@@ -2097,7 +2097,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "55"
+          "viewers": "26"
         },
         {
           "id": 27496,
@@ -2150,7 +2150,7 @@
           "starts_at": 1796947200,
           "ends_at": 1799539200,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-gb",
           "category_name": "Darts",
           "substreams": [
             {
@@ -2159,10 +2159,10 @@
               "tag": "24/7 channel",
               "uri_name": "sky-sports-darts-33944_540p",
               "source_tag": "SD | Sky Sports Darts",
-              "locale": "en"
+              "locale": "en-gb"
             }
           ],
-          "viewers": "830"
+          "viewers": "476"
         }
       ]
     },
@@ -2171,383 +2171,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 33777,
-          "name": "Rayo Vallecano vs. Málaga",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/00efcdc9be425f04e1d1249d861a8c2b-thumbnail.jpg",
-          "blurhash": "LRC==D{bsDNGofazayj?0KJCbao}",
-          "colors": [
-            "#c8102e",
-            "#0088ce"
-          ],
-          "uri_name": "laliga/2026-12-20/ray-mcf",
-          "starts_at": 1797771600,
-          "ends_at": 1797780600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033777,
-              "name": "Rayo Vallecano vs. Málaga",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-12-20/ray-mcf_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "79"
-        },
-        {
-          "id": 33837,
-          "name": "Feyenoord Rotterdam vs. FC Twente",
-          "tag": "Eredivisie",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/bac44571ee9a31c0b0d15257e77b7ec4-thumbnail.jpg",
-          "blurhash": "L4I-pG3OUb_+xaWAf6of00@_p_Cj",
-          "colors": [
-            "#e30613",
-            "#e1001a"
-          ],
-          "uri_name": "eredivisie/2026-12-20/fey-twe",
-          "starts_at": 1797773400,
-          "ends_at": 1797782400,
-          "always_live": 0,
-          "locale": "nl",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033837,
-              "name": "Feyenoord Rotterdam vs. FC Twente",
-              "tag": "Eredivisie",
-              "uri_name": "eredivisie/2026-12-20/fey-twe_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "nl"
-            }
-          ],
-          "viewers": "285"
-        },
-        {
-          "id": 33838,
-          "name": "SC Cambuur vs. FC Groningen",
-          "tag": "Eredivisie",
-          "source_tag": "HD | ESPN3",
-          "poster": "https://static.ppvservices.st/assets/thumb/c2e6c880b34db0acaef9547b16f6fc11-thumbnail.jpg",
-          "blurhash": "LaFix0}Rwco#bHj[fQfP03OGW?Rj",
-          "colors": [
-            "#ffd100",
-            "#00a94f"
-          ],
-          "uri_name": "eredivisie/2026-12-20/cam-gro",
-          "starts_at": 1797773400,
-          "ends_at": 1797782400,
-          "always_live": 0,
-          "locale": "nl",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033838,
-              "name": "SC Cambuur vs. FC Groningen",
-              "tag": "Eredivisie",
-              "uri_name": "eredivisie/2026-12-20/cam-gro_540p",
-              "source_tag": "SD | ESPN3",
-              "locale": "nl"
-            }
-          ],
-          "viewers": "46"
-        },
-        {
-          "id": 33797,
-          "name": "Brighton & Hove Albion vs. Ipswich Town",
-          "tag": "Premier League",
-          "source_tag": "HD | Sky Sports Premier League",
-          "poster": "https://static.ppvservices.st/assets/thumb/06f9a83bc6c2f68752fb6a99e855590b-thumbnail.jpg",
-          "blurhash": "L88}ly%%M}Q-s:R+ays.00Mcxstl",
-          "colors": [
-            "#0057b7",
-            "#0e63ad"
-          ],
-          "uri_name": "pl/2026-12-20/bha-ips",
-          "starts_at": 1797775200,
-          "ends_at": 1797784200,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033797,
-              "name": "Brighton & Hove Albion vs. Ipswich Town",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-20/bha-ips_540p",
-              "source_tag": "SD | Sky Sports Premier League",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "1540"
-        },
-        {
-          "id": 33798,
-          "name": "Nottingham Forest vs. Everton",
-          "tag": "Premier League",
-          "source_tag": "HD | Sky Sports Main Event",
-          "poster": "https://static.ppvservices.st/assets/thumb/57cd6d215cb72c11d1d39a32d68c863e-thumbnail.jpg",
-          "blurhash": "LYDa7.|pwMR:jZjZfQfk9?JCX7k9",
-          "colors": [
-            "#e30613",
-            "#003399"
-          ],
-          "uri_name": "pl/2026-12-20/nfo-eve",
-          "starts_at": 1797775200,
-          "ends_at": 1797784200,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033798,
-              "name": "Nottingham Forest vs. Everton",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-20/nfo-eve_540p",
-              "source_tag": "SD | Sky Sports Main Event",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "1047"
-        },
-        {
-          "id": 33799,
-          "name": "Sunderland vs. Crystal Palace",
-          "tag": "Premier League",
-          "source_tag": "HD | Sky Sports+",
-          "poster": "https://static.ppvservices.st/assets/thumb/0c41eb5c6a81cbcd6bb0232a37079719-thumbnail.jpg",
-          "blurhash": "LWD%;3{wwKX9ayj@f6az9sK5X8WU",
-          "colors": [
-            "#eb172b",
-            "#1b458f"
-          ],
-          "uri_name": "pl/2026-12-20/sun-cry",
-          "starts_at": 1797775200,
-          "ends_at": 1797784200,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033799,
-              "name": "Sunderland vs. Crystal Palace",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-20/sun-cry_540p",
-              "source_tag": "SD | Sky Sports+",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "1374"
-        },
-        {
-          "id": 33808,
-          "name": "Torino vs. Cagliari",
-          "tag": "Serie A",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/885178fffdd8eb73a2f06de231fb891b-thumbnail.jpg",
-          "blurhash": "L6A9:2[A4Tt8%2ofaxWB00T0_4NG",
-          "colors": [
-            "#670e36",
-            "#002350"
-          ],
-          "uri_name": "seriea/2026-12-20/tor-cag",
-          "starts_at": 1797775200,
-          "ends_at": 1797784200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033808,
-              "name": "Torino vs. Cagliari",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-12-20/tor-cag_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "32"
-        },
-        {
-          "id": 33809,
-          "name": "Venezia vs. Monza",
-          "tag": "Serie A",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/f92d86afee69a85285c8ff572cd544d0-thumbnail.jpg",
-          "blurhash": "LBEAD}1szV,]s:ayjZj[0J|ypdS0",
-          "colors": [
-            "#000000",
-            "#e4002b"
-          ],
-          "uri_name": "seriea/2026-12-20/ven-mon",
-          "starts_at": 1797775200,
-          "ends_at": 1797784200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033809,
-              "name": "Venezia vs. Monza",
-              "tag": "Serie A",
-              "uri_name": "seriea/2026-12-20/ven-mon_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "22"
-        },
-        {
-          "id": 33789,
-          "name": "SC Freiburg vs. VfB Stuttgart",
-          "tag": "Bundesliga",
-          "source_tag": "HD | Fandango",
-          "poster": "https://static.ppvservices.st/assets/thumb/02d65844f85adfd104d47e7d21cd95e0-thumbnail.jpg",
-          "blurhash": "L5Jz.G:mqa}@%3V@f6og00%KUG57",
-          "colors": [
-            "#fd1220",
-            "#e30613"
-          ],
-          "uri_name": "bundesliga/2026-12-20/scf-vfb",
-          "starts_at": 1797777000,
-          "ends_at": 1797786000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033789,
-              "name": "SC Freiburg vs. VfB Stuttgart",
-              "tag": "Bundesliga",
-              "uri_name": "bundesliga/2026-12-20/scf-vfb_540p",
-              "source_tag": "SD | Fandango",
-              "locale": "en"
-            }
-          ],
-          "viewers": "808"
-        },
-        {
-          "id": 33778,
-          "name": "Celta Vigo vs. Atlético Madrid",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/87db86c75709ddbc29c1a2b4c898a34f-thumbnail.jpg",
-          "blurhash": "LVCY|L80sXslj[jtf7a}9E#QbYjF",
-          "colors": [
-            "#00a1e6",
-            "#ce3524"
-          ],
-          "uri_name": "laliga/2026-12-20/cel-atm",
-          "starts_at": 1797779700,
-          "ends_at": 1797788700,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033778,
-              "name": "Celta Vigo vs. Atlético Madrid",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-12-20/cel-atm_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "4"
-        },
-        {
-          "id": 33839,
-          "name": "Go Ahead Eagles vs. Ajax Amsterdam",
-          "tag": "Eredivisie",
-          "source_tag": "HD | ESPN2",
-          "poster": "https://static.ppvservices.st/assets/thumb/5915d390a0ed9c74dc3fbc0ce4b55af2-thumbnail.jpg",
-          "blurhash": "L6H+wrqsQm*0xZaxf6oM00pxpcMI",
-          "colors": [
-            "#d81e05",
-            "#d2122e"
-          ],
-          "uri_name": "eredivisie/2026-12-20/gae-aja",
-          "starts_at": 1797781500,
-          "ends_at": 1797790500,
-          "always_live": 0,
-          "locale": "nl",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033839,
-              "name": "Go Ahead Eagles vs. Ajax Amsterdam",
-              "tag": "Eredivisie",
-              "uri_name": "eredivisie/2026-12-20/gae-aja_540p",
-              "source_tag": "SD | ESPN2",
-              "locale": "nl"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
-          "id": 33790,
-          "name": "1. FC Union Berlin vs. TSG Hoffenheim",
-          "tag": "Bundesliga",
-          "source_tag": "HD | Fandango",
-          "poster": "https://static.ppvservices.st/assets/thumb/4f8533389cb5e878aec2cd3ee25feabb-thumbnail.jpg",
-          "blurhash": "LYEwnY{crtS%ayj[fQay55KQg2ae",
-          "colors": [
-            "#eb1923",
-            "#1961b5"
-          ],
-          "uri_name": "bundesliga/2026-12-20/fcu-tsg",
-          "starts_at": 1797784200,
-          "ends_at": 1797793200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033790,
-              "name": "1. FC Union Berlin vs. TSG Hoffenheim",
-              "tag": "Bundesliga",
-              "uri_name": "bundesliga/2026-12-20/fcu-tsg_540p",
-              "source_tag": "SD | Fandango",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 33800,
-          "name": "Arsenal vs. Manchester United",
-          "tag": "Premier League",
-          "source_tag": "HD | Sky Sports Premier League",
-          "poster": "https://static.ppvservices.st/assets/thumb/0624187795595a2b8703131c9ac38f48-thumbnail.jpg",
-          "blurhash": "L3J4JB|7zp]x%1ozjZWB00szPUAL",
-          "colors": [
-            "#ef0107",
-            "#da020e"
-          ],
-          "uri_name": "pl/2026-12-20/ars-mun",
-          "starts_at": 1797784200,
-          "ends_at": 1797793200,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033800,
-              "name": "Arsenal vs. Manchester United",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-20/ars-mun_540p",
-              "source_tag": "SD | Sky Sports Premier League",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "44"
-        },
         {
           "id": 33810,
           "name": "Genoa vs. Udinese",
@@ -2575,7 +2198,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "17"
         },
         {
           "id": 33779,
@@ -2604,7 +2227,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "125"
         },
         {
           "id": 33780,
@@ -2633,7 +2256,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "79"
         },
         {
           "id": 33791,
@@ -2662,7 +2285,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "983"
         },
         {
           "id": 33840,
@@ -2691,7 +2314,7 @@
               "locale": "nl"
             }
           ],
-          "viewers": "0"
+          "viewers": "43"
         },
         {
           "id": 33811,
@@ -2720,7 +2343,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 33781,
@@ -2749,7 +2372,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "27"
         },
         {
           "id": 33782,
@@ -2778,7 +2401,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33801,
@@ -2846,35 +2469,6 @@
           "viewers": "1"
         },
         {
-          "id": 34014,
-          "name": "Chicago Blackhawks vs. Ottawa Senators",
-          "tag": "NHL",
-          "source_tag": "HD | CHSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/456ac12af6fc8f3e6cb2b5f64926f6aa-thumbnail.jpg",
-          "blurhash": "L1I1K4]}y@:a#qNwe.sn00N5P;Gj",
-          "colors": [
-            "#e31937",
-            "#dd1a32"
-          ],
-          "uri_name": "nhl/2026-12-20/chi-ott",
-          "starts_at": 1797771600,
-          "ends_at": 1797782400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034014,
-              "name": "Chicago Blackhawks vs. Ottawa Senators",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-20/chi-ott_540p",
-              "source_tag": "SD | CHSN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "226"
-        },
-        {
           "id": 34015,
           "name": "Philadelphia Flyers vs. Boston Bruins",
           "tag": "NHL",
@@ -2901,7 +2495,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "87"
         },
         {
           "id": 34016,
@@ -3212,7 +2806,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "3"
         }
       ]
     },
@@ -3248,7 +2842,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "12"
+          "viewers": "9"
         },
         {
           "id": 3663,
@@ -3277,7 +2871,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "2"
         },
         {
           "id": 8008,
@@ -3306,7 +2900,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "17"
+          "viewers": "14"
         },
         {
           "id": 5191,
@@ -3335,7 +2929,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 16623,
@@ -3364,7 +2958,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "7"
         },
         {
           "id": 17270,
@@ -3413,7 +3007,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "6"
         },
         {
           "id": 31730,
@@ -3449,7 +3043,7 @@
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-20T14:57:28.664556+00:00",
+    "captured_utc": "2026-12-20T19:00:11.093714+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
