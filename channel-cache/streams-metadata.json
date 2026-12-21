@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797872690,
+  "timestamp": 1797896610,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.053639888763427734,
+  "performance": 0.054991960525512695,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "15"
+          "viewers": "45"
         },
         {
           "id": 33753,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "46"
         },
         {
           "id": 33764,
@@ -110,7 +110,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34059,
@@ -139,7 +139,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34062,
@@ -313,7 +313,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34072,
@@ -648,7 +648,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33769,
@@ -784,64 +784,6 @@
       "always_live": false,
       "streams": [
         {
-          "id": 34044,
-          "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-          "tag": "College Basketball",
-          "source_tag": "HD | ACCNX",
-          "poster": "https://static.ppvservices.st/assets/thumb/d46123739e927f01c9c12ee7742bc11b-thumbnail.jpg",
-          "blurhash": "L9E2E,3V+^[poJW;fQjZ01{fbbOY",
-          "colors": [
-            "#008545",
-            "#f47423"
-          ],
-          "uri_name": "cbb/2026-12-21/upst-mia",
-          "starts_at": 1797876000,
-          "ends_at": 1797886800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034044,
-              "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-21/upst-mia_540p",
-              "source_tag": "SD | ACCNX",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 34045,
-          "name": "North Florida Ospreys at Texas A&M Aggies",
-          "tag": "College Basketball",
-          "source_tag": "HD | SECN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/b2522619bdc1ebb092d76db6aaf343c7-thumbnail.jpg",
-          "blurhash": "L697bT1UWH?Ht7WBj[kC00=^t3IT",
-          "colors": [
-            "#004b8d",
-            "#500000"
-          ],
-          "uri_name": "cbb/2026-12-21/unf-tam",
-          "starts_at": 1797879600,
-          "ends_at": 1797890400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034045,
-              "name": "North Florida Ospreys at Texas A&M Aggies",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-21/unf-tam_540p",
-              "source_tag": "SD | SECN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
           "id": 34046,
           "name": "Milwaukee Panthers at Vanderbilt Commodores",
           "tag": "College Basketball",
@@ -868,7 +810,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "12"
         },
         {
           "id": 34047,
@@ -897,7 +839,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "26"
         },
         {
           "id": 34023,
@@ -942,7 +884,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "46"
         },
         {
           "id": 34025,
@@ -971,7 +913,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "23"
         },
         {
           "id": 34026,
@@ -1016,7 +958,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "7"
         },
         {
           "id": 34048,
@@ -1103,7 +1045,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34028,
@@ -1148,7 +1090,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34030,
@@ -1193,7 +1135,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "7"
         },
         {
           "id": 34032,
@@ -1328,7 +1270,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 34051,
@@ -1447,7 +1389,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 34041,
@@ -1843,7 +1785,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34078,
@@ -1956,7 +1898,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "19"
+          "viewers": "20"
         },
         {
           "id": 27496,
@@ -1985,7 +1927,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "23"
+          "viewers": "21"
         }
       ]
     },
@@ -2021,7 +1963,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "380"
+          "viewers": "230"
         }
       ]
     },
@@ -2030,72 +1972,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 33782,
-          "name": "Athletic Club vs. Real Betis",
-          "tag": "LaLiga",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/3348370a5344fbb31426efac17ef3359-thumbnail.jpg",
-          "blurhash": "LYDl1U{Sw]R%kCkCfQay4:J$X8kW",
-          "colors": [
-            "#e30613",
-            "#00954c"
-          ],
-          "uri_name": "laliga/2026-12-21/ath-bet",
-          "starts_at": 1797883200,
-          "ends_at": 1797892200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033782,
-              "name": "Athletic Club vs. Real Betis",
-              "tag": "LaLiga",
-              "uri_name": "laliga/2026-12-21/ath-bet_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2"
-        },
-        {
-          "id": 33801,
-          "name": "Chelsea vs. Aston Villa",
-          "tag": "Premier League",
-          "source_tag": "HD | Sky Sports Premier League",
-          "poster": "https://static.ppvservices.st/assets/thumb/3457318fba83e4777ca7d507c3a63c49-thumbnail.jpg",
-          "blurhash": "LAAJ+=K-V]Sct6WDayoe00V=t7r]",
-          "colors": [
-            "#034694",
-            "#670e36"
-          ],
-          "uri_name": "pl/2026-12-21/che-avl",
-          "starts_at": 1797883200,
-          "ends_at": 1797892200,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1033801,
-              "name": "Chelsea vs. Aston Villa",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-21/che-avl_540p",
-              "source_tag": "SD | Sky Sports Premier League",
-              "locale": "en-gb"
-            },
-            {
-              "id": 34109,
-              "name": "Chelsea vs. Aston Villa",
-              "tag": "Premier League",
-              "uri_name": "chelsea-vs-aston-villa-34109",
-              "source_tag": "4K | Sky Sports Premier League UHD",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "7"
-        },
         {
           "id": 34094,
           "name": "Aston Villa vs. Leeds United",
@@ -2297,7 +2173,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34101,
@@ -2420,36 +2296,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
-        },
-        {
-          "id": 34058,
-          "name": "Washington Capitals vs. Toronto Maple Leafs",
-          "tag": "NHL",
-          "source_tag": "HD | MNMT",
-          "poster": "https://static.ppvservices.st/assets/thumb/534974cd4ea8d568581bc61a5390e7a6-thumbnail.jpg",
-          "blurhash": "LPDal;{Kw0o}jZj[fQay0eO@XRM{",
-          "colors": [
-            "#d71830",
-            "#003e7e"
-          ],
-          "uri_name": "nhl/2026-12-21/wsh-tor",
-          "starts_at": 1797879600,
-          "ends_at": 1797890400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034058,
-              "name": "Washington Capitals vs. Toronto Maple Leafs",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-21/wsh-tor_540p",
-              "source_tag": "SD | MNMT",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
+          "viewers": "8"
         },
         {
           "id": 34060,
@@ -2478,7 +2325,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "6"
         },
         {
           "id": 34061,
@@ -2507,7 +2354,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "4"
         },
         {
           "id": 34063,
@@ -2673,7 +2520,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "1"
         }
       ]
     },
@@ -2861,7 +2708,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "14"
+          "viewers": "11"
         },
         {
           "id": 3663,
@@ -2919,7 +2766,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "10"
+          "viewers": "24"
         },
         {
           "id": 5191,
@@ -2948,7 +2795,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 16623,
@@ -2997,7 +2844,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "1"
+          "viewers": "3"
         },
         {
           "id": 31729,
@@ -3026,7 +2873,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "9"
         },
         {
           "id": 31730,
@@ -3055,14 +2902,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-21T17:04:46.427849+00:00",
+    "captured_utc": "2026-12-21T23:43:30.174129+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
