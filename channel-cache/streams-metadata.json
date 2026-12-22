@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797941940,
+  "timestamp": 1797967890,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.05684494972229004,
+  "performance": 0.05985593795776367,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "6"
         },
         {
           "id": 33764,
@@ -284,7 +284,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34072,
@@ -745,7 +745,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -781,36 +781,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
-        },
-        {
-          "id": 34086,
-          "name": "UC Riverside Highlanders at UCLA Bruins",
-          "tag": "College Basketball",
-          "source_tag": "HD | B1G+",
-          "poster": "https://static.ppvservices.st/assets/thumb/0fbf178796bf0aa05c15fb5352f701bc-thumbnail.jpg",
-          "blurhash": "LD9j.l}4f+5AxZs.fkR+005Yj@=_",
-          "colors": [
-            "#14234f",
-            "#2774ae"
-          ],
-          "uri_name": "cbb/2026-12-22/ucr-ucla",
-          "starts_at": 1797973200,
-          "ends_at": 1797984000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034086,
-              "name": "UC Riverside Highlanders at UCLA Bruins",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-22/ucr-ucla_540p",
-              "source_tag": "SD | B1G+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
+          "viewers": "89"
         },
         {
           "id": 34087,
@@ -971,36 +942,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
-        },
-        {
-          "id": 34091,
-          "name": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-          "tag": "College Basketball",
-          "source_tag": "HD | B1G+",
-          "poster": "https://static.ppvservices.st/assets/thumb/d96d983f008db09b70f85d05e62bd687-thumbnail.jpg",
-          "blurhash": "L6C#up01Rj~qsoWBj[kC00~Wt74n",
-          "colors": [
-            "#72293c",
-            "#970310"
-          ],
-          "uri_name": "cbb/2026-12-22/fdu-iu",
-          "starts_at": 1797984000,
-          "ends_at": 1797994800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034091,
-              "name": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-22/fdu-iu_540p",
-              "source_tag": "SD | B1G+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34074,
@@ -1103,7 +1045,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34078,
@@ -1962,7 +1904,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "25"
+          "viewers": "42"
         },
         {
           "id": 27496,
@@ -2027,7 +1969,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "97"
+          "viewers": "1502"
         }
       ]
     },
@@ -2036,6 +1978,93 @@
       "id": 34,
       "always_live": false,
       "streams": [
+        {
+          "id": 34160,
+          "name": "Barnet vs. Leicester City",
+          "tag": "EFL Trophy",
+          "source_tag": "HD | Sky Sports+",
+          "poster": "https://static.ppvservices.st/assets/thumb/afd0eaf8cf254369b13f586b7f2b6ed8-thumbnail.jpg",
+          "blurhash": "LXFNrz}3w5t6ofoLfQay0dOakUNL",
+          "colors": [
+            "#fd7b01",
+            "#0202f8"
+          ],
+          "uri_name": "efl-trophy/2026-12-22/bar-lei",
+          "starts_at": 1797966000,
+          "ends_at": 1797975000,
+          "always_live": 0,
+          "locale": "en-gb",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1034160,
+              "name": "Barnet vs. Leicester City",
+              "tag": "EFL Trophy",
+              "uri_name": "efl-trophy/2026-12-22/bar-lei_540p",
+              "source_tag": "SD | Sky Sports+",
+              "locale": "en-gb"
+            }
+          ],
+          "viewers": "120"
+        },
+        {
+          "id": 34159,
+          "name": "Mansfield Town vs. Leyton Orient",
+          "tag": "EFL League One",
+          "source_tag": "HD | Sky Sports",
+          "poster": "https://static.ppvservices.st/assets/thumb/67c621ad2cc73e27acd315ac15342c25-thumbnail.jpg",
+          "blurhash": "LPIywO?;t0r=oLj[j?jZ0LMzSjR:",
+          "colors": [
+            "#fecd33",
+            "#c8142f"
+          ],
+          "uri_name": "efl-league-one/2026-12-22/mnf-ley",
+          "starts_at": 1797968700,
+          "ends_at": 1797977700,
+          "always_live": 0,
+          "locale": "en-gb",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1034159,
+              "name": "Mansfield Town vs. Leyton Orient",
+              "tag": "EFL League One",
+              "uri_name": "efl-league-one/2026-12-22/mnf-ley_540p",
+              "source_tag": "SD | Sky Sports",
+              "locale": "en-gb"
+            }
+          ],
+          "viewers": "2"
+        },
+        {
+          "id": 34158,
+          "name": "Inter Milan vs. Lazio",
+          "tag": "Italian Supercoppa",
+          "source_tag": "HD | Paramount+",
+          "poster": "https://static.ppvservices.st/assets/thumb/0b090d9553b249f57018635922402f5e-thumbnail.jpg",
+          "blurhash": "L4A-xL00B:9rtQWYaKjY00UH^P?d",
+          "colors": [
+            "#0a2540",
+            "#86cde9"
+          ],
+          "uri_name": "italian-supercoppa/2026-12-22/int-laz",
+          "starts_at": 1797969600,
+          "ends_at": 1797978600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1034158,
+              "name": "Inter Milan vs. Lazio",
+              "tag": "Italian Supercoppa",
+              "uri_name": "italian-supercoppa/2026-12-22/int-laz_540p",
+              "source_tag": "SD | Paramount+",
+              "locale": "en"
+            }
+          ],
+          "viewers": "23"
+        },
         {
           "id": 34094,
           "name": "Aston Villa vs. Leeds United",
@@ -2324,7 +2353,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -2360,7 +2389,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 34114,
@@ -2418,7 +2447,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34116,
@@ -2476,7 +2505,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34118,
@@ -2787,7 +2816,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "8"
         }
       ]
     },
@@ -2975,7 +3004,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "12"
+          "viewers": "11"
         },
         {
           "id": 3663,
@@ -3033,7 +3062,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "22"
+          "viewers": "15"
         },
         {
           "id": 5191,
@@ -3062,7 +3091,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 16623,
@@ -3091,7 +3120,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "3"
         },
         {
           "id": 17270,
@@ -3140,7 +3169,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "5"
         },
         {
           "id": 31730,
@@ -3169,14 +3198,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-22T12:18:58.148254+00:00",
+    "captured_utc": "2026-12-22T19:31:22.363732+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
