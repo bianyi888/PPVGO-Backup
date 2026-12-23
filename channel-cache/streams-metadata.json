@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1797967890,
+  "timestamp": 1797984240,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.05985593795776367,
+  "performance": 0.05968499183654785,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "8"
         },
         {
           "id": 33764,
@@ -81,7 +81,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "15"
         },
         {
           "id": 34059,
@@ -197,7 +197,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34067,
@@ -255,7 +255,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 34070,
@@ -755,64 +755,6 @@
       "always_live": false,
       "streams": [
         {
-          "id": 34155,
-          "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-          "tag": "College Basketball",
-          "source_tag": "HD | SEC Network",
-          "poster": "https://static.ppvservices.st/assets/thumb/2fb9ac769e3085f5448e6e91b9753710-thumbnail.jpg",
-          "blurhash": "LAB{4u_h#s%$j]oKWBof00YQX5H@",
-          "colors": [
-            "#a40012",
-            "#0033a0"
-          ],
-          "uri_name": "cbb/2026-12-22/shu-uk",
-          "starts_at": 1797962400,
-          "ends_at": 1797973200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034155,
-              "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-22/shu-uk_540p",
-              "source_tag": "SD | SEC Network",
-              "locale": "en"
-            }
-          ],
-          "viewers": "89"
-        },
-        {
-          "id": 34087,
-          "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-          "tag": "College Basketball",
-          "source_tag": "HD | SECN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/f1bfc37698759444b35bec7429fd9d89-thumbnail.jpg",
-          "blurhash": "LZE_c[~3xWr^a|oLa|fQ5SN2WXNb",
-          "colors": [
-            "#ffc72c",
-            "#13294b"
-          ],
-          "uri_name": "cbb/2026-12-22/usm-miss",
-          "starts_at": 1797973200,
-          "ends_at": 1797984000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034087,
-              "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-22/usm-miss_540p",
-              "source_tag": "SD | SECN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
           "id": 34088,
           "name": "Oakland Golden Grizzlies at Michigan State Spartans",
           "tag": "College Basketball",
@@ -839,7 +781,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "44"
         },
         {
           "id": 34089,
@@ -868,7 +810,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "33"
         },
         {
           "id": 34090,
@@ -897,7 +839,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "26"
         },
         {
           "id": 34069,
@@ -942,7 +884,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "462"
         },
         {
           "id": 34074,
@@ -987,7 +929,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "8"
         },
         {
           "id": 34092,
@@ -1904,7 +1846,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "42"
+          "viewers": "21"
         },
         {
           "id": 27496,
@@ -1933,7 +1875,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "5"
         }
       ]
     },
@@ -1969,7 +1911,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "1502"
+          "viewers": "233"
         }
       ]
     },
@@ -1978,93 +1920,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 34160,
-          "name": "Barnet vs. Leicester City",
-          "tag": "EFL Trophy",
-          "source_tag": "HD | Sky Sports+",
-          "poster": "https://static.ppvservices.st/assets/thumb/afd0eaf8cf254369b13f586b7f2b6ed8-thumbnail.jpg",
-          "blurhash": "LXFNrz}3w5t6ofoLfQay0dOakUNL",
-          "colors": [
-            "#fd7b01",
-            "#0202f8"
-          ],
-          "uri_name": "efl-trophy/2026-12-22/bar-lei",
-          "starts_at": 1797966000,
-          "ends_at": 1797975000,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034160,
-              "name": "Barnet vs. Leicester City",
-              "tag": "EFL Trophy",
-              "uri_name": "efl-trophy/2026-12-22/bar-lei_540p",
-              "source_tag": "SD | Sky Sports+",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "120"
-        },
-        {
-          "id": 34159,
-          "name": "Mansfield Town vs. Leyton Orient",
-          "tag": "EFL League One",
-          "source_tag": "HD | Sky Sports",
-          "poster": "https://static.ppvservices.st/assets/thumb/67c621ad2cc73e27acd315ac15342c25-thumbnail.jpg",
-          "blurhash": "LPIywO?;t0r=oLj[j?jZ0LMzSjR:",
-          "colors": [
-            "#fecd33",
-            "#c8142f"
-          ],
-          "uri_name": "efl-league-one/2026-12-22/mnf-ley",
-          "starts_at": 1797968700,
-          "ends_at": 1797977700,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034159,
-              "name": "Mansfield Town vs. Leyton Orient",
-              "tag": "EFL League One",
-              "uri_name": "efl-league-one/2026-12-22/mnf-ley_540p",
-              "source_tag": "SD | Sky Sports",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "2"
-        },
-        {
-          "id": 34158,
-          "name": "Inter Milan vs. Lazio",
-          "tag": "Italian Supercoppa",
-          "source_tag": "HD | Paramount+",
-          "poster": "https://static.ppvservices.st/assets/thumb/0b090d9553b249f57018635922402f5e-thumbnail.jpg",
-          "blurhash": "L4A-xL00B:9rtQWYaKjY00UH^P?d",
-          "colors": [
-            "#0a2540",
-            "#86cde9"
-          ],
-          "uri_name": "italian-supercoppa/2026-12-22/int-laz",
-          "starts_at": 1797969600,
-          "ends_at": 1797978600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034158,
-              "name": "Inter Milan vs. Lazio",
-              "tag": "Italian Supercoppa",
-              "uri_name": "italian-supercoppa/2026-12-22/int-laz_540p",
-              "source_tag": "SD | Paramount+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "23"
-        },
         {
           "id": 34094,
           "name": "Aston Villa vs. Leeds United",
@@ -2389,7 +2244,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "8"
         },
         {
           "id": 34114,
@@ -2418,7 +2273,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "20"
         },
         {
           "id": 34115,
@@ -2447,7 +2302,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "31"
         },
         {
           "id": 34116,
@@ -2476,7 +2331,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "41"
         },
         {
           "id": 34117,
@@ -2505,7 +2360,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "41"
         },
         {
           "id": 34118,
@@ -2534,7 +2389,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "218"
         },
         {
           "id": 34119,
@@ -2563,7 +2418,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "114"
         },
         {
           "id": 34120,
@@ -2592,7 +2447,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 34121,
@@ -2816,7 +2671,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "8"
+          "viewers": "6"
         }
       ]
     },
@@ -3004,7 +2859,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "11"
+          "viewers": "14"
         },
         {
           "id": 3663,
@@ -3033,7 +2888,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 8008,
@@ -3062,7 +2917,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "15"
+          "viewers": "19"
         },
         {
           "id": 5191,
@@ -3091,7 +2946,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 16623,
@@ -3120,7 +2975,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "4"
         },
         {
           "id": 17270,
@@ -3169,7 +3024,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "4"
         },
         {
           "id": 31730,
@@ -3198,14 +3053,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "0"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-22T19:31:22.363732+00:00",
+    "captured_utc": "2026-12-23T00:03:55.865584+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
