@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798006860,
+  "timestamp": 1798034940,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.051625967025756836,
+  "performance": 0.08727788925170898,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "4"
         },
         {
           "id": 34059,
@@ -700,7 +700,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -709,80 +709,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 34078,
-          "name": "Dallas Mavericks vs. Golden State Warriors",
-          "tag": "NBA",
-          "source_tag": "HD | NBC",
-          "poster": "https://static.ppvservices.st/assets/thumb/b00692e1a16e52eaf2f5b9678c041d01-thumbnail.jpg",
-          "blurhash": "LGDb~G0u=LR-WYj?jta#00waNu$x",
-          "colors": [
-            "#0064b1",
-            "#fdb927"
-          ],
-          "uri_name": "nba/2026-12-22/dal-gs",
-          "starts_at": 1797996600,
-          "ends_at": 1798007400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034078,
-              "name": "Dallas Mavericks vs. Golden State Warriors",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-22/dal-gs_540p",
-              "source_tag": "SD | NBC",
-              "locale": "en"
-            },
-            {
-              "id": 34080,
-              "name": "Dallas Mavericks vs. Golden State Warriors",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-22/dal-gs/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034080,
-              "name": "Dallas Mavericks vs. Golden State Warriors",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-22/dal-gs/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "797"
-        },
-        {
-          "id": 34154,
-          "name": "Melbourne United vs. Cairns Taipans",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/25249cd45d5f182634a5d7cc4829c6c2-thumbnail.jpg",
-          "blurhash": "LHExbV1BwOoaoMWXjtj?00-3X4s9",
-          "colors": [
-            "#4370b7",
-            "#f69138"
-          ],
-          "uri_name": "nbl/2026-12-23/mel-cns",
-          "starts_at": 1798016400,
-          "ends_at": 1798027200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034154,
-              "name": "Melbourne United vs. Cairns Taipans",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-23/mel-cns_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
         {
           "id": 34156,
           "name": "Georgetown Hoyas at UConn Huskies",
@@ -990,7 +916,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34133,
@@ -1408,7 +1334,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34150,
@@ -1498,7 +1424,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34161,
@@ -1624,7 +1550,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         }
       ]
     },
@@ -1660,7 +1586,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "69"
+          "viewers": "765"
         }
       ]
     },
@@ -1669,6 +1595,35 @@
       "id": 34,
       "always_live": false,
       "streams": [
+        {
+          "id": 34162,
+          "name": "Al Ahli vs. Al Nassr",
+          "tag": "Saudi Super Cup",
+          "source_tag": "HD | FS2",
+          "poster": "https://static.ppvservices.st/assets/thumb/5b2845d590d67257cf9f8f23cb94566a-thumbnail.jpg",
+          "blurhash": "LADwGg0E^0$xovWEjtj?02~2NetP",
+          "colors": [
+            "#078543",
+            "#f7f316"
+          ],
+          "uri_name": "al-ahli-vs-al-nassr-34162",
+          "starts_at": 1798041600,
+          "ends_at": 1798048800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1034162,
+              "name": "Al Ahli vs. Al Nassr",
+              "tag": "Saudi Super Cup",
+              "uri_name": "al-ahli-vs-al-nassr-34162_540p",
+              "source_tag": "SD | FS2",
+              "locale": "en"
+            }
+          ],
+          "viewers": "3"
+        },
         {
           "id": 34094,
           "name": "Aston Villa vs. Leeds United",
@@ -1810,6 +1765,64 @@
               "uri_name": "pl/2026-12-26/tot-bou_540p",
               "source_tag": "SD | Premier League",
               "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34163,
+          "name": "Wolverhampton Wanderers vs. Swansea City",
+          "tag": "EFL Championship",
+          "source_tag": "HD | Sky Sports",
+          "poster": "https://static.ppvservices.st/assets/thumb/4abe12af87aa5f4b2985a6d6194888ac-thumbnail.jpg",
+          "blurhash": "LEKm%tHXs@%Nofaxj[j[00%%S1M|",
+          "colors": [
+            "#fcb913",
+            "#ffffff"
+          ],
+          "uri_name": "efl-championship/2026-12-26/wol-swa",
+          "starts_at": 1798297200,
+          "ends_at": 1798306200,
+          "always_live": 0,
+          "locale": "en-gb",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1034163,
+              "name": "Wolverhampton Wanderers vs. Swansea City",
+              "tag": "EFL Championship",
+              "uri_name": "efl-championship/2026-12-26/wol-swa_540p",
+              "source_tag": "SD | Sky Sports",
+              "locale": "en-gb"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34164,
+          "name": "Lincoln City vs. West Bromwich Albion",
+          "tag": "EFL Championship",
+          "source_tag": "HD | Sky Sports",
+          "poster": "https://static.ppvservices.st/assets/thumb/9e4e633734623117495f15bdc733b330-thumbnail.jpg",
+          "blurhash": "LNDao;{en4Xms:aya|j[0eKPtRV@",
+          "colors": [
+            "#c8142f",
+            "#091452"
+          ],
+          "uri_name": "efl-championship/2026-12-26/lcn-wba",
+          "starts_at": 1798297200,
+          "ends_at": 1798306200,
+          "always_live": 0,
+          "locale": "en-gb",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1034164,
+              "name": "Lincoln City vs. West Bromwich Albion",
+              "tag": "EFL Championship",
+              "uri_name": "efl-championship/2026-12-26/lcn-wba_540p",
+              "source_tag": "SD | Sky Sports",
+              "locale": "en-gb"
             }
           ],
           "viewers": "0"
@@ -1993,7 +2006,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         }
       ]
     },
@@ -2260,7 +2273,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "13"
+          "viewers": "12"
         },
         {
           "id": 3663,
@@ -2318,7 +2331,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "33"
+          "viewers": "18"
         },
         {
           "id": 5191,
@@ -2347,7 +2360,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "5"
         },
         {
           "id": 16623,
@@ -2425,7 +2438,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "4"
         },
         {
           "id": 31730,
@@ -2461,7 +2474,7 @@
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-23T06:20:52.876325+00:00",
+    "captured_utc": "2026-12-23T14:08:53.436507+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
