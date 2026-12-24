@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798095250,
+  "timestamp": 1798122680,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.09348106384277344,
+  "performance": 0.060838937759399414,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "8"
         },
         {
           "id": 34059,
@@ -710,35 +710,6 @@
       "always_live": false,
       "streams": [
         {
-          "id": 34161,
-          "name": "Adelaide 36ers vs. Perth Wildcats",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/3acd432d7a6819c5ce4ea3af02c557d8-thumbnail.jpg",
-          "blurhash": "L3IdRe7|:Q{fOrKOf6wJ00:+CQB.",
-          "colors": [
-            "#ed302e",
-            "#ec1c23"
-          ],
-          "uri_name": "nbl/2026-12-24/adl-per",
-          "starts_at": 1798099200,
-          "ends_at": 1798110000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034161,
-              "name": "Adelaide 36ers vs. Perth Wildcats",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-24/adl-per_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
           "id": 34179,
           "name": "Sydney Kings vs. Illawarra Hawks",
           "tag": "NBL",
@@ -946,7 +917,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "36"
         }
       ]
     },
@@ -1014,7 +985,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "8"
+          "viewers": "430"
         },
         {
           "id": 27496,
@@ -1043,7 +1014,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "8"
         }
       ]
     },
@@ -1723,7 +1694,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "2"
         }
       ]
     },
@@ -1853,7 +1824,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "15"
+          "viewers": "12"
         },
         {
           "id": 3663,
@@ -1911,7 +1882,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "23"
+          "viewers": "17"
         },
         {
           "id": 5191,
@@ -1940,7 +1911,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 16623,
@@ -2018,7 +1989,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "2"
         },
         {
           "id": 31730,
@@ -2047,14 +2018,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-24T06:54:10.342199+00:00",
+    "captured_utc": "2026-12-24T14:31:15.394325+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
