@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798180970,
+  "timestamp": 1798208690,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.07708907127380371,
+  "performance": 0.05220603942871094,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "24"
+          "viewers": "21"
         },
         {
           "id": 34062,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "4"
         },
         {
           "id": 34064,
@@ -94,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 34066,
@@ -413,7 +413,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34083,
@@ -671,7 +671,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -680,35 +680,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 34179,
-          "name": "Sydney Kings vs. Illawarra Hawks",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/cb19316fbaa3626b5e3b5aec76eb0fb6-thumbnail.jpg",
-          "blurhash": "L5Dje_1-rHoha$WXazoJ00]*tj+?",
-          "colors": [
-            "#552583",
-            "#ce202f"
-          ],
-          "uri_name": "nbl/2026-12-25/syd-hwk",
-          "starts_at": 1798187400,
-          "ends_at": 1798198200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034179,
-              "name": "Sydney Kings vs. Illawarra Hawks",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-25/syd-hwk_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
         {
           "id": 34174,
           "name": "San Antonio Spurs vs. New York Knicks",
@@ -736,7 +707,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 34175,
@@ -794,7 +765,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 34177,
@@ -1354,7 +1325,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "16"
+          "viewers": "19"
         },
         {
           "id": 27496,
@@ -1383,7 +1354,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "3"
         }
       ]
     },
@@ -1919,7 +1890,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -1955,7 +1926,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "2"
         }
       ]
     },
@@ -2063,7 +2034,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "10"
+          "viewers": "5"
         }
       ]
     },
@@ -2164,7 +2135,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "13"
+          "viewers": "8"
         },
         {
           "id": 3663,
@@ -2193,7 +2164,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 8008,
@@ -2222,7 +2193,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "26"
+          "viewers": "14"
         },
         {
           "id": 5191,
@@ -2251,7 +2222,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3"
         },
         {
           "id": 16623,
@@ -2300,7 +2271,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 31729,
@@ -2329,7 +2300,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "1"
         },
         {
           "id": 31730,
@@ -2358,14 +2329,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "4"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-25T06:42:47.023534+00:00",
+    "captured_utc": "2026-12-25T14:24:42.003251+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
