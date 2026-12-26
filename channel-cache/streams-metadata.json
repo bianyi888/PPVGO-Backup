@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798281820,
+  "timestamp": 1798303380,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.05387616157531738,
+  "performance": 0.057127952575683594,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "13"
         },
         {
           "id": 34067,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 34068,
@@ -297,7 +297,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34082,
@@ -503,7 +503,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33771,
@@ -593,35 +593,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 34198,
-          "name": "Tasmania JackJumpers vs. South East Melbourne Phoenix",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/c3ea6ecc3d8439decdce6befa78b5c47-thumbnail.jpg",
-          "blurhash": "L37{[s09KZ.6-=M{a{t700?=+*RP",
-          "colors": [
-            "#008b45",
-            "#69bf29"
-          ],
-          "uri_name": "nbl/2026-12-26/tas-pnx",
-          "starts_at": 1798273800,
-          "ends_at": 1798284600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034198,
-              "name": "Tasmania JackJumpers vs. South East Melbourne Phoenix",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-26/tas-pnx_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "19"
-        },
         {
           "id": 34181,
           "name": "Portland Trail Blazers vs. Washington Wizards",
@@ -1504,7 +1475,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34232,
@@ -1678,7 +1649,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "219"
+          "viewers": "86"
         },
         {
           "id": 27496,
@@ -1707,7 +1678,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "22"
+          "viewers": "11"
         }
       ]
     },
@@ -1888,7 +1859,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -1897,35 +1868,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 34094,
-          "name": "Aston Villa vs. Leeds United",
-          "tag": "Premier League",
-          "source_tag": "HD | TNT Sports 1",
-          "poster": "https://static.ppvservices.st/assets/thumb/655bcff8c5e4c38dc53cb62635cc1373-thumbnail.jpg",
-          "blurhash": "L59t1M}5RQR3xZt6ayRl00IVxupK",
-          "colors": [
-            "#670e36",
-            "#1d428a"
-          ],
-          "uri_name": "pl/2026-12-26/avl-lee",
-          "starts_at": 1798288200,
-          "ends_at": 1798297200,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034094,
-              "name": "Aston Villa vs. Leeds United",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-26/avl-lee_540p",
-              "source_tag": "SD | TNT Sports 1",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "7"
-        },
         {
           "id": 34095,
           "name": "Everton vs. Sunderland",
@@ -1953,7 +1895,7 @@
               "locale": "en-au"
             }
           ],
-          "viewers": "1"
+          "viewers": "1115"
         },
         {
           "id": 34096,
@@ -1982,7 +1924,7 @@
               "locale": "en-au"
             }
           ],
-          "viewers": "0"
+          "viewers": "1209"
         },
         {
           "id": 34097,
@@ -2011,7 +1953,7 @@
               "locale": "en-au"
             }
           ],
-          "viewers": "0"
+          "viewers": "1144"
         },
         {
           "id": 34098,
@@ -2040,7 +1982,7 @@
               "locale": "en-au"
             }
           ],
-          "viewers": "0"
+          "viewers": "6105"
         },
         {
           "id": 34163,
@@ -2069,7 +2011,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "0"
+          "viewers": "107"
         },
         {
           "id": 34164,
@@ -2098,7 +2040,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "0"
+          "viewers": "60"
         },
         {
           "id": 34099,
@@ -2127,7 +2069,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "0"
+          "viewers": "26"
         },
         {
           "id": 34100,
@@ -2156,7 +2098,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 34101,
@@ -2214,7 +2156,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34103,
@@ -2279,7 +2221,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "7"
         },
         {
           "id": 34201,
@@ -2366,7 +2308,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34204,
@@ -2706,7 +2648,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "62"
+          "viewers": "3"
         }
       ]
     },
@@ -2778,7 +2720,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "15"
+          "viewers": "21"
         },
         {
           "id": 3663,
@@ -2807,7 +2749,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 8008,
@@ -2836,7 +2778,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "26"
+          "viewers": "21"
         },
         {
           "id": 5191,
@@ -2865,7 +2807,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 16623,
@@ -2972,14 +2914,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-26T10:43:33.415953+00:00",
+    "captured_utc": "2026-12-26T16:42:52.077139+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
