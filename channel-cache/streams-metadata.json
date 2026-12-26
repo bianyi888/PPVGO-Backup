@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798303380,
+  "timestamp": 1798317250,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.057127952575683594,
+  "performance": 0.06370687484741211,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "13"
+          "viewers": "31"
         },
         {
           "id": 34067,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "61"
         },
         {
           "id": 34068,
@@ -123,7 +123,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34072,
@@ -268,7 +268,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34081,
@@ -584,7 +584,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         }
       ]
     },
@@ -636,7 +636,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1611"
         },
         {
           "id": 34183,
@@ -681,7 +681,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "260"
         },
         {
           "id": 34185,
@@ -1475,7 +1475,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34232,
@@ -1649,7 +1649,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "86"
+          "viewers": "33"
         },
         {
           "id": 27496,
@@ -1678,7 +1678,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "11"
+          "viewers": "7"
         }
       ]
     },
@@ -1714,7 +1714,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 34169,
@@ -1859,7 +1859,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -1868,209 +1868,6 @@
       "id": 34,
       "always_live": false,
       "streams": [
-        {
-          "id": 34095,
-          "name": "Everton vs. Sunderland",
-          "tag": "Premier League",
-          "source_tag": "HD | Stan Sport",
-          "poster": "https://static.ppvservices.st/assets/thumb/2b09accff6a13b590562debaef956f3c-thumbnail.jpg",
-          "blurhash": "LFDQc~2z+zw?jbbHf7ay0v;]S}nn",
-          "colors": [
-            "#003399",
-            "#eb172b"
-          ],
-          "uri_name": "pl/2026-12-26/eve-sun",
-          "starts_at": 1798297200,
-          "ends_at": 1798306200,
-          "always_live": 0,
-          "locale": "en-au",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034095,
-              "name": "Everton vs. Sunderland",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-26/eve-sun_540p",
-              "source_tag": "SD | Stan Sport",
-              "locale": "en-au"
-            }
-          ],
-          "viewers": "1115"
-        },
-        {
-          "id": 34096,
-          "name": "Fulham vs. Brighton & Hove Albion",
-          "tag": "Premier League",
-          "source_tag": "HD | Stan Sport",
-          "poster": "https://static.ppvservices.st/assets/thumb/509f935b3f45dbe772b323724a07cf60-thumbnail.jpg",
-          "blurhash": "L49k8ml:IWPDt7s-ayR,00py%KrV",
-          "colors": [
-            "#0033a0",
-            "#0057b7"
-          ],
-          "uri_name": "pl/2026-12-26/ful-bha",
-          "starts_at": 1798297200,
-          "ends_at": 1798306200,
-          "always_live": 0,
-          "locale": "en-au",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034096,
-              "name": "Fulham vs. Brighton & Hove Albion",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-26/ful-bha_540p",
-              "source_tag": "SD | Stan Sport",
-              "locale": "en-au"
-            }
-          ],
-          "viewers": "1209"
-        },
-        {
-          "id": 34097,
-          "name": "Ipswich Town vs. Brentford",
-          "tag": "Premier League",
-          "source_tag": "HD | Stan Sport",
-          "poster": "https://static.ppvservices.st/assets/thumb/672e16a2d683ec93aeda769d6651b384-thumbnail.jpg",
-          "blurhash": "LFEwe73G#rt6s:oLfQWV00;_Syrr",
-          "colors": [
-            "#0e63ad",
-            "#ef0107"
-          ],
-          "uri_name": "pl/2026-12-26/ips-bre",
-          "starts_at": 1798297200,
-          "ends_at": 1798306200,
-          "always_live": 0,
-          "locale": "en-au",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034097,
-              "name": "Ipswich Town vs. Brentford",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-26/ips-bre_540p",
-              "source_tag": "SD | Stan Sport",
-              "locale": "en-au"
-            }
-          ],
-          "viewers": "1144"
-        },
-        {
-          "id": 34098,
-          "name": "Tottenham Hotspur vs. AFC Bournemouth",
-          "tag": "Premier League",
-          "source_tag": "HD | Stan Sport",
-          "poster": "https://static.ppvservices.st/assets/thumb/f01e4566384babe0f774482ff81b366c-thumbnail.jpg",
-          "blurhash": "L7C#Jh1Q+I%2ayj[bHWB00}WXmn4",
-          "colors": [
-            "#132257",
-            "#da291c"
-          ],
-          "uri_name": "pl/2026-12-26/tot-bou",
-          "starts_at": 1798297200,
-          "ends_at": 1798306200,
-          "always_live": 0,
-          "locale": "en-au",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034098,
-              "name": "Tottenham Hotspur vs. AFC Bournemouth",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-26/tot-bou_540p",
-              "source_tag": "SD | Stan Sport",
-              "locale": "en-au"
-            }
-          ],
-          "viewers": "6105"
-        },
-        {
-          "id": 34163,
-          "name": "Wolverhampton Wanderers vs. Swansea City",
-          "tag": "EFL Championship",
-          "source_tag": "HD | Sky Sports+",
-          "poster": "https://static.ppvservices.st/assets/thumb/4abe12af87aa5f4b2985a6d6194888ac-thumbnail.jpg",
-          "blurhash": "LEKm%tHXs@%Nofaxj[j[00%%S1M|",
-          "colors": [
-            "#fcb913",
-            "#ffffff"
-          ],
-          "uri_name": "efl-championship/2026-12-26/wol-swa",
-          "starts_at": 1798297200,
-          "ends_at": 1798306200,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034163,
-              "name": "Wolverhampton Wanderers vs. Swansea City",
-              "tag": "EFL Championship",
-              "uri_name": "efl-championship/2026-12-26/wol-swa_540p",
-              "source_tag": "SD | Sky Sports+",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "107"
-        },
-        {
-          "id": 34164,
-          "name": "Lincoln City vs. West Bromwich Albion",
-          "tag": "EFL Championship",
-          "source_tag": "HD | Sky Sports",
-          "poster": "https://static.ppvservices.st/assets/thumb/9e4e633734623117495f15bdc733b330-thumbnail.jpg",
-          "blurhash": "LNDao;{en4Xms:aya|j[0eKPtRV@",
-          "colors": [
-            "#c8142f",
-            "#091452"
-          ],
-          "uri_name": "efl-championship/2026-12-26/lcn-wba",
-          "starts_at": 1798297200,
-          "ends_at": 1798306200,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034164,
-              "name": "Lincoln City vs. West Bromwich Albion",
-              "tag": "EFL Championship",
-              "uri_name": "efl-championship/2026-12-26/lcn-wba_540p",
-              "source_tag": "SD | Sky Sports",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "60"
-        },
-        {
-          "id": 34099,
-          "name": "Hull City vs. Liverpool",
-          "tag": "Premier League",
-          "source_tag": "HD | Sky Sports Premier League",
-          "poster": "https://static.ppvservices.st/assets/thumb/7531b652158f7be30ebd27cc153a97fd-thumbnail.jpg",
-          "blurhash": "LBIVSa~ct0xcofayfQj?02RXX9M{",
-          "colors": [
-            "#f5a11e",
-            "#c8102e"
-          ],
-          "uri_name": "pl/2026-12-26/hul-liv",
-          "starts_at": 1798306200,
-          "ends_at": 1798315200,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034099,
-              "name": "Hull City vs. Liverpool",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-26/hul-liv_540p",
-              "source_tag": "SD | Sky Sports Premier League",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "26"
-        },
         {
           "id": 34100,
           "name": "Newcastle United vs. Manchester City",
@@ -2098,7 +1895,7 @@
               "locale": "en-gb"
             }
           ],
-          "viewers": "2"
+          "viewers": "9106"
         },
         {
           "id": 34101,
@@ -2185,7 +1982,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -2221,7 +2018,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "90"
         },
         {
           "id": 34201,
@@ -2250,7 +2047,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34202,
@@ -2308,7 +2105,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 34204,
@@ -2540,7 +2337,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -2648,7 +2445,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "8"
         }
       ]
     },
@@ -2720,7 +2517,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "21"
+          "viewers": "16"
         },
         {
           "id": 3663,
@@ -2749,7 +2546,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 8008,
@@ -2778,7 +2575,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "21"
+          "viewers": "19"
         },
         {
           "id": 5191,
@@ -2807,7 +2604,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "8"
         },
         {
           "id": 16623,
@@ -2856,7 +2653,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 31729,
@@ -2914,14 +2711,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "5"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-26T16:42:52.077139+00:00",
+    "captured_utc": "2026-12-26T20:34:04.264753+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
