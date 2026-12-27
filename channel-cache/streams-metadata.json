@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798351860,
+  "timestamp": 1798379110,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.05402708053588867,
+  "performance": 0.0590360164642334,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "21"
+          "viewers": "13"
         },
         {
           "id": 34070,
@@ -445,7 +445,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 33771,
@@ -526,7 +526,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -535,109 +535,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 34196,
-          "name": "Memphis Grizzlies vs. LA Clippers",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/ef5b12ea1db2a0d98c72c27dc814f3bd-thumbnail.jpg",
-          "blurhash": "L68h2;A4XA~qofazj[j[00_1s+4n",
-          "colors": [
-            "#5d76a9",
-            "#12173f"
-          ],
-          "uri_name": "nba/2026-12-26/mem-lac",
-          "starts_at": 1798342200,
-          "ends_at": 1798353000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034196,
-              "name": "Memphis Grizzlies vs. LA Clippers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-26/mem-lac_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 34197,
-              "name": "Memphis Grizzlies vs. LA Clippers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-26/mem-lac/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034197,
-              "name": "Memphis Grizzlies vs. LA Clippers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-26/mem-lac/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "409"
-        },
-        {
-          "id": 34199,
-          "name": "Illawarra Hawks vs. New Zealand Breakers",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/312f81f1b5c0dd8b757da99e5ac3ff8e-thumbnail.jpg",
-          "blurhash": "L4H*|70Jzx-=rZbufki{00?KK#My",
-          "colors": [
-            "#ce202f",
-            "#e33c95"
-          ],
-          "uri_name": "nbl/2026-12-27/hwk-nzl",
-          "starts_at": 1798344000,
-          "ends_at": 1798354800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034199,
-              "name": "Illawarra Hawks vs. New Zealand Breakers",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-27/hwk-nzl_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "9"
-        },
-        {
-          "id": 34237,
-          "name": "Brisbane Bullets vs. Cairns Taipans",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/ebab19adf4327001094f1478a417b475-thumbnail.jpg",
-          "blurhash": "LCELEX0u+~obs:bHj?fP00=qSx$f",
-          "colors": [
-            "#1f4fa2",
-            "#f69138"
-          ],
-          "uri_name": "nbl/2026-12-27/bri-cns",
-          "starts_at": 1798351200,
-          "ends_at": 1798362000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034237,
-              "name": "Brisbane Bullets vs. Cairns Taipans",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-27/bri-cns_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "21"
-        },
         {
           "id": 34212,
           "name": "Oklahoma City Thunder vs. Houston Rockets",
@@ -681,7 +578,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34214,
@@ -1041,7 +938,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34230,
@@ -1569,7 +1466,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "360"
+          "viewers": "468"
         },
         {
           "id": 27496,
@@ -1598,7 +1495,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "12"
+          "viewers": "28"
         }
       ]
     },
@@ -1634,7 +1531,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "1250"
         },
         {
           "id": 34169,
@@ -1663,7 +1560,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 34170,
@@ -1692,7 +1589,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34171,
@@ -1750,7 +1647,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34173,
@@ -1779,7 +1676,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -1792,7 +1689,7 @@
           "id": 34101,
           "name": "Coventry City vs. Chelsea",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Sky Sports Premier League",
           "poster": "https://static.ppvservices.st/assets/thumb/cf3efa7819ff3670993583d48f8fce94-thumbnail.jpg",
           "blurhash": "LCAUUM*JX9tSoMayf6j[00nis,Mw",
           "colors": [
@@ -1803,7 +1700,7 @@
           "starts_at": 1798380000,
           "ends_at": 1798389000,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-gb",
           "category_name": "Football",
           "substreams": [
             {
@@ -1811,17 +1708,17 @@
               "name": "Coventry City vs. Chelsea",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-27/cov-che_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Sky Sports Premier League",
+              "locale": "en-gb"
             }
           ],
-          "viewers": "0"
+          "viewers": "320"
         },
         {
           "id": 34102,
           "name": "Manchester United vs. Nottingham Forest",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Sky Sports Premier League",
           "poster": "https://static.ppvservices.st/assets/thumb/ea7b05a8e10da5423eb028f21ae11881-thumbnail.jpg",
           "blurhash": "L3IwvYJvq]T4v~kWayaK00WKTxwE",
           "colors": [
@@ -1832,7 +1729,7 @@
           "starts_at": 1798389000,
           "ends_at": 1798398000,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-gb",
           "category_name": "Football",
           "substreams": [
             {
@@ -1840,17 +1737,17 @@
               "name": "Manchester United vs. Nottingham Forest",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-27/mun-nfo_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Sky Sports Premier League",
+              "locale": "en-gb"
             }
           ],
-          "viewers": "0"
+          "viewers": "8"
         },
         {
           "id": 34103,
           "name": "Crystal Palace vs. Arsenal",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Sky Sports Premier League",
           "poster": "https://static.ppvservices.st/assets/thumb/69813345d31496ef7db3b55725a46446-thumbnail.jpg",
           "blurhash": "LCEJ_c3G+#$2bIR*a|of0J[nS}n+",
           "colors": [
@@ -1861,7 +1758,7 @@
           "starts_at": 1798398000,
           "ends_at": 1798407000,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-gb",
           "category_name": "Football",
           "substreams": [
             {
@@ -1869,11 +1766,11 @@
               "name": "Crystal Palace vs. Arsenal",
               "tag": "Premier League",
               "uri_name": "pl/2026-12-27/cry-ars_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Sky Sports Premier League",
+              "locale": "en-gb"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -1909,7 +1806,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "19"
+          "viewers": "6"
         },
         {
           "id": 34242,
@@ -2220,7 +2117,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "67"
+          "viewers": "6"
         }
       ]
     },
@@ -2256,7 +2153,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "13"
+          "viewers": "16"
         },
         {
           "id": 3663,
@@ -2285,7 +2182,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "2"
         },
         {
           "id": 8008,
@@ -2314,7 +2211,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "33"
+          "viewers": "17"
         },
         {
           "id": 5191,
@@ -2343,7 +2240,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "4"
         },
         {
           "id": 16623,
@@ -2372,7 +2269,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "6"
         },
         {
           "id": 17270,
@@ -2392,7 +2289,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 31729,
@@ -2421,7 +2318,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "1"
         },
         {
           "id": 31730,
@@ -2450,14 +2347,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-27T06:11:00.244560+00:00",
+    "captured_utc": "2026-12-27T13:45:04.860612+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
