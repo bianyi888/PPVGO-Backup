@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798317250,
+  "timestamp": 1798330450,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.06370687484741211,
+  "performance": 0.05483388900756836,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "31"
+          "viewers": "44"
         },
         {
           "id": 34067,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "61"
+          "viewers": "6225"
         },
         {
           "id": 34068,
@@ -94,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "15"
         },
         {
           "id": 34070,
@@ -210,7 +210,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34077,
@@ -384,7 +384,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34084,
@@ -503,7 +503,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 33771,
@@ -584,7 +584,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "0"
         }
       ]
     },
@@ -593,96 +593,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 34181,
-          "name": "Portland Trail Blazers vs. Washington Wizards",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg",
-          "blurhash": "L3I2HpQRh}px+vM{n%xu00LMcsz:",
-          "colors": [
-            "#e03a3e",
-            "#e31837"
-          ],
-          "uri_name": "nba/2026-12-26/por-wsh",
-          "starts_at": 1798308000,
-          "ends_at": 1798318800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034181,
-              "name": "Portland Trail Blazers vs. Washington Wizards",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-26/por-wsh_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 34182,
-              "name": "Portland Trail Blazers vs. Washington Wizards",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-26/por-wsh/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034182,
-              "name": "Portland Trail Blazers vs. Washington Wizards",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-26/por-wsh/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1611"
-        },
-        {
-          "id": 34183,
-          "name": "Charlotte Hornets vs. Atlanta Hawks",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg",
-          "blurhash": "LDDl4?3E#n^*s:j[jta|00}YbvD%",
-          "colors": [
-            "#008ca8",
-            "#c8102e"
-          ],
-          "uri_name": "nba/2026-12-26/cha-atl",
-          "starts_at": 1798317000,
-          "ends_at": 1798327800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034183,
-              "name": "Charlotte Hornets vs. Atlanta Hawks",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-26/cha-atl_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 34184,
-              "name": "Charlotte Hornets vs. Atlanta Hawks",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-26/cha-atl/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034184,
-              "name": "Charlotte Hornets vs. Atlanta Hawks",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-26/cha-atl/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "260"
-        },
         {
           "id": 34185,
           "name": "Indiana Pacers vs. Utah Jazz",
@@ -726,7 +636,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1168"
         },
         {
           "id": 34187,
@@ -771,7 +681,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "627"
         },
         {
           "id": 34189,
@@ -816,7 +726,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "549"
         },
         {
           "id": 34191,
@@ -861,7 +771,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "4"
         },
         {
           "id": 34193,
@@ -922,7 +832,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "8"
         },
         {
           "id": 34196,
@@ -1115,7 +1025,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34216,
@@ -1649,7 +1559,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "33"
+          "viewers": "254"
         },
         {
           "id": 27496,
@@ -1678,7 +1588,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "24"
         }
       ]
     },
@@ -1869,35 +1779,6 @@
       "always_live": false,
       "streams": [
         {
-          "id": 34100,
-          "name": "Newcastle United vs. Manchester City",
-          "tag": "Premier League",
-          "source_tag": "HD | Sky Sports Premier League",
-          "poster": "https://static.ppvservices.st/assets/thumb/5b6b193c22e5a5f422d5c6d64354f46d-thumbnail.jpg",
-          "blurhash": "L79kdc00Sz^+jFaLaykC00_NxY9t",
-          "colors": [
-            "#0033a0",
-            "#6cabdd"
-          ],
-          "uri_name": "pl/2026-12-26/new-mci",
-          "starts_at": 1798315200,
-          "ends_at": 1798324200,
-          "always_live": 0,
-          "locale": "en-gb",
-          "category_name": "Football",
-          "substreams": [
-            {
-              "id": 1034100,
-              "name": "Newcastle United vs. Manchester City",
-              "tag": "Premier League",
-              "uri_name": "pl/2026-12-26/new-mci_540p",
-              "source_tag": "SD | Sky Sports Premier League",
-              "locale": "en-gb"
-            }
-          ],
-          "viewers": "9106"
-        },
-        {
           "id": 34101,
           "name": "Coventry City vs. Chelsea",
           "tag": "Premier League",
@@ -1982,7 +1863,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -2018,7 +1899,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "90"
+          "viewers": "259"
         },
         {
           "id": 34201,
@@ -2047,7 +1928,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "126"
         },
         {
           "id": 34202,
@@ -2076,7 +1957,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "75"
         },
         {
           "id": 34203,
@@ -2105,7 +1986,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "79"
         },
         {
           "id": 34204,
@@ -2134,7 +2015,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "720"
         },
         {
           "id": 34205,
@@ -2163,7 +2044,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "75"
         },
         {
           "id": 34206,
@@ -2192,7 +2073,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "33"
         },
         {
           "id": 34207,
@@ -2221,7 +2102,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "47"
         },
         {
           "id": 34208,
@@ -2337,7 +2218,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -2445,7 +2326,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "8"
+          "viewers": "0"
         }
       ]
     },
@@ -2481,7 +2362,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "4"
         }
       ]
     },
@@ -2517,7 +2398,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "16"
+          "viewers": "13"
         },
         {
           "id": 3663,
@@ -2546,7 +2427,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 8008,
@@ -2604,7 +2485,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "8"
+          "viewers": "1"
         },
         {
           "id": 16623,
@@ -2633,7 +2514,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "3"
         },
         {
           "id": 17270,
@@ -2653,7 +2534,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "2"
+          "viewers": "0"
         },
         {
           "id": 31729,
@@ -2718,7 +2599,7 @@
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-26T20:34:04.264753+00:00",
+    "captured_utc": "2026-12-27T00:14:07.371108+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
