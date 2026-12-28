@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798454210,
+  "timestamp": 1798492550,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.06839799880981445,
+  "performance": 0.0662989616394043,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "11"
+          "viewers": "21"
         },
         {
           "id": 33766,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "8"
         },
         {
           "id": 34084,
@@ -1041,7 +1041,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -1106,7 +1106,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34249,
@@ -1151,7 +1151,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34258,
@@ -1209,7 +1209,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34259,
@@ -1238,7 +1238,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34252,
@@ -1283,7 +1283,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34260,
@@ -1357,7 +1357,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34322,
@@ -2220,7 +2220,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "154"
+          "viewers": "25"
         },
         {
           "id": 27496,
@@ -2249,7 +2249,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "20"
+          "viewers": "8"
         }
       ]
     },
@@ -2258,35 +2258,6 @@
       "id": 32,
       "always_live": false,
       "streams": [
-        {
-          "id": 34170,
-          "name": "2026/27 World Championships | Day 15 - Morning Session",
-          "tag": "Darts",
-          "source_tag": "HD | PDC TV",
-          "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
-          "blurhash": "LHKL1.~WoB4zMH^Y%fN3nd$uovt9",
-          "colors": [
-            "#184a2d",
-            "#feef00"
-          ],
-          "uri_name": "darts/2026-12-28/world-championships-day-15-morning-session",
-          "starts_at": 1798461000,
-          "ends_at": 1798479000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Darts",
-          "substreams": [
-            {
-              "id": 1034170,
-              "name": "2026/27 World Championships | Day 15 - Morning Session",
-              "tag": "Darts",
-              "uri_name": "darts/2026-12-28/world-championships-day-15-morning-session_540p",
-              "source_tag": "SD | PDC TV",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2"
-        },
         {
           "id": 34171,
           "name": "2026/27 World Championships | Day 15 - Evening Session",
@@ -2314,7 +2285,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2787"
         },
         {
           "id": 34172,
@@ -2372,7 +2343,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -2437,7 +2408,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34348,
@@ -2611,7 +2582,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34354,
@@ -3836,7 +3807,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "84"
         },
         {
           "id": 34270,
@@ -3865,7 +3836,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "348"
         },
         {
           "id": 34273,
@@ -3923,7 +3894,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34277,
@@ -4111,7 +4082,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -4147,7 +4118,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "14"
         }
       ]
     },
@@ -4183,7 +4154,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34386,
@@ -4335,7 +4306,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "13"
+          "viewers": "11"
         },
         {
           "id": 3663,
@@ -4364,7 +4335,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 8008,
@@ -4393,7 +4364,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "19"
+          "viewers": "27"
         },
         {
           "id": 5191,
@@ -4422,7 +4393,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 16623,
@@ -4451,7 +4422,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "2"
         },
         {
           "id": 17270,
@@ -4500,7 +4471,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "11"
         },
         {
           "id": 31730,
@@ -4529,14 +4500,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "6"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-28T10:36:51.381710+00:00",
+    "captured_utc": "2026-12-28T21:15:47.088369+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
