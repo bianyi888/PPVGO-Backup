@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798492550,
+  "timestamp": 1798516150,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.0662989616394043,
+  "performance": 0.06301593780517578,
   "streams": [
     {
       "category": "American Football",
@@ -36,36 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "21"
-        },
-        {
-          "id": 33766,
-          "name": "Duke Blue Devils at Arizona Wildcats",
-          "tag": "College Football",
-          "source_tag": "HD | CW",
-          "poster": "https://static.ppvservices.st/assets/thumb/abc7f424325a9f82dfb824431a8451a3-thumbnail.jpg",
-          "blurhash": "LHEU.j8JwLD*jFkCjtae00VXbu-o",
-          "colors": [
-            "#00539b",
-            "#cc0033"
-          ],
-          "uri_name": "cfb/2026-12-28/duke-ariz",
-          "starts_at": 1798495200,
-          "ends_at": 1798509600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1033766,
-              "name": "Duke Blue Devils at Arizona Wildcats",
-              "tag": "College Football",
-              "uri_name": "cfb/2026-12-28/duke-ariz_540p",
-              "source_tag": "SD | CW",
-              "locale": "en"
-            }
-          ],
-          "viewers": "8"
+          "viewers": "23"
         },
         {
           "id": 34084,
@@ -94,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "9350"
         },
         {
           "id": 33767,
@@ -570,7 +541,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34271,
@@ -1051,138 +1022,6 @@
       "always_live": false,
       "streams": [
         {
-          "id": 34256,
-          "name": "Jackson State Tigers at Ole Miss Rebels",
-          "tag": "College Basketball",
-          "source_tag": "HD | SECN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/183cca3e1e4642b76a988c5d9f567199-thumbnail.jpg",
-          "blurhash": "LB7^o-PENd#8S3oLWVf60Jm,s:O;",
-          "colors": [
-            "#123297",
-            "#13294b"
-          ],
-          "uri_name": "cbb/2026-12-28/jkst-miss",
-          "starts_at": 1798502400,
-          "ends_at": 1798513200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034256,
-              "name": "Jackson State Tigers at Ole Miss Rebels",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-28/jkst-miss_540p",
-              "source_tag": "SD | SECN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 34257,
-          "name": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-          "tag": "College Basketball",
-          "source_tag": "HD | SEC Network",
-          "poster": "https://static.ppvservices.st/assets/thumb/243eb1119be429d06f795b94b729b85f-thumbnail.jpg",
-          "blurhash": "LEC#}s_}#W%NoMoLWBj[00cGXRE2",
-          "colors": [
-            "#c12535",
-            "#0033a0"
-          ],
-          "uri_name": "cbb/2026-12-28/gweb-uk",
-          "starts_at": 1798502400,
-          "ends_at": 1798513200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034257,
-              "name": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-28/gweb-uk_540p",
-              "source_tag": "SD | SEC Network",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
-          "id": 34249,
-          "name": "New Orleans Pelicans vs. Toronto Raptors",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/22b477266cbf95c2c4106bd5ddcf3f2b-thumbnail.jpg",
-          "blurhash": "LDDa+Q0K#m?bofayjtj[00~CS#IA",
-          "colors": [
-            "#0a2240",
-            "#d91244"
-          ],
-          "uri_name": "nba/2026-12-28/no-tor",
-          "starts_at": 1798504200,
-          "ends_at": 1798515000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034249,
-              "name": "New Orleans Pelicans vs. Toronto Raptors",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-28/no-tor_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 34250,
-              "name": "New Orleans Pelicans vs. Toronto Raptors",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-28/no-tor/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034250,
-              "name": "New Orleans Pelicans vs. Toronto Raptors",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-28/no-tor/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 34258,
-          "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-          "tag": "College Basketball",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/d5a9e7ecccaa521220469083222ebef9-thumbnail.jpg",
-          "blurhash": "L7D*373O[p$kNGNGjtxG00{+Orv~",
-          "colors": [
-            "#005328",
-            "#da291c"
-          ],
-          "uri_name": "cbb/2026-12-28/mvsu-ttu",
-          "starts_at": 1798504200,
-          "ends_at": 1798515000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034258,
-              "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-28/mvsu-ttu_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
           "id": 34251,
           "name": "Cleveland Cavaliers vs. Boston Celtics",
           "tag": "NBA",
@@ -1209,7 +1048,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "588"
         },
         {
           "id": 34259,
@@ -1238,7 +1077,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         },
         {
           "id": 34252,
@@ -1283,7 +1122,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "1696"
         },
         {
           "id": 34260,
@@ -1312,7 +1151,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "24"
         },
         {
           "id": 34254,
@@ -1357,7 +1196,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "1998"
         },
         {
           "id": 34322,
@@ -1785,7 +1624,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34332,
@@ -2220,7 +2059,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "25"
+          "viewers": "320"
         },
         {
           "id": 27496,
@@ -2249,7 +2088,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "8"
+          "viewers": "13"
         }
       ]
     },
@@ -2258,35 +2097,6 @@
       "id": 32,
       "always_live": false,
       "streams": [
-        {
-          "id": 34171,
-          "name": "2026/27 World Championships | Day 15 - Evening Session",
-          "tag": "Darts",
-          "source_tag": "HD | PDC TV",
-          "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
-          "blurhash": "LHKL1.~WoB4zMH^Y%fN3nd$uovt9",
-          "colors": [
-            "#184a2d",
-            "#feef00"
-          ],
-          "uri_name": "darts/2026-12-28/world-championships-day-15-evening-session",
-          "starts_at": 1798484400,
-          "ends_at": 1798502400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Darts",
-          "substreams": [
-            {
-              "id": 1034171,
-              "name": "2026/27 World Championships | Day 15 - Evening Session",
-              "tag": "Darts",
-              "uri_name": "darts/2026-12-28/world-championships-day-15-evening-session_540p",
-              "source_tag": "SD | PDC TV",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2787"
-        },
         {
           "id": 34172,
           "name": "2026/27 World Championships | Day 16 - Morning Session",
@@ -2343,7 +2153,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -2582,7 +2392,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34354,
@@ -2785,7 +2595,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34368,
@@ -3807,152 +3617,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "84"
-        },
-        {
-          "id": 34270,
-          "name": "Vegas Golden Knights vs. Minnesota Wild",
-          "tag": "NHL",
-          "source_tag": "HD | MINNHL",
-          "poster": "https://static.ppvservices.st/assets/thumb/dac4ffba5501330dc79aea61111b6e46-thumbnail.jpg",
-          "blurhash": "L26RfL}c9FE2xZkBjZay00E2?b%K",
-          "colors": [
-            "#344043",
-            "#124734"
-          ],
-          "uri_name": "nhl/2026-12-28/vgk-min",
-          "starts_at": 1798484400,
-          "ends_at": 1798495200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034270,
-              "name": "Vegas Golden Knights vs. Minnesota Wild",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-28/vgk-min_540p",
-              "source_tag": "SD | MINNHL",
-              "locale": "en"
-            }
-          ],
-          "viewers": "348"
-        },
-        {
-          "id": 34273,
-          "name": "Detroit Red Wings vs. Buffalo Sabres",
-          "tag": "NHL",
-          "source_tag": "HD | MSGB",
-          "poster": "https://static.ppvservices.st/assets/thumb/5047366094ea2856ae2487678cb92ed5-thumbnail.jpg",
-          "blurhash": "LWD%@9{xwKX9ofayf6j[5PK5X8WB",
-          "colors": [
-            "#e30526",
-            "#00468b"
-          ],
-          "uri_name": "nhl/2026-12-28/det-buf",
-          "starts_at": 1798502400,
-          "ends_at": 1798513200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034273,
-              "name": "Detroit Red Wings vs. Buffalo Sabres",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-28/det-buf_540p",
-              "source_tag": "SD | MSGB",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 34275,
-          "name": "Nashville Predators vs. Florida Panthers",
-          "tag": "NHL",
-          "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/5f6a5c02eca23809a1fc3f51986265a0-thumbnail.jpg",
-          "blurhash": "LKJYa].dt1R*oLa|fQjt0MM#Sin,",
-          "colors": [
-            "#fdba31",
-            "#e51937"
-          ],
-          "uri_name": "nhl/2026-12-28/nsh-fla",
-          "starts_at": 1798502400,
-          "ends_at": 1798513200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034275,
-              "name": "Nashville Predators vs. Florida Panthers",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-28/nsh-fla_540p",
-              "source_tag": "SD | ESPN+",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
-          "id": 34277,
-          "name": "Edmonton Oilers vs. Washington Capitals",
-          "tag": "NHL",
-          "source_tag": "HD | MNMT",
-          "poster": "https://static.ppvservices.st/assets/thumb/d5fd846a0009b506db862a78b56d3ef3-thumbnail.jpg",
-          "blurhash": "L7DQyV3?:lmkxaofjZR*00@sTJ%N",
-          "colors": [
-            "#00205b",
-            "#d71830"
-          ],
-          "uri_name": "nhl/2026-12-28/edm-wsh",
-          "starts_at": 1798502400,
-          "ends_at": 1798513200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034277,
-              "name": "Edmonton Oilers vs. Washington Capitals",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-28/edm-wsh_540p",
-              "source_tag": "SD | MNMT",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
-        },
-        {
-          "id": 34279,
-          "name": "Tampa Bay Lightning vs. Carolina Hurricanes",
-          "tag": "NHL",
-          "source_tag": "HD | CARNHL",
-          "poster": "https://static.ppvservices.st/assets/thumb/715c9e9f3b6a971448cd036af362715d-thumbnail.jpg",
-          "blurhash": "LADth;3s:,ivoLazayae00[ATJ%1",
-          "colors": [
-            "#003e7e",
-            "#e30426"
-          ],
-          "uri_name": "nhl/2026-12-28/tb-car",
-          "starts_at": 1798502400,
-          "ends_at": 1798513200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034279,
-              "name": "Tampa Bay Lightning vs. Carolina Hurricanes",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-28/tb-car_540p",
-              "source_tag": "SD | CARNHL",
-              "locale": "en"
-            }
-          ],
-          "viewers": "0"
+          "viewers": "14"
         },
         {
           "id": 34281,
@@ -3981,7 +3646,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "17"
         },
         {
           "id": 34283,
@@ -4010,7 +3675,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "282"
         }
       ]
     },
@@ -4082,7 +3747,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -4118,7 +3783,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "14"
+          "viewers": "5"
         }
       ]
     },
@@ -4306,7 +3971,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "11"
+          "viewers": "14"
         },
         {
           "id": 3663,
@@ -4364,7 +4029,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "27"
+          "viewers": "23"
         },
         {
           "id": 5191,
@@ -4393,7 +4058,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "5"
         },
         {
           "id": 16623,
@@ -4422,7 +4087,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "4"
         },
         {
           "id": 17270,
@@ -4442,7 +4107,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 31729,
@@ -4471,7 +4136,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "11"
+          "viewers": "6"
         },
         {
           "id": 31730,
@@ -4500,14 +4165,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "4"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-28T21:15:47.088369+00:00",
+    "captured_utc": "2026-12-29T03:49:10.522659+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
