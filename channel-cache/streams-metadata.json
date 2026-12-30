@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798615760,
+  "timestamp": 1798644420,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.05686497688293457,
+  "performance": 0.057373046875,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "9"
+          "viewers": "8"
         },
         {
           "id": 33769,
@@ -81,7 +81,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 33771,
@@ -155,7 +155,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34305,
@@ -229,7 +229,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34310,
@@ -467,7 +467,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34320,
@@ -1102,7 +1102,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -1111,35 +1111,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 34414,
-          "name": "Brisbane Bullets vs. Adelaide 36ers",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/46f2773e4e2815671d6a3c76fc11ab78-thumbnail.jpg",
-          "blurhash": "LFDaf#3Z#YNFX8o2j@W.0c#6XP$%",
-          "colors": [
-            "#1f4fa2",
-            "#ed302e"
-          ],
-          "uri_name": "nbl/2026-12-30/bri-adl",
-          "starts_at": 1798619400,
-          "ends_at": 1798630200,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034414,
-              "name": "Brisbane Bullets vs. Adelaide 36ers",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-30/bri-adl_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "2"
-        },
         {
           "id": 34415,
           "name": "New Haven Chargers at Nebraska Cornhuskers",
@@ -2084,7 +2055,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "64"
+          "viewers": "34"
         },
         {
           "id": 27496,
@@ -2113,7 +2084,188 @@
               "locale": "en"
             }
           ],
-          "viewers": "8"
+          "viewers": "6"
+        }
+      ]
+    },
+    {
+      "category": "Darts",
+      "id": 32,
+      "always_live": false,
+      "streams": [
+        {
+          "id": 34471,
+          "name": "2026/27 World Championships | Day 17 - Afternoon Session",
+          "tag": "Darts",
+          "source_tag": "HD | PDC TV",
+          "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "blurhash": "LHKL1.~WoB4zMH^Y%fN3nd$uovt9",
+          "colors": [
+            "#184a2d",
+            "#feef00"
+          ],
+          "uri_name": "darts/2026-12-30/world-championships-day-17-afternoon-session",
+          "starts_at": 1798633800,
+          "ends_at": 1798651800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Darts",
+          "substreams": [
+            {
+              "id": 1034471,
+              "name": "2026/27 World Championships | Day 17 - Afternoon Session",
+              "tag": "Darts",
+              "uri_name": "darts/2026-12-30/world-championships-day-17-afternoon-session_540p",
+              "source_tag": "SD | PDC TV",
+              "locale": "en"
+            }
+          ],
+          "viewers": "2019"
+        },
+        {
+          "id": 34472,
+          "name": "2026/27 World Championships | Day 17 - Evening Session",
+          "tag": "Darts",
+          "source_tag": "HD | PDC TV",
+          "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "blurhash": "LHKL1.~WoB4zMH^Y%fN3nd$uovt9",
+          "colors": [
+            "#184a2d",
+            "#feef00"
+          ],
+          "uri_name": "darts/2026-12-30/world-championships-day-17-evening-session",
+          "starts_at": 1798657200,
+          "ends_at": 1798675200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Darts",
+          "substreams": [
+            {
+              "id": 1034472,
+              "name": "2026/27 World Championships | Day 17 - Evening Session",
+              "tag": "Darts",
+              "uri_name": "darts/2026-12-30/world-championships-day-17-evening-session_540p",
+              "source_tag": "SD | PDC TV",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34473,
+          "name": "2026/27 World Championships | Day 18 - Afternoon Session",
+          "tag": "Darts",
+          "source_tag": "HD | PDC TV",
+          "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "blurhash": "LHKL1.~WoB4zMH^Y%fN3nd$uovt9",
+          "colors": [
+            "#184a2d",
+            "#feef00"
+          ],
+          "uri_name": "darts/2027-01-01/world-championships-day-18-afternoon-session",
+          "starts_at": 1798806600,
+          "ends_at": 1798824600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Darts",
+          "substreams": [
+            {
+              "id": 1034473,
+              "name": "2026/27 World Championships | Day 18 - Afternoon Session",
+              "tag": "Darts",
+              "uri_name": "darts/2027-01-01/world-championships-day-18-afternoon-session_540p",
+              "source_tag": "SD | PDC TV",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34474,
+          "name": "2026/27 World Championships | Day 18 - Evening Session",
+          "tag": "Darts",
+          "source_tag": "HD | PDC TV",
+          "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "blurhash": "LHKL1.~WoB4zMH^Y%fN3nd$uovt9",
+          "colors": [
+            "#184a2d",
+            "#feef00"
+          ],
+          "uri_name": "darts/2027-01-01/world-championships-day-18-evening-session",
+          "starts_at": 1798830000,
+          "ends_at": 1798848000,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Darts",
+          "substreams": [
+            {
+              "id": 1034474,
+              "name": "2026/27 World Championships | Day 18 - Evening Session",
+              "tag": "Darts",
+              "uri_name": "darts/2027-01-01/world-championships-day-18-evening-session_540p",
+              "source_tag": "SD | PDC TV",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34475,
+          "name": "2026/27 World Championships | Day 19 - Evening Session",
+          "tag": "Darts",
+          "source_tag": "HD | PDC TV",
+          "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "blurhash": "LHKL1.~WoB4zMH^Y%fN3nd$uovt9",
+          "colors": [
+            "#184a2d",
+            "#feef00"
+          ],
+          "uri_name": "darts/2027-01-02/world-championships-day-19-evening-session",
+          "starts_at": 1798916400,
+          "ends_at": 1798934400,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Darts",
+          "substreams": [
+            {
+              "id": 1034475,
+              "name": "2026/27 World Championships | Day 19 - Evening Session",
+              "tag": "Darts",
+              "uri_name": "darts/2027-01-02/world-championships-day-19-evening-session_540p",
+              "source_tag": "SD | PDC TV",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34476,
+          "name": "2026/27 World Championships | Day 20 - Evening Session",
+          "tag": "Darts",
+          "source_tag": "HD | PDC TV",
+          "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "blurhash": "LHKL1.~WoB4zMH^Y%fN3nd$uovt9",
+          "colors": [
+            "#184a2d",
+            "#feef00"
+          ],
+          "uri_name": "darts/2027-01-03/world-championships-day-20-evening-session",
+          "starts_at": 1799002800,
+          "ends_at": 1799020800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Darts",
+          "substreams": [
+            {
+              "id": 1034476,
+              "name": "2026/27 World Championships | Day 20 - Evening Session",
+              "tag": "Darts",
+              "uri_name": "darts/2027-01-03/world-championships-day-20-evening-session_540p",
+              "source_tag": "SD | PDC TV",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
         }
       ]
     },
@@ -2207,7 +2359,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 34352,
@@ -2236,7 +2388,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 34353,
@@ -2294,7 +2446,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 34355,
@@ -2323,7 +2475,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34356,
@@ -2468,7 +2620,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34368,
@@ -2584,7 +2736,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34361,
@@ -3707,7 +3859,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -3743,7 +3895,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "2"
         }
       ]
     },
@@ -3902,7 +4054,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "16"
+          "viewers": "12"
         },
         {
           "id": 3663,
@@ -3960,7 +4112,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "24"
+          "viewers": "8"
         },
         {
           "id": 5191,
@@ -3989,7 +4141,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 16623,
@@ -4038,7 +4190,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 31729,
@@ -4067,7 +4219,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "11"
         },
         {
           "id": 31730,
@@ -4096,14 +4248,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "3"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-30T07:29:12.102714+00:00",
+    "captured_utc": "2026-12-30T15:26:54.087615+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
