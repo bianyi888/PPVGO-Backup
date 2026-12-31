@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798709990,
+  "timestamp": 1798738600,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.05274701118469238,
+  "performance": 0.05623579025268555,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "5"
         },
         {
           "id": 34305,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "682"
         },
         {
           "id": 34308,
@@ -94,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34310,
@@ -181,7 +181,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34314,
@@ -855,7 +855,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         }
       ]
     },
@@ -864,35 +864,6 @@
       "id": 37,
       "always_live": false,
       "streams": [
-        {
-          "id": 34469,
-          "name": "Cairns Taipans vs. New Zealand Breakers",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/bbbc8092696c22a96adf3ba9de26f3df-thumbnail.jpg",
-          "blurhash": "L8J5v7*1#p$Rr@kVbHae00rgOqI@",
-          "colors": [
-            "#f69138",
-            "#e33c95"
-          ],
-          "uri_name": "nbl/2026-12-31/cns-nzl",
-          "starts_at": 1798705800,
-          "ends_at": 1798716600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034469,
-              "name": "Cairns Taipans vs. New Zealand Breakers",
-              "tag": "NBL",
-              "uri_name": "nbl/2026-12-31/cns-nzl_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "30"
-        },
         {
           "id": 34450,
           "name": "San Antonio Spurs vs. Charlotte Hornets",
@@ -936,7 +907,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "42"
         },
         {
           "id": 34452,
@@ -1026,7 +997,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "0"
         },
         {
           "id": 34456,
@@ -1100,7 +1071,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "2"
         },
         {
           "id": 34459,
@@ -1641,42 +1612,93 @@
             }
           ],
           "viewers": "0"
-        }
-      ]
-    },
-    {
-      "category": "Combat Sports",
-      "id": 33,
-      "always_live": false,
-      "streams": [
+        },
         {
-          "id": 34483,
-          "name": "SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
-          "tag": "MMA",
-          "source_tag": "HD | RIZIN.TV",
-          "poster": "https://static.ppvservices.st/assets/thumb/4154aeee74da25f3ebf49bf934309a7d-thumbnail.jpg",
-          "blurhash": "L29%r301_O0Ks-56?c9Z00={1K^k",
+          "id": 34506,
+          "name": "Illawarra Hawks vs. Cairns Taipans",
+          "tag": "NBL",
+          "source_tag": "HD | ESPN",
+          "poster": "https://static.ppvservices.st/assets/thumb/268e6f536327b4e614ae56d331fc6b76-thumbnail.jpg",
+          "blurhash": "L3ICNP02,,cYxaR*jskC00.jGG#j",
           "colors": [
-            "#32231e",
-            "#89675e"
+            "#ce202f",
+            "#f69138"
           ],
-          "uri_name": "super-rizin6-nagoyas-year-end-underdog-festival-34483",
-          "starts_at": 1798689600,
-          "ends_at": 1798732800,
+          "uri_name": "nbl/2027-01-02/hwk-cns",
+          "starts_at": 1798871400,
+          "ends_at": 1798882200,
           "always_live": 0,
           "locale": "en",
-          "category_name": "Combat Sports",
+          "category_name": "Basketball",
           "substreams": [
             {
-              "id": 1034483,
-              "name": "SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
-              "tag": "MMA",
-              "uri_name": "super-rizin6-nagoyas-year-end-underdog-festival-34483_540p",
-              "source_tag": "SD | RIZIN.TV",
+              "id": 1034506,
+              "name": "Illawarra Hawks vs. Cairns Taipans",
+              "tag": "NBL",
+              "uri_name": "nbl/2027-01-02/hwk-cns_540p",
+              "source_tag": "SD | ESPN",
               "locale": "en"
             }
           ],
-          "viewers": "949"
+          "viewers": "0"
+        },
+        {
+          "id": 34507,
+          "name": "Adelaide 36ers vs. South East Melbourne Phoenix",
+          "tag": "NBL",
+          "source_tag": "HD | ESPN",
+          "poster": "https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg",
+          "blurhash": "LNEo0R_Vt2t6kDWUfQoM4;P6WYNu",
+          "colors": [
+            "#ed302e",
+            "#69bf29"
+          ],
+          "uri_name": "nbl/2027-01-02/adl-pnx",
+          "starts_at": 1798878600,
+          "ends_at": 1798889400,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034507,
+              "name": "Adelaide 36ers vs. South East Melbourne Phoenix",
+              "tag": "NBL",
+              "uri_name": "nbl/2027-01-02/adl-pnx_540p",
+              "source_tag": "SD | ESPN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34508,
+          "name": "New Zealand Breakers vs. Perth Wildcats",
+          "tag": "NBL",
+          "source_tag": "HD | ESPN",
+          "poster": "https://static.ppvservices.st/assets/thumb/55fe029b9e66127b3f5a262a491548c4-thumbnail.jpg",
+          "blurhash": "LFI-T.k]rwROnijGf7bH0dR4S|tQ",
+          "colors": [
+            "#e33c95",
+            "#ec1c23"
+          ],
+          "uri_name": "nbl/2027-01-03/nzl-per",
+          "starts_at": 1798948800,
+          "ends_at": 1798959600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034508,
+              "name": "New Zealand Breakers vs. Perth Wildcats",
+              "tag": "NBL",
+              "uri_name": "nbl/2027-01-03/nzl-per_540p",
+              "source_tag": "SD | ESPN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
         }
       ]
     },
@@ -1744,7 +1766,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "83"
+          "viewers": "22"
         },
         {
           "id": 27496,
@@ -1773,7 +1795,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "9"
+          "viewers": "2"
         }
       ]
     },
@@ -1809,7 +1831,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 34474,
@@ -3070,7 +3092,36 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "7"
+        },
+        {
+          "id": 34509,
+          "name": "Latvia vs. Switzerland",
+          "tag": "IIHF World Juniors",
+          "source_tag": "HD | TSN",
+          "poster": "https://static.ppvservices.st/assets/thumb/fa9a5f93575ebbd73758365a9720fdcb-thumbnail.jpg",
+          "blurhash": "L4FC-R3DvM+bn%Wqofjt00{Lk?xu",
+          "colors": [
+            "#6e1e28",
+            "#d52b1e"
+          ],
+          "uri_name": "iihf-world-juniors/2026-12-31/lat-sui",
+          "starts_at": 1798740000,
+          "ends_at": 1798749000,
+          "always_live": 0,
+          "locale": "en-ca",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1034509,
+              "name": "Latvia vs. Switzerland",
+              "tag": "IIHF World Juniors",
+              "uri_name": "iihf-world-juniors/2026-12-31/lat-sui_540p",
+              "source_tag": "SD | TSN",
+              "locale": "en-ca"
+            }
+          ],
+          "viewers": "0"
         },
         {
           "id": 34484,
@@ -3099,7 +3150,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34485,
@@ -3128,7 +3179,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34486,
@@ -3157,7 +3208,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34487,
@@ -3218,6 +3269,35 @@
           "viewers": "0"
         },
         {
+          "id": 34510,
+          "name": "Finland vs. Slovakia",
+          "tag": "IIHF World Juniors",
+          "source_tag": "HD | TSN",
+          "poster": "https://static.ppvservices.st/assets/thumb/c511a97d8b03afa323b7ff3105c90515-thumbnail.jpg",
+          "blurhash": "L39tK8Gh0h*ypcZ$kCpH00zW~8G]",
+          "colors": [
+            "#003580",
+            "#0b4ea2"
+          ],
+          "uri_name": "iihf-world-juniors/2026-12-31/fin-svk",
+          "starts_at": 1798749000,
+          "ends_at": 1798758000,
+          "always_live": 0,
+          "locale": "en-ca",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1034510,
+              "name": "Finland vs. Slovakia",
+              "tag": "IIHF World Juniors",
+              "uri_name": "iihf-world-juniors/2026-12-31/fin-svk_540p",
+              "source_tag": "SD | TSN",
+              "locale": "en-ca"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
           "id": 34489,
           "name": "Colorado Avalanche vs. Utah Mammoth",
           "tag": "NHL",
@@ -3242,6 +3322,35 @@
               "uri_name": "nhl/2026-12-31/col-uta_540p",
               "source_tag": "SD | TNT",
               "locale": "en"
+            }
+          ],
+          "viewers": "1"
+        },
+        {
+          "id": 34511,
+          "name": "Czechia vs. Canada",
+          "tag": "IIHF World Juniors",
+          "source_tag": "HD | TSN",
+          "poster": "https://static.ppvservices.st/assets/thumb/cd98c91bba69f58f7457d4b13b213c80-thumbnail.jpg",
+          "blurhash": "L7EdPY3ZvhRktRkqjuVs00[nx[,;",
+          "colors": [
+            "#11457e",
+            "#d80621"
+          ],
+          "uri_name": "iihf-world-juniors/2026-12-31/cze-can",
+          "starts_at": 1798758000,
+          "ends_at": 1798767000,
+          "always_live": 0,
+          "locale": "en-ca",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1034511,
+              "name": "Czechia vs. Canada",
+              "tag": "IIHF World Juniors",
+              "uri_name": "iihf-world-juniors/2026-12-31/cze-can_540p",
+              "source_tag": "SD | TSN",
+              "locale": "en-ca"
             }
           ],
           "viewers": "0"
@@ -3271,6 +3380,35 @@
               "uri_name": "nhl/2026-12-31/wpg-cgy_540p",
               "source_tag": "SD | ESPN+",
               "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34512,
+          "name": "United States vs. Sweden",
+          "tag": "IIHF World Juniors",
+          "source_tag": "HD | TSN",
+          "poster": "https://static.ppvservices.st/assets/thumb/741c0b680e1b01abe4ff62efd68363cc-thumbnail.jpg",
+          "blurhash": "LIByO5{caOR%WVayfkj@0JOEt6XA",
+          "colors": [
+            "#b22234",
+            "#006aa7"
+          ],
+          "uri_name": "iihf-world-juniors/2026-12-31/usa-swe",
+          "starts_at": 1798767000,
+          "ends_at": 1798776000,
+          "always_live": 0,
+          "locale": "en-ca",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1034512,
+              "name": "United States vs. Sweden",
+              "tag": "IIHF World Juniors",
+              "uri_name": "iihf-world-juniors/2026-12-31/usa-swe_540p",
+              "source_tag": "SD | TSN",
+              "locale": "en-ca"
             }
           ],
           "viewers": "0"
@@ -3338,7 +3476,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -3410,7 +3548,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "4"
         }
       ]
     },
@@ -3540,7 +3678,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "19"
+          "viewers": "17"
         },
         {
           "id": 3663,
@@ -3598,7 +3736,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "24"
+          "viewers": "26"
         },
         {
           "id": 5191,
@@ -3627,7 +3765,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 16623,
@@ -3656,7 +3794,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "1"
         },
         {
           "id": 17270,
@@ -3676,7 +3814,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 31729,
@@ -3705,7 +3843,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "8"
         },
         {
           "id": 31730,
@@ -3734,14 +3872,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "7"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-31T09:39:44.792895+00:00",
+    "captured_utc": "2026-12-31T17:36:38.785640+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
