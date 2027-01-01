@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798757810,
+  "timestamp": 1798774120,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.03500699996948242,
+  "performance": 0.06402802467346191,
   "streams": [
     {
       "category": "American Football",
@@ -36,65 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
-        },
-        {
-          "id": 34308,
-          "name": "SMU Mustangs at UCLA Bruins",
-          "tag": "College Football",
-          "source_tag": "HD | CBS",
-          "poster": "https://static.ppvservices.st/assets/thumb/de3bc5ac179040b03824d06d518b110d-thumbnail.jpg",
-          "blurhash": "LHAlku_}srOYj[jsfRa|55KQbEoM",
-          "colors": [
-            "#a80000",
-            "#2774ae"
-          ],
-          "uri_name": "cfb/2026-12-31/smu-ucla",
-          "starts_at": 1798743600,
-          "ends_at": 1798758000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1034308,
-              "name": "SMU Mustangs at UCLA Bruins",
-              "tag": "College Football",
-              "uri_name": "cfb/2026-12-31/smu-ucla_540p",
-              "source_tag": "SD | CBS",
-              "locale": "en"
-            }
-          ],
-          "viewers": "44"
-        },
-        {
-          "id": 34310,
-          "name": "USC Trojans at Ole Miss Rebels",
-          "tag": "College Football",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/5124b847da3aa0ae2f227fbf7dac42d4-thumbnail.jpg",
-          "blurhash": "LABBVi{{rr$kWVsoWojt0yOFozJ6",
-          "colors": [
-            "#9d2235",
-            "#13294b"
-          ],
-          "uri_name": "cfb/2026-12-31/usc-miss",
-          "starts_at": 1798749900,
-          "ends_at": 1798764300,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1034310,
-              "name": "USC Trojans at Ole Miss Rebels",
-              "tag": "College Football",
-              "uri_name": "cfb/2026-12-31/usc-miss_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "847"
+          "viewers": "8"
         },
         {
           "id": 34438,
@@ -123,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "204"
         },
         {
           "id": 34269,
@@ -152,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "4011"
         },
         {
           "id": 34314,
@@ -836,244 +778,6 @@
       "always_live": false,
       "streams": [
         {
-          "id": 34452,
-          "name": "Milwaukee Bucks vs. Atlanta Hawks",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/2a41b9eec2d643241638af5b3c5c4897-thumbnail.jpg",
-          "blurhash": "LEDa_i0_v#^loeayjtj[00}ub^D%",
-          "colors": [
-            "#00471b",
-            "#c8102e"
-          ],
-          "uri_name": "nba/2026-12-31/mil-atl",
-          "starts_at": 1798747200,
-          "ends_at": 1798758000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034452,
-              "name": "Milwaukee Bucks vs. Atlanta Hawks",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/mil-atl_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 34453,
-              "name": "Milwaukee Bucks vs. Atlanta Hawks",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/mil-atl/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034453,
-              "name": "Milwaukee Bucks vs. Atlanta Hawks",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/mil-atl/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "47"
-        },
-        {
-          "id": 34454,
-          "name": "LA Clippers vs. Cleveland Cavaliers",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/fb13ddea00e3b31b22f2f000290d2a17-thumbnail.jpg",
-          "blurhash": "L8A]HkC,VsHrj[fkoLWC00U]xu%#",
-          "colors": [
-            "#12173f",
-            "#860038"
-          ],
-          "uri_name": "nba/2026-12-31/lac-cle",
-          "starts_at": 1798747200,
-          "ends_at": 1798758000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034454,
-              "name": "LA Clippers vs. Cleveland Cavaliers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/lac-cle_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 34455,
-              "name": "LA Clippers vs. Cleveland Cavaliers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/lac-cle/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034455,
-              "name": "LA Clippers vs. Cleveland Cavaliers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/lac-cle/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "91"
-        },
-        {
-          "id": 34456,
-          "name": "Orlando Magic vs. Indiana Pacers",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/a166d6a1d1194cfae35f52aa3343752e-thumbnail.jpg",
-          "blurhash": "LJ6k*oT5WEjDoeWDj[oL9EsPofbc",
-          "colors": [
-            "#0150b5",
-            "#0c2340"
-          ],
-          "uri_name": "nba/2026-12-31/orl-ind",
-          "starts_at": 1798747200,
-          "ends_at": 1798758000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034456,
-              "name": "Orlando Magic vs. Indiana Pacers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/orl-ind_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 34457,
-              "name": "Orlando Magic vs. Indiana Pacers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/orl-ind/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034457,
-              "name": "Orlando Magic vs. Indiana Pacers",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/orl-ind/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "64"
-        },
-        {
-          "id": 34458,
-          "name": "Denver Nuggets vs. Minnesota Timberwolves",
-          "tag": "NBA",
-          "source_tag": "HD | Prime Video",
-          "poster": "https://static.ppvservices.st/assets/thumb/1647eea0d9fb22cf04c96ee88d07f215-thumbnail.jpg",
-          "blurhash": "L78#4]hfRlY7t6jZj[bH00lCt7e8",
-          "colors": [
-            "#0e2240",
-            "#266092"
-          ],
-          "uri_name": "nba/2026-12-31/den-min",
-          "starts_at": 1798750800,
-          "ends_at": 1798761600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034458,
-              "name": "Denver Nuggets vs. Minnesota Timberwolves",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/den-min_540p",
-              "source_tag": "SD | Prime Video",
-              "locale": "en"
-            }
-          ],
-          "viewers": "3100"
-        },
-        {
-          "id": 34459,
-          "name": "Brooklyn Nets vs. Sacramento Kings",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/ab28692d12509ff8fe4523b0ce516f7a-thumbnail.jpg",
-          "blurhash": "L2Av^VP=Vi8|srovj[RR004Xx?_3",
-          "colors": [
-            "#000000",
-            "#5a2d81"
-          ],
-          "uri_name": "nba/2026-12-31/bkn-sac",
-          "starts_at": 1798758000,
-          "ends_at": 1798768800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034459,
-              "name": "Brooklyn Nets vs. Sacramento Kings",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/bkn-sac_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 34460,
-              "name": "Brooklyn Nets vs. Sacramento Kings",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/bkn-sac/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034460,
-              "name": "Brooklyn Nets vs. Sacramento Kings",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/bkn-sac/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "13"
-        },
-        {
-          "id": 34470,
-          "name": "UConn Huskies at Butler Bulldogs",
-          "tag": "College Basketball",
-          "source_tag": "HD | FS1",
-          "poster": "https://static.ppvservices.st/assets/thumb/6c3ac49157a0751a52c7110b0f4a79bd-thumbnail.jpg",
-          "blurhash": "L48;cK00M{~qogRjj[t700_4xu4o",
-          "colors": [
-            "#0c2340",
-            "#0d1361"
-          ],
-          "uri_name": "cbb/2026-12-31/conn-btlr",
-          "starts_at": 1798761600,
-          "ends_at": 1798772400,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034470,
-              "name": "UConn Huskies at Butler Bulldogs",
-              "tag": "College Basketball",
-              "uri_name": "cbb/2026-12-31/conn-btlr_540p",
-              "source_tag": "SD | FS1",
-              "locale": "en"
-            }
-          ],
-          "viewers": "1"
-        },
-        {
           "id": 34461,
           "name": "Los Angeles Lakers vs. New Orleans Pelicans",
           "tag": "NBA",
@@ -1116,7 +820,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "3587"
         },
         {
           "id": 34463,
@@ -1161,7 +865,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3703"
         },
         {
           "id": 34465,
@@ -1222,7 +926,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "820"
         },
         {
           "id": 34505,
@@ -1692,7 +1396,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "20"
+          "viewers": "17"
         },
         {
           "id": 27496,
@@ -1721,7 +1425,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "2"
         }
       ]
     },
@@ -1757,7 +1461,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "0"
         },
         {
           "id": 34474,
@@ -3018,123 +2722,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "21"
-        },
-        {
-          "id": 34488,
-          "name": "St. Louis Blues vs. Vegas Golden Knights",
-          "tag": "NHL",
-          "source_tag": "HD | Scripps Sports",
-          "poster": "https://static.ppvservices.st/assets/thumb/e29bb13a790548f3c33b41331f44f184-thumbnail.jpg",
-          "blurhash": "LI5=|tO_RoskoLfQazfRDhr:t6S4",
-          "colors": [
-            "#0070b9",
-            "#344043"
-          ],
-          "uri_name": "nhl/2026-12-31/stl-vgk",
-          "starts_at": 1798747200,
-          "ends_at": 1798758000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034488,
-              "name": "St. Louis Blues vs. Vegas Golden Knights",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-31/stl-vgk_540p",
-              "source_tag": "SD | Scripps Sports",
-              "locale": "en"
-            }
-          ],
-          "viewers": "44"
-        },
-        {
-          "id": 34510,
-          "name": "Finland vs. Slovakia",
-          "tag": "IIHF World Juniors",
-          "source_tag": "HD | TSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/c511a97d8b03afa323b7ff3105c90515-thumbnail.jpg",
-          "blurhash": "L39tK8Gh0h*ypcZ$kCpH00zW~8G]",
-          "colors": [
-            "#003580",
-            "#0b4ea2"
-          ],
-          "uri_name": "iihf-world-juniors/2026-12-31/fin-svk",
-          "starts_at": 1798749000,
-          "ends_at": 1798758000,
-          "always_live": 0,
-          "locale": "en-ca",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034510,
-              "name": "Finland vs. Slovakia",
-              "tag": "IIHF World Juniors",
-              "uri_name": "iihf-world-juniors/2026-12-31/fin-svk_540p",
-              "source_tag": "SD | TSN",
-              "locale": "en-ca"
-            }
-          ],
-          "viewers": "217"
-        },
-        {
-          "id": 34489,
-          "name": "Colorado Avalanche vs. Utah Mammoth",
-          "tag": "NHL",
-          "source_tag": "HD | TNT",
-          "poster": "https://static.ppvservices.st/assets/thumb/1ee170eaaf03ab9ad031e8d96b861793-thumbnail.jpg",
-          "blurhash": "LB8{^8}HiwM{jZf6ayj[0JI.tRtR",
-          "colors": [
-            "#860038",
-            "#000000"
-          ],
-          "uri_name": "nhl/2026-12-31/col-uta",
-          "starts_at": 1798758000,
-          "ends_at": 1798768800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034489,
-              "name": "Colorado Avalanche vs. Utah Mammoth",
-              "tag": "NHL",
-              "uri_name": "nhl/2026-12-31/col-uta_540p",
-              "source_tag": "SD | TNT",
-              "locale": "en"
-            }
-          ],
-          "viewers": "104"
-        },
-        {
-          "id": 34511,
-          "name": "Czechia vs. Canada",
-          "tag": "IIHF World Juniors",
-          "source_tag": "HD | TSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/cd98c91bba69f58f7457d4b13b213c80-thumbnail.jpg",
-          "blurhash": "L7EdPY3ZvhRktRkqjuVs00[nx[,;",
-          "colors": [
-            "#11457e",
-            "#d80621"
-          ],
-          "uri_name": "iihf-world-juniors/2026-12-31/cze-can",
-          "starts_at": 1798758000,
-          "ends_at": 1798767000,
-          "always_live": 0,
-          "locale": "en-ca",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034511,
-              "name": "Czechia vs. Canada",
-              "tag": "IIHF World Juniors",
-              "uri_name": "iihf-world-juniors/2026-12-31/cze-can_540p",
-              "source_tag": "SD | TSN",
-              "locale": "en-ca"
-            }
-          ],
-          "viewers": "172"
+          "viewers": "15"
         },
         {
           "id": 34490,
@@ -3163,7 +2751,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "163"
         },
         {
           "id": 34512,
@@ -3192,7 +2780,7 @@
               "locale": "en-ca"
             }
           ],
-          "viewers": "0"
+          "viewers": "299"
         },
         {
           "id": 34491,
@@ -3221,7 +2809,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "110"
         }
       ]
     },
@@ -3242,8 +2830,8 @@
             "#6b6b6b"
           ],
           "uri_name": "kill-tony-live-new-years-eve-2026-33049",
-          "starts_at": 1798758000,
-          "ends_at": 1798779600,
+          "starts_at": 1798763400,
+          "ends_at": 1798785000,
           "always_live": 0,
           "locale": "en",
           "category_name": "Miscellaneous",
@@ -3257,7 +2845,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "25"
+          "viewers": "315"
         }
       ]
     },
@@ -3329,7 +2917,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "9"
         }
       ]
     },
@@ -3365,7 +2953,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "12"
         },
         {
           "id": 34388,
@@ -3459,7 +3047,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "14"
+          "viewers": "13"
         },
         {
           "id": 3663,
@@ -3488,7 +3076,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "1"
         },
         {
           "id": 8008,
@@ -3517,7 +3105,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "25"
+          "viewers": "20"
         },
         {
           "id": 5191,
@@ -3575,7 +3163,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "3"
         },
         {
           "id": 17270,
@@ -3595,7 +3183,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 31729,
@@ -3624,7 +3212,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "357"
         },
         {
           "id": 31730,
@@ -3660,7 +3248,7 @@
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2026-12-31T22:56:48.324185+00:00",
+    "captured_utc": "2027-01-01T03:28:38.488885+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
