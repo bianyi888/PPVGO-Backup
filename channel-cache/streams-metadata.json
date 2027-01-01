@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798803590,
+  "timestamp": 1798830810,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.05610489845275879,
+  "performance": 0.06391406059265137,
   "streams": [
     {
       "category": "American Football",
@@ -36,7 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "6"
+          "viewers": "12"
         },
         {
           "id": 34314,
@@ -65,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "1"
+          "viewers": "4483"
         },
         {
           "id": 34316,
@@ -94,7 +94,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "3"
         },
         {
           "id": 34318,
@@ -123,7 +123,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34320,
@@ -807,7 +807,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34495,
@@ -1840,7 +1840,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34556,
@@ -2146,7 +2146,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "110"
+          "viewers": "15"
         },
         {
           "id": 27496,
@@ -2175,7 +2175,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "3"
         }
       ]
     },
@@ -2184,35 +2184,6 @@
       "id": 32,
       "always_live": false,
       "streams": [
-        {
-          "id": 34473,
-          "name": "2026/27 World Championships | Day 18 - Afternoon Session",
-          "tag": "Darts",
-          "source_tag": "HD | PDC TV",
-          "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
-          "blurhash": "LHKL1.~WoB4zMH^Y%fN3nd$uovt9",
-          "colors": [
-            "#184a2d",
-            "#feef00"
-          ],
-          "uri_name": "darts/2027-01-01/world-championships-day-18-afternoon-session",
-          "starts_at": 1798806600,
-          "ends_at": 1798824600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Darts",
-          "substreams": [
-            {
-              "id": 1034473,
-              "name": "2026/27 World Championships | Day 18 - Afternoon Session",
-              "tag": "Darts",
-              "uri_name": "darts/2027-01-01/world-championships-day-18-afternoon-session_540p",
-              "source_tag": "SD | PDC TV",
-              "locale": "en"
-            }
-          ],
-          "viewers": "7"
-        },
         {
           "id": 34474,
           "name": "2026/27 World Championships | Day 18 - Evening Session",
@@ -2240,7 +2211,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1187"
         },
         {
           "id": 34475,
@@ -2298,7 +2269,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -2308,10 +2279,39 @@
       "always_live": false,
       "streams": [
         {
+          "id": 34560,
+          "name": "Burnley vs. Sheffield United",
+          "tag": "EFL Championship",
+          "source_tag": "HD | Paramount+",
+          "poster": "https://static.ppvservices.st/assets/thumb/9dae10888b36f17259922d36ccc3eeed-thumbnail.jpg",
+          "blurhash": "L6F:Aj1jm8xCt7a|aya|00|?yX#p",
+          "colors": [
+            "#6b1d44",
+            "#f32728"
+          ],
+          "uri_name": "efl-championship/2027-01-01/bur-shu",
+          "starts_at": 1798824600,
+          "ends_at": 1798833600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Football",
+          "substreams": [
+            {
+              "id": 1034560,
+              "name": "Burnley vs. Sheffield United",
+              "tag": "EFL Championship",
+              "uri_name": "efl-championship/2027-01-01/bur-shu_540p",
+              "source_tag": "SD | Paramount+",
+              "locale": "en"
+            }
+          ],
+          "viewers": "320"
+        },
+        {
           "id": 34356,
           "name": "Leeds United vs. Everton",
           "tag": "Premier League",
-          "source_tag": "HD | Premier League",
+          "source_tag": "HD | Stan Sport",
           "poster": "https://static.ppvservices.st/assets/thumb/d9af1da0e92b0d310cfe90170d84f344-thumbnail.jpg",
           "blurhash": "L36*,]~YD*4+jKaeaykB004+-:?N",
           "colors": [
@@ -2322,7 +2322,7 @@
           "starts_at": 1798833600,
           "ends_at": 1798842600,
           "always_live": 0,
-          "locale": "en",
+          "locale": "en-au",
           "category_name": "Football",
           "substreams": [
             {
@@ -2330,11 +2330,11 @@
               "name": "Leeds United vs. Everton",
               "tag": "Premier League",
               "uri_name": "pl/2027-01-01/lee-eve_540p",
-              "source_tag": "SD | Premier League",
-              "locale": "en"
+              "source_tag": "SD | Stan Sport",
+              "locale": "en-au"
             }
           ],
-          "viewers": "0"
+          "viewers": "28"
         },
         {
           "id": 34366,
@@ -3146,7 +3146,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34382,
@@ -3233,7 +3233,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34374,
@@ -3472,7 +3472,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "5"
+          "viewers": "9"
         },
         {
           "id": 34514,
@@ -3501,7 +3501,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "208"
         },
         {
           "id": 34515,
@@ -3530,7 +3530,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34516,
@@ -3689,7 +3689,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "30"
+          "viewers": "9"
         }
       ]
     },
@@ -3725,7 +3725,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34389,
@@ -3790,7 +3790,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "20"
+          "viewers": "19"
         },
         {
           "id": 3663,
@@ -3848,7 +3848,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "25"
+          "viewers": "20"
         },
         {
           "id": 5191,
@@ -3877,7 +3877,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "1"
         },
         {
           "id": 16623,
@@ -3906,7 +3906,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "4"
+          "viewers": "5"
         },
         {
           "id": 17270,
@@ -3955,7 +3955,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "30"
+          "viewers": "24"
         },
         {
           "id": 31730,
@@ -3984,14 +3984,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "7"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2027-01-01T11:39:47.599348+00:00",
+    "captured_utc": "2027-01-01T19:13:28.523528+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
