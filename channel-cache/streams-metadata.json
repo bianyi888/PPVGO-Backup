@@ -1,8 +1,8 @@
 {
   "success": true,
-  "timestamp": 1798774120,
+  "timestamp": 1798803590,
   "READ_ME": "Interested in using our API? Contact us for more information.",
-  "performance": 0.06402802467346191,
+  "performance": 0.05610489845275879,
   "streams": [
     {
       "category": "American Football",
@@ -36,65 +36,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "8"
-        },
-        {
-          "id": 34438,
-          "name": "Baylor Bears at Missouri Tigers",
-          "tag": "College Football",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/b354291da918994380b5e3e35898d39c-thumbnail.jpg",
-          "blurhash": "L6Exm|05}SA0s+ofs-n~02-oJC}k",
-          "colors": [
-            "#154734",
-            "#f1b82d"
-          ],
-          "uri_name": "cfb/2026-12-31/bay-miz",
-          "starts_at": 1798763400,
-          "ends_at": 1798777800,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1034438,
-              "name": "Baylor Bears at Missouri Tigers",
-              "tag": "College Football",
-              "uri_name": "cfb/2026-12-31/bay-miz_540p",
-              "source_tag": "SD | ESPN",
-              "locale": "en"
-            }
-          ],
-          "viewers": "204"
-        },
-        {
-          "id": 34269,
-          "name": "Baltimore Ravens at Cincinnati Bengals",
-          "tag": "NFL",
-          "source_tag": "HD | Prime Video",
-          "poster": "https://static.ppvservices.st/assets/thumb/ee5dfed5167389888f0b7377f86f8f69-thumbnail.jpg",
-          "blurhash": "LBE^820=+c-Aa}j[j[WW0J}TXmnh",
-          "colors": [
-            "#241773",
-            "#fb4f14"
-          ],
-          "uri_name": "nfl/2026-12-31/bal-cin",
-          "starts_at": 1798766100,
-          "ends_at": 1798780500,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "American Football",
-          "substreams": [
-            {
-              "id": 1034269,
-              "name": "Baltimore Ravens at Cincinnati Bengals",
-              "tag": "NFL",
-              "uri_name": "nfl/2026-12-31/bal-cin_540p",
-              "source_tag": "SD | Prime Video",
-              "locale": "en"
-            }
-          ],
-          "viewers": "4011"
+          "viewers": "6"
         },
         {
           "id": 34314,
@@ -123,7 +65,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         },
         {
           "id": 34316,
@@ -768,7 +710,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "1"
         }
       ]
     },
@@ -778,180 +720,29 @@
       "always_live": false,
       "streams": [
         {
-          "id": 34461,
-          "name": "Los Angeles Lakers vs. New Orleans Pelicans",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg",
-          "blurhash": "L87^cS}_RQ9ufRazfQj@009stQ-n",
+          "id": 34540,
+          "name": "Westminster (UT) Griffins at Utah State Aggies",
+          "tag": "College Basketball",
+          "source_tag": "HD | YouTube",
+          "poster": "https://static.ppvservices.st/assets/thumb/0ffa30f331a9944aab038c9dc0534bce-thumbnail.jpg",
+          "blurhash": "L09%-f8w00D%-;%MWVD%00.8~qx^",
           "colors": [
-            "#552583",
-            "#0a2240"
+            "#000000",
+            "#0f2439"
           ],
-          "uri_name": "nba/2026-12-31/lal-no",
-          "starts_at": 1798765200,
-          "ends_at": 1798776000,
+          "uri_name": "cbb/2027-01-01/wuut-usu",
+          "starts_at": 1798837200,
+          "ends_at": 1798848000,
           "always_live": 0,
           "locale": "en",
           "category_name": "Basketball",
           "substreams": [
             {
-              "id": 1034461,
-              "name": "Los Angeles Lakers vs. New Orleans Pelicans",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/lal-no_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 34462,
-              "name": "Los Angeles Lakers vs. New Orleans Pelicans",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/lal-no/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034462,
-              "name": "Los Angeles Lakers vs. New Orleans Pelicans",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/lal-no/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "3587"
-        },
-        {
-          "id": 34463,
-          "name": "Miami Heat vs. Oklahoma City Thunder",
-          "tag": "NBA",
-          "source_tag": "HD | Home",
-          "poster": "https://static.ppvservices.st/assets/thumb/9754b3e36138c919a7cb9c182e3bb87d-thumbnail.jpg",
-          "blurhash": "LCA0Oo_hsXg4ofbHfkjZ0JO]ocR+",
-          "colors": [
-            "#98002e",
-            "#007ac1"
-          ],
-          "uri_name": "nba/2026-12-31/mia-okc",
-          "starts_at": 1798765200,
-          "ends_at": 1798776000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034463,
-              "name": "Miami Heat vs. Oklahoma City Thunder",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/mia-okc_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 34464,
-              "name": "Miami Heat vs. Oklahoma City Thunder",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/mia-okc/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034464,
-              "name": "Miami Heat vs. Oklahoma City Thunder",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/mia-okc/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "3703"
-        },
-        {
-          "id": 34465,
-          "name": "New York Knicks vs. Phoenix Suns",
-          "tag": "NBA",
-          "source_tag": "HD | NBA TV",
-          "poster": "https://static.ppvservices.st/assets/thumb/60888975143fbd3598471c596f56227f-thumbnail.jpg",
-          "blurhash": "L48z7yG^VreRxakCoJWC00z.o}g5",
-          "colors": [
-            "#1d428a",
-            "#29127a"
-          ],
-          "uri_name": "nba/2026-12-31/ny-phx",
-          "starts_at": 1798768800,
-          "ends_at": 1798779600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034465,
-              "name": "New York Knicks vs. Phoenix Suns",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/ny-phx_540p",
-              "source_tag": "SD | NBA TV",
-              "locale": "en"
-            },
-            {
-              "id": 34466,
-              "name": "New York Knicks vs. Phoenix Suns",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/ny-phx/home",
-              "source_tag": "HD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 1034466,
-              "name": "New York Knicks vs. Phoenix Suns",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/ny-phx/home_540p",
-              "source_tag": "SD | Home",
-              "locale": "en"
-            },
-            {
-              "id": 34467,
-              "name": "New York Knicks vs. Phoenix Suns",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/ny-phx/away",
-              "source_tag": "HD | Away",
-              "locale": "en"
-            },
-            {
-              "id": 1034467,
-              "name": "New York Knicks vs. Phoenix Suns",
-              "tag": "NBA",
-              "uri_name": "nba/2026-12-31/ny-phx/away_540p",
-              "source_tag": "SD | Away",
-              "locale": "en"
-            }
-          ],
-          "viewers": "820"
-        },
-        {
-          "id": 34505,
-          "name": "Tasmania JackJumpers vs. Perth Wildcats",
-          "tag": "NBL",
-          "source_tag": "HD | ESPN",
-          "poster": "https://static.ppvservices.st/assets/thumb/00e4a1fdb33e17fe50bb47b2b6ebfdfb-thumbnail.jpg",
-          "blurhash": "LADRQY4N;{w0offlfQax0M{OS$sC",
-          "colors": [
-            "#008b45",
-            "#ec1c23"
-          ],
-          "uri_name": "nbl/2027-01-01/tas-per",
-          "starts_at": 1798792200,
-          "ends_at": 1798803000,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Basketball",
-          "substreams": [
-            {
-              "id": 1034505,
-              "name": "Tasmania JackJumpers vs. Perth Wildcats",
-              "tag": "NBL",
-              "uri_name": "nbl/2027-01-01/tas-per_540p",
-              "source_tag": "SD | ESPN",
+              "id": 1034540,
+              "name": "Westminster (UT) Griffins at Utah State Aggies",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-01/wuut-usu_540p",
+              "source_tag": "SD | YouTube",
               "locale": "en"
             }
           ],
@@ -1302,6 +1093,965 @@
           "viewers": "0"
         },
         {
+          "id": 34541,
+          "name": "Arizona Wildcats at Iowa State Cyclones",
+          "tag": "College Basketball",
+          "source_tag": "HD | ESPN",
+          "poster": "https://static.ppvservices.st/assets/thumb/31012e8301578d00b580f4ddb5a22ae9-thumbnail.jpg",
+          "blurhash": "L7G6F$~Ei_QlnOaLfQof00I8g3lA",
+          "colors": [
+            "#cc0033",
+            "#ae192d"
+          ],
+          "uri_name": "cbb/2027-01-02/ariz-isu",
+          "starts_at": 1798909200,
+          "ends_at": 1798920000,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034541,
+              "name": "Arizona Wildcats at Iowa State Cyclones",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/ariz-isu_540p",
+              "source_tag": "SD | ESPN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34542,
+          "name": "Texas Tech Red Raiders at Cincinnati Bearcats",
+          "tag": "College Basketball",
+          "source_tag": "HD | Fox",
+          "poster": "https://static.ppvservices.st/assets/thumb/97620a31793a0e5f5177a5d4c8b6f50f-thumbnail.jpg",
+          "blurhash": "LVDa7V|^wJX8j[jZj[bH5QJ+X8ae",
+          "colors": [
+            "#da291c",
+            "#000000"
+          ],
+          "uri_name": "cbb/2027-01-02/ttu-cin",
+          "starts_at": 1798909200,
+          "ends_at": 1798920000,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034542,
+              "name": "Texas Tech Red Raiders at Cincinnati Bearcats",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/ttu-cin_540p",
+              "source_tag": "SD | Fox",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34519,
+          "name": "Cleveland Cavaliers vs. Charlotte Hornets",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/a3f7a7908881877a32ce19e4ac7c92aa-thumbnail.jpg",
+          "blurhash": "LB9Z[__Os:OtofWBazj[0JK*kCjq",
+          "colors": [
+            "#860038",
+            "#008ca8"
+          ],
+          "uri_name": "nba/2027-01-02/cle-cha",
+          "starts_at": 1798912800,
+          "ends_at": 1798923600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034519,
+              "name": "Cleveland Cavaliers vs. Charlotte Hornets",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/cle-cha_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            },
+            {
+              "id": 34520,
+              "name": "Cleveland Cavaliers vs. Charlotte Hornets",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/cle-cha/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1034520,
+              "name": "Cleveland Cavaliers vs. Charlotte Hornets",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/cle-cha/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34543,
+          "name": "Georgia Bulldogs at Ole Miss Rebels",
+          "tag": "College Basketball",
+          "source_tag": "HD | SEC Network",
+          "poster": "https://static.ppvservices.st/assets/thumb/624c66ff49710e788d960bcb8195980c-thumbnail.jpg",
+          "blurhash": "LFB_Mc}Er?v~WpoLWVay0xNGofKO",
+          "colors": [
+            "#ba0c2f",
+            "#13294b"
+          ],
+          "uri_name": "cbb/2027-01-02/uga-miss",
+          "starts_at": 1798912800,
+          "ends_at": 1798923600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034543,
+              "name": "Georgia Bulldogs at Ole Miss Rebels",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/uga-miss_540p",
+              "source_tag": "SD | SEC Network",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34544,
+          "name": "West Virginia Mountaineers at Kansas Jayhawks",
+          "tag": "College Basketball",
+          "source_tag": "HD | CBS",
+          "poster": "https://static.ppvservices.st/assets/thumb/ef6dfcd6b97b0c0ff9fde080005fd566-thumbnail.jpg",
+          "blurhash": "LaEx;P}%w|RQofkCj[ax4.ItW;kX",
+          "colors": [
+            "#eaaa00",
+            "#0051ba"
+          ],
+          "uri_name": "cbb/2027-01-02/wvu-ku",
+          "starts_at": 1798914600,
+          "ends_at": 1798925400,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034544,
+              "name": "West Virginia Mountaineers at Kansas Jayhawks",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/wvu-ku_540p",
+              "source_tag": "SD | CBS",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34545,
+          "name": "USC Trojans at Indiana Hoosiers",
+          "tag": "College Basketball",
+          "source_tag": "HD | NBCSN",
+          "poster": "https://static.ppvservices.st/assets/thumb/345fe3aa272ce68b3f499c982172ee94-thumbnail.jpg",
+          "blurhash": "L8ETuUD4V@?^s:axj[j[00.SozDO",
+          "colors": [
+            "#9d2235",
+            "#970310"
+          ],
+          "uri_name": "cbb/2027-01-02/usc-iu",
+          "starts_at": 1798916400,
+          "ends_at": 1798927200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034545,
+              "name": "USC Trojans at Indiana Hoosiers",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/usc-iu_540p",
+              "source_tag": "SD | NBCSN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34546,
+          "name": "Miami Hurricanes at Pittsburgh Panthers",
+          "tag": "College Basketball",
+          "source_tag": "HD | ESPN",
+          "poster": "https://static.ppvservices.st/assets/thumb/a58a2d54365a079b28fcb8be1b606156-thumbnail.jpg",
+          "blurhash": "LXE-H{}7$6s.jaj?azfk0zOFSgNK",
+          "colors": [
+            "#f47423",
+            "#003594"
+          ],
+          "uri_name": "cbb/2027-01-02/mia-pitt",
+          "starts_at": 1798916400,
+          "ends_at": 1798927200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034546,
+              "name": "Miami Hurricanes at Pittsburgh Panthers",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/mia-pitt_540p",
+              "source_tag": "SD | ESPN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34547,
+          "name": "California Golden Bears at Duke Blue Devils",
+          "tag": "College Basketball",
+          "source_tag": "HD | CW",
+          "poster": "https://static.ppvservices.st/assets/thumb/a96adaf24c5e5b497b8dfb36ddeed216-thumbnail.jpg",
+          "blurhash": "LDAwMH8wog.9WXWCa|oL00.AWBMc",
+          "colors": [
+            "#041e42",
+            "#00539b"
+          ],
+          "uri_name": "cbb/2027-01-02/cal-duke",
+          "starts_at": 1798917300,
+          "ends_at": 1798928100,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034547,
+              "name": "California Golden Bears at Duke Blue Devils",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/cal-duke_540p",
+              "source_tag": "SD | CW",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34548,
+          "name": "South Carolina Gamecocks at LSU Tigers",
+          "tag": "College Basketball",
+          "source_tag": "HD | SEC Network",
+          "poster": "https://static.ppvservices.st/assets/thumb/bdf879672fbd407e0c87e777e6e64510-thumbnail.jpg",
+          "blurhash": "L29$qk[jRX+roMoKj[az00-Nxs5]",
+          "colors": [
+            "#73000a",
+            "#461d76"
+          ],
+          "uri_name": "cbb/2027-01-02/sc-lsu",
+          "starts_at": 1798921800,
+          "ends_at": 1798932600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034548,
+              "name": "South Carolina Gamecocks at LSU Tigers",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/sc-lsu_540p",
+              "source_tag": "SD | SEC Network",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34549,
+          "name": "Michigan State Spartans at Nebraska Cornhuskers",
+          "tag": "College Basketball",
+          "source_tag": "HD | CBS",
+          "poster": "https://static.ppvservices.st/assets/thumb/b2b05e430ebd85f128f40892783a0727-thumbnail.jpg",
+          "blurhash": "L9FWql4R;Nu*s:kCj[ae00@GOXyX",
+          "colors": [
+            "#173f35",
+            "#e31937"
+          ],
+          "uri_name": "cbb/2027-01-02/msu-neb",
+          "starts_at": 1798922700,
+          "ends_at": 1798933500,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034549,
+              "name": "Michigan State Spartans at Nebraska Cornhuskers",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/msu-neb_540p",
+              "source_tag": "SD | CBS",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34550,
+          "name": "Kentucky Wildcats at Oklahoma Sooners",
+          "tag": "College Basketball",
+          "source_tag": "HD | ESPN",
+          "poster": "https://static.ppvservices.st/assets/thumb/a6351e248a7ed300ad544619cc1c2cea-thumbnail.jpg",
+          "blurhash": "LMBVboL4sEMxj[j[j[oL0dVXbYx[",
+          "colors": [
+            "#0033a0",
+            "#990000"
+          ],
+          "uri_name": "cbb/2027-01-02/uk-ou",
+          "starts_at": 1798923600,
+          "ends_at": 1798934400,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034550,
+              "name": "Kentucky Wildcats at Oklahoma Sooners",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/uk-ou_540p",
+              "source_tag": "SD | ESPN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34521,
+          "name": "New York Knicks vs. Denver Nuggets",
+          "tag": "NBA",
+          "source_tag": "HD | NBA TV",
+          "poster": "https://static.ppvservices.st/assets/thumb/87207f1512dcf76e0a5d427e913e0fd2-thumbnail.jpg",
+          "blurhash": "L98gXCS.NHt1s:j[j@fP00j.t7jI",
+          "colors": [
+            "#1d428a",
+            "#0e2240"
+          ],
+          "uri_name": "nba/2027-01-02/ny-den",
+          "starts_at": 1798927200,
+          "ends_at": 1798938000,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034521,
+              "name": "New York Knicks vs. Denver Nuggets",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/ny-den_540p",
+              "source_tag": "SD | NBA TV",
+              "locale": "en"
+            },
+            {
+              "id": 34522,
+              "name": "New York Knicks vs. Denver Nuggets",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/ny-den/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1034522,
+              "name": "New York Knicks vs. Denver Nuggets",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/ny-den/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34551,
+          "name": "Florida Gators at Texas Longhorns",
+          "tag": "College Basketball",
+          "source_tag": "HD | ESPN",
+          "poster": "https://static.ppvservices.st/assets/thumb/0a376334c06aed1a15b1c160b75c16a9-thumbnail.jpg",
+          "blurhash": "LCA]H%0[#qxYj]ayjtj[0J-NX8WA",
+          "colors": [
+            "#0021a5",
+            "#af5c37"
+          ],
+          "uri_name": "cbb/2027-01-02/fla-tex",
+          "starts_at": 1798930800,
+          "ends_at": 1798941600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034551,
+              "name": "Florida Gators at Texas Longhorns",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/fla-tex_540p",
+              "source_tag": "SD | ESPN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34552,
+          "name": "SMU Mustangs at Virginia Cavaliers",
+          "tag": "College Basketball",
+          "source_tag": "HD | ESPN2",
+          "poster": "https://static.ppvservices.st/assets/thumb/7466008bbbe61a97efa664c82c547870-thumbnail.jpg",
+          "blurhash": "LEBK:~{yr?kBoff6fQj[0{J-bbS4",
+          "colors": [
+            "#a80000",
+            "#232d4b"
+          ],
+          "uri_name": "cbb/2027-01-02/smu-uva",
+          "starts_at": 1798930800,
+          "ends_at": 1798941600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034552,
+              "name": "SMU Mustangs at Virginia Cavaliers",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/smu-uva_540p",
+              "source_tag": "SD | ESPN2",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34553,
+          "name": "UCLA Bruins at Maryland Terrapins",
+          "tag": "College Basketball",
+          "source_tag": "HD | FS1",
+          "poster": "https://static.ppvservices.st/assets/thumb/cc7223ccbfe59ce0010e7bfd6c724325-thumbnail.jpg",
+          "blurhash": "LHChW~3sw}$2jbbHjtjZ0x+tW.WX",
+          "colors": [
+            "#2774ae",
+            "#ce1126"
+          ],
+          "uri_name": "cbb/2027-01-02/ucla-md",
+          "starts_at": 1798930800,
+          "ends_at": 1798941600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034553,
+              "name": "UCLA Bruins at Maryland Terrapins",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/ucla-md_540p",
+              "source_tag": "SD | FS1",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34523,
+          "name": "Minnesota Timberwolves vs. Indiana Pacers",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/f0c0b35ddaa1aa961adb05593336956d-thumbnail.jpg",
+          "blurhash": "LF84}Vt:WBMws.WXj[j?00VqoftS",
+          "colors": [
+            "#266092",
+            "#0c2340"
+          ],
+          "uri_name": "nba/2027-01-02/min-ind",
+          "starts_at": 1798934400,
+          "ends_at": 1798945200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034523,
+              "name": "Minnesota Timberwolves vs. Indiana Pacers",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/min-ind_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            },
+            {
+              "id": 34524,
+              "name": "Minnesota Timberwolves vs. Indiana Pacers",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/min-ind/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1034524,
+              "name": "Minnesota Timberwolves vs. Indiana Pacers",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/min-ind/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34525,
+          "name": "Miami Heat vs. New Orleans Pelicans",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/dfff35a2a7f6e37d7f6347ca914df8cd-thumbnail.jpg",
+          "blurhash": "LF9iA8|vrrNaofj[fRay5PJ7kWof",
+          "colors": [
+            "#98002e",
+            "#0a2240"
+          ],
+          "uri_name": "nba/2027-01-02/mia-no",
+          "starts_at": 1798934400,
+          "ends_at": 1798945200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034525,
+              "name": "Miami Heat vs. New Orleans Pelicans",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/mia-no_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            },
+            {
+              "id": 34526,
+              "name": "Miami Heat vs. New Orleans Pelicans",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/mia-no/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1034526,
+              "name": "Miami Heat vs. New Orleans Pelicans",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/mia-no/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34527,
+          "name": "Dallas Mavericks vs. Atlanta Hawks",
+          "tag": "NBA",
+          "source_tag": "HD | NBA TV",
+          "poster": "https://static.ppvservices.st/assets/thumb/25be88ffdb612813db912ed80468ce5b-thumbnail.jpg",
+          "blurhash": "LCDuM-1,+}~Cj]WVjtj[00}rS}9F",
+          "colors": [
+            "#0064b1",
+            "#c8102e"
+          ],
+          "uri_name": "nba/2027-01-02/dal-atl",
+          "starts_at": 1798936200,
+          "ends_at": 1798947000,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034527,
+              "name": "Dallas Mavericks vs. Atlanta Hawks",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/dal-atl_540p",
+              "source_tag": "SD | NBA TV",
+              "locale": "en"
+            },
+            {
+              "id": 34528,
+              "name": "Dallas Mavericks vs. Atlanta Hawks",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/dal-atl/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1034528,
+              "name": "Dallas Mavericks vs. Atlanta Hawks",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/dal-atl/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34529,
+          "name": "Los Angeles Lakers vs. Chicago Bulls",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/c15975c8e1109c525346f2f665f514bd-thumbnail.jpg",
+          "blurhash": "L7EAEK3srYiKogWBfRkB00+Ho}%K",
+          "colors": [
+            "#552583",
+            "#ce1141"
+          ],
+          "uri_name": "nba/2027-01-02/lal-chi",
+          "starts_at": 1798938000,
+          "ends_at": 1798948800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034529,
+              "name": "Los Angeles Lakers vs. Chicago Bulls",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/lal-chi_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            },
+            {
+              "id": 34530,
+              "name": "Los Angeles Lakers vs. Chicago Bulls",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/lal-chi/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1034530,
+              "name": "Los Angeles Lakers vs. Chicago Bulls",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/lal-chi/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34531,
+          "name": "Utah Jazz vs. Oklahoma City Thunder",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/0afad4bdbb154cce2df710ba49a0bff6-thumbnail.jpg",
+          "blurhash": "L47_Q;_OOTWAxuWXRjRP00FyxZTK",
+          "colors": [
+            "#4e008e",
+            "#007ac1"
+          ],
+          "uri_name": "nba/2027-01-02/utah-okc",
+          "starts_at": 1798938000,
+          "ends_at": 1798948800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034531,
+              "name": "Utah Jazz vs. Oklahoma City Thunder",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/utah-okc_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            },
+            {
+              "id": 34532,
+              "name": "Utah Jazz vs. Oklahoma City Thunder",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/utah-okc/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1034532,
+              "name": "Utah Jazz vs. Oklahoma City Thunder",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/utah-okc/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34554,
+          "name": "Illinois Fighting Illini at Wisconsin Badgers",
+          "tag": "College Basketball",
+          "source_tag": "HD | Fox",
+          "poster": "https://static.ppvservices.st/assets/thumb/361bb8822e5564c9ac216d455a081990-thumbnail.jpg",
+          "blurhash": "LVIeIn}UslNwoLayj[jt0}JAW=n%",
+          "colors": [
+            "#ff5f05",
+            "#a00000"
+          ],
+          "uri_name": "cbb/2027-01-02/ill-wis",
+          "starts_at": 1798938000,
+          "ends_at": 1798948800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034554,
+              "name": "Illinois Fighting Illini at Wisconsin Badgers",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/ill-wis_540p",
+              "source_tag": "SD | Fox",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34555,
+          "name": "TCU Horned Frogs at Houston Cougars",
+          "tag": "College Basketball",
+          "source_tag": "HD | ESPN2",
+          "poster": "https://static.ppvservices.st/assets/thumb/80910b22aff01fb466f22124c33bfe39-thumbnail.jpg",
+          "blurhash": "L9DZ#@1Sw3=woLbHWVoL0c}9XRI;",
+          "colors": [
+            "#4d1979",
+            "#c8102e"
+          ],
+          "uri_name": "cbb/2027-01-02/tcu-hou",
+          "starts_at": 1798938000,
+          "ends_at": 1798948800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034555,
+              "name": "TCU Horned Frogs at Houston Cougars",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/tcu-hou_540p",
+              "source_tag": "SD | ESPN2",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34556,
+          "name": "Vanderbilt Commodores at Tennessee Volunteers",
+          "tag": "College Basketball",
+          "source_tag": "HD | ESPN",
+          "poster": "https://static.ppvservices.st/assets/thumb/f6b737897457ab2991f4551355515447-thumbnail.jpg",
+          "blurhash": "LBF}4d03]$-;x]V@a|oz00}sOFr=",
+          "colors": [
+            "#000000",
+            "#ff8200"
+          ],
+          "uri_name": "cbb/2027-01-02/van-tenn",
+          "starts_at": 1798938000,
+          "ends_at": 1798948800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034556,
+              "name": "Vanderbilt Commodores at Tennessee Volunteers",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/van-tenn_540p",
+              "source_tag": "SD | ESPN",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34533,
+          "name": "Brooklyn Nets vs. Golden State Warriors",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/400f1305eba20b168be73963d42743c3-thumbnail.jpg",
+          "blurhash": "L9Eo3u0a^J4obIodj@WC00McNe~U",
+          "colors": [
+            "#000000",
+            "#fdb927"
+          ],
+          "uri_name": "nba/2027-01-02/bkn-gs",
+          "starts_at": 1798939800,
+          "ends_at": 1798950600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034533,
+              "name": "Brooklyn Nets vs. Golden State Warriors",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/bkn-gs_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            },
+            {
+              "id": 34534,
+              "name": "Brooklyn Nets vs. Golden State Warriors",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/bkn-gs/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1034534,
+              "name": "Brooklyn Nets vs. Golden State Warriors",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/bkn-gs/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34557,
+          "name": "Auburn Tigers at Texas A&M Aggies",
+          "tag": "College Basketball",
+          "source_tag": "HD | SEC Network",
+          "poster": "https://static.ppvservices.st/assets/thumb/349477c5cbc3abb0ea724e22f69bdb4b-thumbnail.jpg",
+          "blurhash": "L3B3BBzsa68JxbRjj[oz008ItQ@X",
+          "colors": [
+            "#002b5c",
+            "#500000"
+          ],
+          "uri_name": "cbb/2027-01-02/aub-tam",
+          "starts_at": 1798939800,
+          "ends_at": 1798950600,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034557,
+              "name": "Auburn Tigers at Texas A&M Aggies",
+              "tag": "College Basketball",
+              "uri_name": "cbb/2027-01-02/aub-tam_540p",
+              "source_tag": "SD | SEC Network",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34535,
+          "name": "Sacramento Kings vs. Phoenix Suns",
+          "tag": "NBA",
+          "source_tag": "HD | Home",
+          "poster": "https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg",
+          "blurhash": "L8AJBQ.Ti_Q+nmWXoJfi00d:kWcG",
+          "colors": [
+            "#5a2d81",
+            "#29127a"
+          ],
+          "uri_name": "nba/2027-01-02/sac-phx",
+          "starts_at": 1798941600,
+          "ends_at": 1798952400,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034535,
+              "name": "Sacramento Kings vs. Phoenix Suns",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/sac-phx_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            },
+            {
+              "id": 34536,
+              "name": "Sacramento Kings vs. Phoenix Suns",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/sac-phx/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1034536,
+              "name": "Sacramento Kings vs. Phoenix Suns",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/sac-phx/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34537,
+          "name": "Boston Celtics vs. Portland Trail Blazers",
+          "tag": "NBA",
+          "source_tag": "HD | NBA TV",
+          "poster": "https://static.ppvservices.st/assets/thumb/25d6a206ef6b452bbcdfb9b81bd43ef4-thumbnail.jpg",
+          "blurhash": "LBD8]|4O,pQ.adX8fkni00*~Sh%M",
+          "colors": [
+            "#008348",
+            "#e03a3e"
+          ],
+          "uri_name": "nba/2027-01-02/bos-por",
+          "starts_at": 1798945200,
+          "ends_at": 1798956000,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Basketball",
+          "substreams": [
+            {
+              "id": 1034537,
+              "name": "Boston Celtics vs. Portland Trail Blazers",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/bos-por_540p",
+              "source_tag": "SD | NBA TV",
+              "locale": "en"
+            },
+            {
+              "id": 34538,
+              "name": "Boston Celtics vs. Portland Trail Blazers",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/bos-por/home",
+              "source_tag": "HD | Home",
+              "locale": "en"
+            },
+            {
+              "id": 1034538,
+              "name": "Boston Celtics vs. Portland Trail Blazers",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/bos-por/home_540p",
+              "source_tag": "SD | Home",
+              "locale": "en"
+            },
+            {
+              "id": 34539,
+              "name": "Boston Celtics vs. Portland Trail Blazers",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/bos-por/away",
+              "source_tag": "HD | Away",
+              "locale": "en"
+            },
+            {
+              "id": 1034539,
+              "name": "Boston Celtics vs. Portland Trail Blazers",
+              "tag": "NBA",
+              "uri_name": "nba/2027-01-02/bos-por/away_540p",
+              "source_tag": "SD | Away",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
           "id": 34508,
           "name": "New Zealand Breakers vs. Perth Wildcats",
           "tag": "NBL",
@@ -1396,7 +2146,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "17"
+          "viewers": "110"
         },
         {
           "id": 27496,
@@ -1425,7 +2175,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "2"
+          "viewers": "4"
         }
       ]
     },
@@ -1461,7 +2211,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "0"
+          "viewers": "7"
         },
         {
           "id": 34474,
@@ -2722,130 +3472,152 @@
               "locale": "en"
             }
           ],
-          "viewers": "15"
+          "viewers": "5"
         },
         {
-          "id": 34490,
-          "name": "Winnipeg Jets vs. Calgary Flames",
+          "id": 34514,
+          "name": "Florida Panthers vs. Nashville Predators",
           "tag": "NHL",
           "source_tag": "HD | ESPN+",
-          "poster": "https://static.ppvservices.st/assets/thumb/3da1c82f1a99c542bbe3f6b4c621eb98-thumbnail.jpg",
-          "blurhash": "L8D@ON3?:+zpoLbHjZay00{0TJpJ",
+          "poster": "https://static.ppvservices.st/assets/thumb/e5dce8c91ed0f3fd51559eb9b79cfdbb-thumbnail.jpg",
+          "blurhash": "L5JYa]08x+-Ss:jajsaz00?;OaOl",
           "colors": [
-            "#002d62",
-            "#dd1a32"
+            "#e51937",
+            "#fdba31"
           ],
-          "uri_name": "nhl/2026-12-31/wpg-cgy",
-          "starts_at": 1798765200,
-          "ends_at": 1798776000,
+          "uri_name": "nhl/2027-01-01/fla-nsh",
+          "starts_at": 1798830000,
+          "ends_at": 1798840800,
           "always_live": 0,
           "locale": "en",
           "category_name": "Ice Hockey",
           "substreams": [
             {
-              "id": 1034490,
-              "name": "Winnipeg Jets vs. Calgary Flames",
+              "id": 1034514,
+              "name": "Florida Panthers vs. Nashville Predators",
               "tag": "NHL",
-              "uri_name": "nhl/2026-12-31/wpg-cgy_540p",
+              "uri_name": "nhl/2027-01-01/fla-nsh_540p",
               "source_tag": "SD | ESPN+",
               "locale": "en"
             }
           ],
-          "viewers": "163"
+          "viewers": "0"
         },
         {
-          "id": 34512,
-          "name": "United States vs. Sweden",
-          "tag": "IIHF World Juniors",
-          "source_tag": "HD | TSN",
-          "poster": "https://static.ppvservices.st/assets/thumb/741c0b680e1b01abe4ff62efd68363cc-thumbnail.jpg",
-          "blurhash": "LIByO5{caOR%WVayfkj@0JOEt6XA",
-          "colors": [
-            "#b22234",
-            "#006aa7"
-          ],
-          "uri_name": "iihf-world-juniors/2026-12-31/usa-swe",
-          "starts_at": 1798767000,
-          "ends_at": 1798776000,
-          "always_live": 0,
-          "locale": "en-ca",
-          "category_name": "Ice Hockey",
-          "substreams": [
-            {
-              "id": 1034512,
-              "name": "United States vs. Sweden",
-              "tag": "IIHF World Juniors",
-              "uri_name": "iihf-world-juniors/2026-12-31/usa-swe_540p",
-              "source_tag": "SD | TSN",
-              "locale": "en-ca"
-            }
-          ],
-          "viewers": "299"
-        },
-        {
-          "id": 34491,
-          "name": "New York Rangers vs. Dallas Stars",
+          "id": 34515,
+          "name": "Boston Bruins vs. Chicago Blackhawks",
           "tag": "NHL",
-          "source_tag": "HD | KDFI",
-          "poster": "https://static.ppvservices.st/assets/thumb/3395a9102f3057e3432a1f79bcdc2e1f-thumbnail.jpg",
-          "blurhash": "LI6+*3wBR.NFa#azayfj8wNWs.t6",
+          "source_tag": "HD | CHSN",
+          "poster": "https://static.ppvservices.st/assets/thumb/dd9ea2da4789d842e8e0a66f7b26b9b9-thumbnail.jpg",
+          "blurhash": "L7EmqI46:k4:j[j@jZWW00v3TJ}[",
           "colors": [
-            "#0056ae",
-            "#20864c"
+            "#231f20",
+            "#e31937"
           ],
-          "uri_name": "nhl/2026-12-31/nyr-dal",
-          "starts_at": 1798768800,
-          "ends_at": 1798779600,
+          "uri_name": "nhl/2027-01-01/bos-chi",
+          "starts_at": 1798833600,
+          "ends_at": 1798844400,
           "always_live": 0,
           "locale": "en",
           "category_name": "Ice Hockey",
           "substreams": [
             {
-              "id": 1034491,
-              "name": "New York Rangers vs. Dallas Stars",
+              "id": 1034515,
+              "name": "Boston Bruins vs. Chicago Blackhawks",
               "tag": "NHL",
-              "uri_name": "nhl/2026-12-31/nyr-dal_540p",
-              "source_tag": "SD | KDFI",
+              "uri_name": "nhl/2027-01-01/bos-chi_540p",
+              "source_tag": "SD | CHSN",
               "locale": "en"
             }
           ],
-          "viewers": "110"
-        }
-      ]
-    },
-    {
-      "category": "Miscellaneous",
-      "id": 44,
-      "always_live": false,
-      "streams": [
+          "viewers": "0"
+        },
         {
-          "id": 33049,
-          "name": "Kill Tony LIVE New Year's Eve 2026",
-          "tag": "PPV",
-          "source_tag": "HD | PPV",
-          "poster": "https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg",
-          "blurhash": "L8IEqrhf00ui~WenIUoz00c@^+U^",
+          "id": 34516,
+          "name": "New Jersey Devils vs. Anaheim Ducks",
+          "tag": "NHL",
+          "source_tag": "HD | KCOP",
+          "poster": "https://static.ppvservices.st/assets/thumb/7ede86cb6cd82197ab87c1af51d66fe5-thumbnail.jpg",
+          "blurhash": "L2Jgyy0E:5B,%2sAjZSg00X%G]{y",
           "colors": [
-            "#6c6c6c",
-            "#6b6b6b"
+            "#e30b2b",
+            "#fc4c02"
           ],
-          "uri_name": "kill-tony-live-new-years-eve-2026-33049",
-          "starts_at": 1798763400,
-          "ends_at": 1798785000,
+          "uri_name": "nhl/2027-01-01/nj-ana",
+          "starts_at": 1798837200,
+          "ends_at": 1798848000,
           "always_live": 0,
           "locale": "en",
-          "category_name": "Miscellaneous",
+          "category_name": "Ice Hockey",
           "substreams": [
             {
-              "id": 1033049,
-              "name": "Kill Tony LIVE New Year's Eve 2026",
-              "tag": "PPV",
-              "uri_name": "kill-tony-live-new-years-eve-2026-33049_540p",
-              "source_tag": "SD | PPV",
+              "id": 1034516,
+              "name": "New Jersey Devils vs. Anaheim Ducks",
+              "tag": "NHL",
+              "uri_name": "nhl/2027-01-01/nj-ana_540p",
+              "source_tag": "SD | KCOP",
               "locale": "en"
             }
           ],
-          "viewers": "315"
+          "viewers": "0"
+        },
+        {
+          "id": 34517,
+          "name": "Philadelphia Flyers vs. San Jose Sharks",
+          "tag": "NHL",
+          "source_tag": "HD | NBC Sports BA",
+          "poster": "https://static.ppvservices.st/assets/thumb/18866640b1591543dc09fdeb68c54d05-thumbnail.jpg",
+          "blurhash": "LcDu72{ywKWWfkjtfQfQE1OEX8W=",
+          "colors": [
+            "#fe5823",
+            "#00788a"
+          ],
+          "uri_name": "nhl/2027-01-01/phi-sj",
+          "starts_at": 1798837200,
+          "ends_at": 1798848000,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1034517,
+              "name": "Philadelphia Flyers vs. San Jose Sharks",
+              "tag": "NHL",
+              "uri_name": "nhl/2027-01-01/phi-sj_540p",
+              "source_tag": "SD | NBC Sports BA",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
+        },
+        {
+          "id": 34518,
+          "name": "Minnesota Wild vs. Pittsburgh Penguins",
+          "tag": "NHL",
+          "source_tag": "HD | NHL Net",
+          "poster": "https://static.ppvservices.st/assets/thumb/c4674e95def9951303bfa6aba467b046-thumbnail.jpg",
+          "blurhash": "L26H.M6v0e~pxuV@WVkD00^+^+02",
+          "colors": [
+            "#124734",
+            "#000000"
+          ],
+          "uri_name": "nhl/2027-01-01/min-pit",
+          "starts_at": 1798844400,
+          "ends_at": 1798855200,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Ice Hockey",
+          "substreams": [
+            {
+              "id": 1034518,
+              "name": "Minnesota Wild vs. Pittsburgh Penguins",
+              "tag": "NHL",
+              "uri_name": "nhl/2027-01-01/min-pit_540p",
+              "source_tag": "SD | NHL Net",
+              "locale": "en"
+            }
+          ],
+          "viewers": "0"
         }
       ]
     },
@@ -2917,7 +3689,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "9"
+          "viewers": "30"
         }
       ]
     },
@@ -2926,35 +3698,6 @@
       "id": 38,
       "always_live": false,
       "streams": [
-        {
-          "id": 34387,
-          "name": "TNA Impact",
-          "tag": "Wrestling",
-          "source_tag": "HD | AMC",
-          "poster": "https://static.ppvservices.st/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg",
-          "blurhash": "L6GFdr].0|t700EfGZR*3;J-{gt6",
-          "colors": [
-            "#030303",
-            "#050505"
-          ],
-          "uri_name": "tna/2026-12-31",
-          "starts_at": 1798768800,
-          "ends_at": 1798779600,
-          "always_live": 0,
-          "locale": "en",
-          "category_name": "Wrestling",
-          "substreams": [
-            {
-              "id": 1034387,
-              "name": "TNA Impact",
-              "tag": "Wrestling",
-              "uri_name": "tna/2026-12-31_540p",
-              "source_tag": "SD | AMC",
-              "locale": "en"
-            }
-          ],
-          "viewers": "12"
-        },
         {
           "id": 34388,
           "name": "WWE Friday Night Smackdown",
@@ -3047,7 +3790,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "13"
+          "viewers": "20"
         },
         {
           "id": 3663,
@@ -3105,7 +3848,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "20"
+          "viewers": "25"
         },
         {
           "id": 5191,
@@ -3163,7 +3906,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "3"
+          "viewers": "4"
         },
         {
           "id": 17270,
@@ -3183,7 +3926,7 @@
           "locale": "en",
           "category_name": "24/7 Streams",
           "substreams": [],
-          "viewers": "1"
+          "viewers": "2"
         },
         {
           "id": 31729,
@@ -3212,7 +3955,7 @@
               "locale": "en"
             }
           ],
-          "viewers": "357"
+          "viewers": "30"
         },
         {
           "id": 31730,
@@ -3241,14 +3984,14 @@
               "locale": "en"
             }
           ],
-          "viewers": "7"
+          "viewers": "2"
         }
       ]
     }
   ],
   "_backup": {
     "source": "https://api.ppv.st/api/streams",
-    "captured_utc": "2027-01-01T03:28:38.488885+00:00",
+    "captured_utc": "2027-01-01T11:39:47.599348+00:00",
     "note": "Metadata snapshot only. Third-party iframe/playback URLs intentionally excluded."
   }
 }
